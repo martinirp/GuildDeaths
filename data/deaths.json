@@ -99,6 +99,33 @@
     "recordedAt": "2026-11-29T09:28:52.251Z"
   },
   {
+    "id": "kvarathskelia|2026-11-29T01:16:41Z",
+    "type": "pvp",
+    "character": "Kvarathskelia",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 382,
+    "time": "2026-11-29T01:16:41Z",
+    "killers": [
+      "Fugiram com troco",
+      "Alfredo Bombiiinha",
+      "Mezenguinha Slayer",
+      "Miguel Patrao Ed",
+      "Ston Zharayost",
+      "Zarashalis Keritrana",
+      "Oblivionbo",
+      "Ignobanco",
+      "Darconyn",
+      "Decaying Healer",
+      "Foras Tero",
+      "Heea",
+      "Agent Sigi",
+      "Yano Kill"
+    ],
+    "reason": "Crushed at Level 382 by Fugiram com troco, Alfredo Bombiiinha, Mezenguinha Slayer, Miguel Patrao Ed, Ston Zharayost, Zarashalis Keritrana, Oblivionbo, Ignobanco, Darconyn, Decaying Healer, Foras Tero, Heea, Agent Sigi and druid familiar of Yano Kill. Assisted by Shath Sam, Rpe Fredbombaum and Kandelozo.",
+    "recordedAt": "2026-11-29T18:17:25.836Z"
+  },
+  {
     "id": "maka cheira returned|2026-11-29T01:05:57Z",
     "type": "pvp",
     "character": "Maka Cheira Returned",
@@ -220,6 +247,21 @@
     ],
     "reason": "Died at Level 693 by Bruton.",
     "recordedAt": "2026-11-29T09:30:10.908Z"
+  },
+  {
+    "id": "zyzz opressor|2026-11-29T00:47:10Z",
+    "type": "pvp",
+    "character": "Zyzz Opressor",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 1260,
+    "time": "2026-11-29T00:47:10Z",
+    "killers": [
+      "Oblivionbo",
+      "bone bear"
+    ],
+    "reason": "Killed at Level 1260 by Oblivionbo and bone bear. Assisted by Deal Valist, Fabio Selokoo, Jotao Bombinha and Efus Terrivel.",
+    "recordedAt": "2026-11-29T18:32:40.810Z"
   },
   {
     "id": "jotao bombinha|2026-11-29T00:38:23Z",
@@ -464,6 +506,32 @@
     ],
     "reason": "Eliminated at Level 317 by Zombi of Hell, Chumaquer, Kronasz, Maanuziita, Fraga Bombinha, Wesclley, Luu an, Society Man Dustin, Drakanizin, Ahito Druid, Encore zjqieoijiqwe Bombinha, Loro Kamado, We ro, Hee eellzzzz and Agent Sigi. Assisted by Zeppikz.",
     "recordedAt": "2026-11-29T01:49:08.751Z"
+  },
+  {
+    "id": "kvarathskelia|2026-11-28T16:25:21Z",
+    "type": "pvp",
+    "character": "Kvarathskelia",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 382,
+    "time": "2026-11-28T16:25:21Z",
+    "killers": [
+      "Zombi of Hell",
+      "Chumaquer",
+      "Kronasz",
+      "Habib Tnte",
+      "Og Ivar",
+      "Mandatory Namechangeiiee",
+      "Maanuziita",
+      "Luu an",
+      "Society Man Dustin",
+      "Loro Kamado",
+      "We ro",
+      "Hee eellzzzz",
+      "Agent Sigi"
+    ],
+    "reason": "Crushed at Level 382 by Zombi of Hell, Chumaquer, Kronasz, Habib Tnte, Og Ivar, Mandatory Namechangeiiee, Maanuziita, Luu an, Society Man Dustin, Loro Kamado, We ro, Hee eellzzzz and Agent Sigi. Assisted by Zeppikz, Rods Druid and Mago Geladeirabomb.",
+    "recordedAt": "2026-11-29T18:17:25.836Z"
   },
   {
     "id": "hero weikath|2026-11-28T16:25:13Z",
@@ -1783,6 +1851,20 @@
     "recordedAt": "2026-11-28T20:29:37.715Z"
   },
   {
+    "id": "mimi zen in|2026-11-27T16:46:30Z",
+    "type": "pve",
+    "character": "Mimi Zen in",
+    "vocation": "Exalted Monk",
+    "rank": "Member",
+    "level": 163,
+    "time": "2026-11-27T16:46:30Z",
+    "killers": [
+      "hellspawn"
+    ],
+    "reason": "Died at Level 163 by hellspawn.",
+    "recordedAt": "2026-11-29T18:20:55.148Z"
+  },
+  {
     "id": "magicwall tank|2026-11-27T16:27:12Z",
     "type": "pvp",
     "character": "Magicwall Tank",
@@ -2241,6 +2323,57 @@
     ],
     "reason": "Annihilated at Level 355 by Cronic Fechadocom Dejair, Shadow Zerah, Sassazim, Astra Queen, Gordaozovisk, Fixx Rubinete, Pousadao Isback, Bakaj Lando, Rusty Canalha, Ruthlesspedzel, Pulga Bombinha, Cotonas, Lower Netdown, Danvidel On Assombra, Tannakka, Oblivionbo, Time Aggregator, Lycanmare, Fantasma Vitimada Sociedade, Lord sem Perna, Thebone Collector Zabojca, Drakanizin, Encore zjqieoijiqwe Bombinha, The Major Bomba, We ro, Sargor Arirosh and Escangalhado. Assisted by Fak Bomba Quatro, Drynor, Gabriel Killrats, Wineberiid and Mago exterminador.",
     "recordedAt": "2026-11-29T09:29:44.793Z"
+  },
+  {
+    "id": "hintz bombinha|2026-11-27T16:03:19Z",
+    "type": "pvp",
+    "character": "Hintz Bombinha",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 551,
+    "time": "2026-11-27T16:03:19Z",
+    "killers": [
+      "Cronic Fechadocom Dejair",
+      "Shadow Zerah",
+      "Sassazim",
+      "Zombi of Hell",
+      "Gordaozovisk",
+      "Fixx Rubinete",
+      "Pousadao Isback",
+      "Kajuferent Rilia",
+      "Bakaj Lando",
+      "Rusty Canalha",
+      "Soiiji",
+      "Pulga Bombinha",
+      "Cotonas",
+      "Mchamineh",
+      "Mezenguinha Slayer",
+      "Og Ivar",
+      "Mandatory vaccine mccreadyxx",
+      "Lower Netdown",
+      "Killeerz",
+      "Danvidel On Assombra",
+      "Oblivionbo",
+      "Time Aggregator",
+      "Lycanmare",
+      "Maanuziita",
+      "King Wesley",
+      "Destroy Freddy",
+      "Wesclley",
+      "Fantasma Vitimada Sociedade",
+      "Thebone Collector Zabojca",
+      "Zukkofy",
+      "Tirro Max",
+      "Encore zjqieoijiqwe Bombinha",
+      "Borbiinha",
+      "The Major Bomba",
+      "Nodokzao Supreme",
+      "Wineberiid",
+      "We ro",
+      "Escangalhado"
+    ],
+    "reason": "Annihilated at Level 551 by Cronic Fechadocom Dejair, Shadow Zerah, Sassazim, Zombi of Hell, Gordaozovisk, Fixx Rubinete, Pousadao Isback, Kajuferent Rilia, Bakaj Lando, Rusty Canalha, Soiiji, Pulga Bombinha, Cotonas, Mchamineh, Mezenguinha Slayer, Og Ivar, Mandatory vaccine mccreadyxx, Lower Netdown, Killeerz, Danvidel On Assombra, Oblivionbo, Time Aggregator, Lycanmare, Maanuziita, King Wesley, Destroy Freddy, Wesclley, Fantasma Vitimada Sociedade, Thebone Collector Zabojca, Zukkofy, Tirro Max, Encore zjqieoijiqwe Bombinha, Borbiinha, The Major Bomba, Nodokzao Supreme, Wineberiid, We ro and Escangalhado. Assisted by Zortor, Sir Jack Fastless, Gabriel Killrats, Mabzima, Hawker Destroyer, Rinnegan Supremo and Mago exterminador.",
+    "recordedAt": "2026-11-29T18:14:58.838Z"
   },
   {
     "id": "aprendiz de alquimiista|2026-11-27T16:03:15Z",
