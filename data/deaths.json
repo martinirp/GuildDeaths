@@ -1,5 +1,89 @@
 [
   {
+    "id": "ryokim voices|2026-11-29T22:59:47Z",
+    "type": "pve",
+    "character": "Ryokim Voices",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 316,
+    "time": "2026-11-29T22:59:47Z",
+    "killers": [
+      "mean lost soul"
+    ],
+    "reason": "Died at Level 316 by mean lost soul.",
+    "recordedAt": "2026-11-30T00:30:08.283Z"
+  },
+  {
+    "id": "ysmithe|2026-11-29T22:00:14Z",
+    "type": "pve",
+    "character": "Ysmithe",
+    "vocation": "Elite Knight",
+    "rank": "Member",
+    "level": 1015,
+    "time": "2026-11-29T22:00:14Z",
+    "killers": [
+      "cave chimera"
+    ],
+    "reason": "Died at Level 1015 by cave chimera.",
+    "recordedAt": "2026-11-30T00:34:41.798Z"
+  },
+  {
+    "id": "ryokim voices|2026-11-29T18:41:41Z",
+    "type": "pve",
+    "character": "Ryokim Voices",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 317,
+    "time": "2026-11-29T18:41:41Z",
+    "killers": [
+      "reality reaver"
+    ],
+    "reason": "Died at Level 317 by reality reaver.",
+    "recordedAt": "2026-11-30T00:30:08.283Z"
+  },
+  {
+    "id": "pally moraes|2026-11-29T12:39:13Z",
+    "type": "pve",
+    "character": "Pally Moraes",
+    "vocation": "Royal Paladin",
+    "rank": "Member",
+    "level": 573,
+    "time": "2026-11-29T12:39:13Z",
+    "killers": [
+      "orclops bloodbreaker"
+    ],
+    "reason": "Died at Level 573 by orclops bloodbreaker.",
+    "recordedAt": "2026-11-30T00:28:52.777Z"
+  },
+  {
+    "id": "ysmithe|2026-11-29T12:00:06Z",
+    "type": "pvp",
+    "character": "Ysmithe",
+    "vocation": "Elite Knight",
+    "rank": "Member",
+    "level": 1016,
+    "time": "2026-11-29T12:00:06Z",
+    "killers": [
+      "Ysmithe"
+    ],
+    "reason": "Killed at Level 1016 by Ysmithe.",
+    "recordedAt": "2026-11-30T00:34:41.798Z"
+  },
+  {
+    "id": "piirrallhosz|2026-11-29T10:07:42Z",
+    "type": "pve",
+    "character": "Piirrallhosz",
+    "vocation": "Master Sorcerer",
+    "rank": "Member",
+    "level": 845,
+    "time": "2026-11-29T10:07:42Z",
+    "killers": [
+      "falcon paladin"
+    ],
+    "reason": "Died at Level 845 by falcon paladin.",
+    "recordedAt": "2026-11-30T00:29:18.262Z"
+  },
+  {
     "id": "gosh endri|2026-11-29T08:13:08Z",
     "type": "pve",
     "character": "Gosh Endri",
@@ -124,6 +208,21 @@
     ],
     "reason": "Crushed at Level 382 by Fugiram com troco, Alfredo Bombiiinha, Mezenguinha Slayer, Miguel Patrao Ed, Ston Zharayost, Zarashalis Keritrana, Oblivionbo, Ignobanco, Darconyn, Decaying Healer, Foras Tero, Heea, Agent Sigi and druid familiar of Yano Kill. Assisted by Shath Sam, Rpe Fredbombaum and Kandelozo.",
     "recordedAt": "2026-11-29T18:17:25.836Z"
+  },
+  {
+    "id": "romopollis respblock|2026-11-29T01:12:09Z",
+    "type": "pvp",
+    "character": "Romopollis Respblock",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 344,
+    "time": "2026-11-29T01:12:09Z",
+    "killers": [
+      "Jonakz",
+      "flimsy lost soul"
+    ],
+    "reason": "Killed at Level 344 by Jonakz and flimsy lost soul.",
+    "recordedAt": "2026-11-30T00:29:57.570Z"
   },
   {
     "id": "maka cheira returned|2026-11-29T01:05:57Z",
@@ -279,6 +378,20 @@
     "recordedAt": "2026-11-29T09:26:58.808Z"
   },
   {
+    "id": "pjpraguinha|2026-11-28T23:11:27Z",
+    "type": "pve",
+    "character": "Pjpraguinha",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 433,
+    "time": "2026-11-28T23:11:27Z",
+    "killers": [
+      "The End Of Days"
+    ],
+    "reason": "Died at Level 433 by The End Of Days.",
+    "recordedAt": "2026-11-30T00:29:18.790Z"
+  },
+  {
     "id": "mullekotty|2026-11-28T22:45:26Z",
     "type": "pve",
     "character": "Mullekotty",
@@ -396,6 +509,18 @@
     "recordedAt": "2026-11-29T01:43:20.313Z"
   },
   {
+    "id": "do baar|2026-11-28T17:03:03Z",
+    "type": "pvp",
+    "character": "Do Baar",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 26,
+    "time": "2026-11-28T17:03:03Z",
+    "killers": [],
+    "reason": "Assisted by Haizoon, Ganig iz back, Hipy, Garguinha boavonts and Tyffex.",
+    "recordedAt": "2026-11-30T00:17:10.044Z"
+  },
+  {
     "id": "vor lan|2026-11-28T17:02:22Z",
     "type": "pve",
     "character": "Vor Lan",
@@ -436,6 +561,20 @@
     ],
     "reason": "Died at Level 262 by meandering mushroom.",
     "recordedAt": "2026-11-29T01:50:12.256Z"
+  },
+  {
+    "id": "lannax|2026-11-28T16:53:14Z",
+    "type": "pve",
+    "character": "Lannax",
+    "vocation": "Royal Paladin",
+    "rank": "Member",
+    "level": 721,
+    "time": "2026-11-28T16:53:14Z",
+    "killers": [
+      "sopping carcass"
+    ],
+    "reason": "Died at Level 721 by sopping carcass.",
+    "recordedAt": "2026-11-30T00:24:08.581Z"
   },
   {
     "id": "cur uja|2026-11-28T16:52:08Z",
@@ -1030,6 +1169,36 @@
     "recordedAt": "2026-11-29T09:28:39.668Z"
   },
   {
+    "id": "romopollis respblock|2026-11-28T15:25:54Z",
+    "type": "pvp",
+    "character": "Romopollis Respblock",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 344,
+    "time": "2026-11-28T15:25:54Z",
+    "killers": [
+      "Shadow Zerah",
+      "Sassazim",
+      "Low Macabro",
+      "Anjozzin Insano",
+      "Cotonas",
+      "Colim Smith",
+      "Mandatory vaccine mccreadyxx",
+      "Danvidel On Assombra",
+      "Mandatory Namechangeiiee",
+      "Rubini Politico",
+      "Society Man Dustin",
+      "Drakanizin",
+      "Ahito Druid",
+      "Cardinot On",
+      "Encore zjqieoijiqwe Bombinha",
+      "Borbiinha",
+      "Muhammad Adbul Rahiin"
+    ],
+    "reason": "Eliminated at Level 344 by Shadow Zerah, Sassazim, Low Macabro, Anjozzin Insano, Cotonas, Colim Smith, Mandatory vaccine mccreadyxx, Danvidel On Assombra, Mandatory Namechangeiiee, Rubini Politico, Society Man Dustin, Drakanizin, Ahito Druid, Cardinot On, Encore zjqieoijiqwe Bombinha, Borbiinha and Muhammad Adbul Rahiin. Assisted by Hizurak and Oh dios mio.",
+    "recordedAt": "2026-11-30T00:29:57.570Z"
+  },
+  {
     "id": "zortor|2026-11-28T15:25:34Z",
     "type": "pvp",
     "character": "Zortor",
@@ -1105,6 +1274,43 @@
     ],
     "reason": "Annihilated at Level 262 by Anjozzin Insano, Fixx Rubinete, Pulga Bombinha, Chumaquer, Colim Smith, Mandatory vaccine mccreadyxx, Lower Netdown, Danvidel On Assombra, Oblivionbo, Luizeras Gyn, Mandatory Namechangeiiee, Rubini Politico, Society Man Dustin, Drakanizin, Ahito Druid, Borbiinha, Sleeping Paladin, Sargor Arirosh, Muhammad Adbul Rahiin and Agent Sigi. Assisted by Lannax.",
     "recordedAt": "2026-11-29T01:50:12.256Z"
+  },
+  {
+    "id": "don jotaeme|2026-11-28T15:25:20Z",
+    "type": "pvp",
+    "character": "Don Jotaeme",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 421,
+    "time": "2026-11-28T15:25:20Z",
+    "killers": [
+      "Shadow Zerah",
+      "Sassazim",
+      "Low Macabro",
+      "Anjozzin Insano",
+      "Chumaquer",
+      "Colim Smith",
+      "Mandatory vaccine mccreadyxx",
+      "Lower Netdown",
+      "Danvidel On Assombra",
+      "Luizeras Gyn",
+      "Gota Contra Golpistas",
+      "Mandatory Namechangeiiee",
+      "Rubini Politico",
+      "Society Man Dustin",
+      "Drakanizin",
+      "Ahito Druid",
+      "Borbiinha",
+      "Sleeping Paladin",
+      "Ruthless Top Damage",
+      "We ro",
+      "Sargor Arirosh",
+      "Muhammad Adbul Rahiin",
+      "Fantasma Ed Maisdois",
+      "Gordoo Patrao"
+    ],
+    "reason": "Annihilated at Level 421 by Shadow Zerah, Sassazim, Low Macabro, Anjozzin Insano, Chumaquer, Colim Smith, Mandatory vaccine mccreadyxx, Lower Netdown, Danvidel On Assombra, Luizeras Gyn, Gota Contra Golpistas, Mandatory Namechangeiiee, Rubini Politico, Society Man Dustin, Drakanizin, Ahito Druid, Borbiinha, Sleeping Paladin, Ruthless Top Damage, We ro, Sargor Arirosh, Muhammad Adbul Rahiin, Fantasma Ed Maisdois and Gordoo Patrao. Assisted by Encore zjqieoijiqwe Bombinha.",
+    "recordedAt": "2026-11-30T00:17:10.280Z"
   },
   {
     "id": "quelibra bombinha|2026-11-28T15:24:38Z",
@@ -1220,6 +1426,44 @@
     "recordedAt": "2026-11-29T01:36:28.017Z"
   },
   {
+    "id": "lannax|2026-11-28T15:23:10Z",
+    "type": "pvp",
+    "character": "Lannax",
+    "vocation": "Royal Paladin",
+    "rank": "Member",
+    "level": 721,
+    "time": "2026-11-28T15:23:10Z",
+    "killers": [
+      "Shadow Zerah",
+      "Low Macabro",
+      "No Alfiler defender",
+      "Pousadao Isback",
+      "Soiiji",
+      "Cotonas",
+      "Lannax",
+      "Chumaquer",
+      "Mezenguinha Slayer",
+      "The Shazam",
+      "Lower Netdown",
+      "Zarashalis Keritrana",
+      "Danvidel On Assombra",
+      "Bolka",
+      "Gota Contra Golpistas",
+      "Society Man Dustin",
+      "Ahito Druid",
+      "Phcek Mordomo",
+      "Cardinot On",
+      "The Major Bomba",
+      "Sleeping Paladin",
+      "Diegod Rushando",
+      "Loro Kamado",
+      "Sargor Arirosh",
+      "Muhammad Adbul Rahiin"
+    ],
+    "reason": "Annihilated at Level 721 by Shadow Zerah, Low Macabro, No Alfiler defender, Pousadao Isback, Soiiji, Cotonas, Lannax, Chumaquer, Mezenguinha Slayer, The Shazam, Lower Netdown, Zarashalis Keritrana, Danvidel On Assombra, Bolka, Gota Contra Golpistas, Society Man Dustin, Ahito Druid, Phcek Mordomo, Cardinot On, The Major Bomba, Sleeping Paladin, Diegod Rushando, Loro Kamado, Sargor Arirosh and Muhammad Adbul Rahiin. Assisted by Hizurak and Mad ev.",
+    "recordedAt": "2026-11-30T00:24:08.581Z"
+  },
+  {
     "id": "lystolsz malandro|2026-11-28T15:23:05Z",
     "type": "pvp",
     "character": "Lystolsz Malandro",
@@ -1263,6 +1507,65 @@
     ],
     "reason": "Annihilated at Level 694 by Fugiram com troco, Shadow Zerah, Sassazim, Low Macabro, Fixx Rubinete, Soiiji, Cotonas, Chumaquer, Mezenguinha Slayer, Colim Smith, Lower Netdown, Mimado de jacabra, Zarashalis Keritrana, Danvidel On Assombra, Oblivionbo, Luizeras Gyn, Bolka, Gota Contra Golpistas, Mandatory Namechangeiiee, Tordo Nevinnyon, Wesclley, Society Man Dustin, Drakanizin, Ahito Druid, The Major Bomba, Sleeping Paladin, Diegod Rushando, Loro Kamado, Sargor Arirosh, Muhammad Adbul Rahiin, Fantasma Ed Maisdois and Gordoo Patrao. Assisted by Hizurak and Oh dios mio.",
     "recordedAt": "2026-11-29T09:28:39.668Z"
+  },
+  {
+    "id": "don jotaeme|2026-11-28T15:23:00Z",
+    "type": "pvp",
+    "character": "Don Jotaeme",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 421,
+    "time": "2026-11-28T15:23:00Z",
+    "killers": [
+      "Sassazim",
+      "Low Macabro",
+      "Fixx Rubinete",
+      "Colim Smith",
+      "Luizeras Gyn",
+      "Gota Contra Golpistas",
+      "Tordo Nevinnyon",
+      "Drakanizin",
+      "Ahito Druid",
+      "Sleeping Paladin",
+      "Loro Kamado",
+      "Gordoo Patrao"
+    ],
+    "reason": "Crushed at Level 421 by Sassazim, Low Macabro, Fixx Rubinete, Colim Smith, Luizeras Gyn, Gota Contra Golpistas, Tordo Nevinnyon, Drakanizin, Ahito Druid, Sleeping Paladin, Loro Kamado and Gordoo Patrao. Assisted by Hizurak, Lannax, Bluubiix, Cardinot On, Mad ev and Aser balaxc.",
+    "recordedAt": "2026-11-30T00:17:10.280Z"
+  },
+  {
+    "id": "romopollis respblock|2026-11-28T15:22:41Z",
+    "type": "pvp",
+    "character": "Romopollis Respblock",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 344,
+    "time": "2026-11-28T15:22:41Z",
+    "killers": [
+      "Fugiram com troco",
+      "Shadow Zerah",
+      "Soiiji",
+      "Colim Smith",
+      "Mimado de jacabra",
+      "Oblivionbo",
+      "Luizeras Gyn",
+      "Bolka",
+      "Mandatory Namechangeiiee",
+      "Tordo Nevinnyon",
+      "Wesclley",
+      "Society Man Dustin",
+      "Drakanizin",
+      "Ahito Druid",
+      "The Major Bomba",
+      "Sleeping Paladin",
+      "Diegod Rushando",
+      "Loro Kamado",
+      "Sargor Arirosh",
+      "Muhammad Adbul Rahiin",
+      "Agent Sigi"
+    ],
+    "reason": "Annihilated at Level 344 by Fugiram com troco, Shadow Zerah, Soiiji, Colim Smith, Mimado de jacabra, Oblivionbo, Luizeras Gyn, Bolka, Mandatory Namechangeiiee, Tordo Nevinnyon, Wesclley, Society Man Dustin, Drakanizin, Ahito Druid, The Major Bomba, Sleeping Paladin, Diegod Rushando, Loro Kamado, Sargor Arirosh, Muhammad Adbul Rahiin and Agent Sigi. Assisted by Hizurak and Oh dios mio.",
+    "recordedAt": "2026-11-30T00:29:57.570Z"
   },
   {
     "id": "superstar curujaa|2026-11-28T15:22:30Z",
@@ -1317,6 +1620,21 @@
     ],
     "reason": "Annihilated at Level 655 by Shadow Zerah, Anjozzin Insano, Fixx Rubinete, Soiiji, Cotonas, Chumaquer, Colim Smith, Kabuloso the killer, Mimado de jacabra, Danvidel On Assombra, Luizeras Gyn, Bolka, Gota Contra Golpistas, Mandatory Namechangeiiee, Tordo Nevinnyon, Wesclley, Society Man Dustin, Drakanizin, Ahito Druid, Diegod Rushando, Loro Kamado, Fantasma Ed Maisdois and Agent Sigi.",
     "recordedAt": "2026-11-29T01:48:54.640Z"
+  },
+  {
+    "id": "paraliser rush|2026-11-28T15:19:02Z",
+    "type": "pvp",
+    "character": "Paraliser rush",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 289,
+    "time": "2026-11-28T15:19:02Z",
+    "killers": [
+      "Ahito Druid",
+      "skeleton elite warrior"
+    ],
+    "reason": "Killed at Level 289 by Ahito Druid and skeleton elite warrior. Assisted by Aser balaxc.",
+    "recordedAt": "2026-11-30T00:28:53.146Z"
   },
   {
     "id": "zeppikz|2026-11-28T15:03:37Z",
@@ -1624,6 +1942,21 @@
     ],
     "reason": "Died at Level 265 by biting book.",
     "recordedAt": "2026-11-29T09:28:53.036Z"
+  },
+  {
+    "id": "romopollis respblock|2026-11-28T01:40:29Z",
+    "type": "pvp",
+    "character": "Romopollis Respblock",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 345,
+    "time": "2026-11-28T01:40:29Z",
+    "killers": [
+      "Goa Bebeca",
+      "sphinx"
+    ],
+    "reason": "Killed at Level 345 by Goa Bebeca and sphinx. Assisted by Zeppikz, Don Jotaeme, Tamon Dalan and Hillam Tankanada.",
+    "recordedAt": "2026-11-30T00:29:57.570Z"
   },
   {
     "id": "you goji|2026-11-28T01:39:19Z",
@@ -4354,6 +4687,20 @@
     "recordedAt": "2026-11-27T12:21:11.211Z"
   },
   {
+    "id": "recon watch|2026-11-27T05:46:51Z",
+    "type": "pve",
+    "character": "Recon watch",
+    "vocation": "Elite Knight",
+    "rank": "Member",
+    "level": 738,
+    "time": "2026-11-27T05:46:51Z",
+    "killers": [
+      "breach brood"
+    ],
+    "reason": "Died at Level 738 by breach brood.",
+    "recordedAt": "2026-11-30T00:29:56.759Z"
+  },
+  {
     "id": "struecker|2026-11-27T02:56:57Z",
     "type": "pvp",
     "character": "Struecker",
@@ -5098,6 +5445,25 @@
     ],
     "reason": "Slain at Level 306 by Breno Martiovsky, Zukkofy, Ruthless Top Damage, Shannon Arrumie, Muhammad Adbul Rahiin and Vedxedzik.",
     "recordedAt": "2026-11-27T12:28:21.376Z"
+  },
+  {
+    "id": "romopollis respblock|2026-11-26T21:54:28Z",
+    "type": "pvp",
+    "character": "Romopollis Respblock",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 345,
+    "time": "2026-11-26T21:54:28Z",
+    "killers": [
+      "Breno Martiovsky",
+      "Zukkofy",
+      "Ruthless Top Damage",
+      "Shannon Arrumie",
+      "Muhammad Adbul Rahiin",
+      "Vedxedzik"
+    ],
+    "reason": "Slain at Level 345 by Breno Martiovsky, Zukkofy, Ruthless Top Damage, Shannon Arrumie, Muhammad Adbul Rahiin and Vedxedzik.",
+    "recordedAt": "2026-11-30T00:29:57.570Z"
   },
   {
     "id": "internal gogita|2026-11-26T21:54:22Z",
@@ -8982,6 +9348,20 @@
     ],
     "reason": "Died at Level 930 by streaked devourer.",
     "recordedAt": "2026-11-25T09:15:00.032Z"
+  },
+  {
+    "id": "recon watch|2026-11-23T12:14:23Z",
+    "type": "pve",
+    "character": "Recon watch",
+    "vocation": "Elite Knight",
+    "rank": "Member",
+    "level": 736,
+    "time": "2026-11-23T12:14:23Z",
+    "killers": [
+      "reality reaver"
+    ],
+    "reason": "Died at Level 736 by reality reaver.",
+    "recordedAt": "2026-11-30T00:29:56.759Z"
   },
   {
     "id": "maaha|2026-11-23T11:44:51Z",
