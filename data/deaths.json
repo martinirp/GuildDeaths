@@ -1,5 +1,146 @@
 [
   {
+    "id": "juvizer torn|2026-11-30T19:10:27Z",
+    "type": "pve",
+    "character": "Juvizer Torn",
+    "vocation": "Master Sorcerer",
+    "rank": "Member",
+    "level": 281,
+    "time": "2026-11-30T19:10:27Z",
+    "killers": [
+      "bluebeak"
+    ],
+    "reason": "Died at Level 281 by bluebeak.",
+    "recordedAt": "2026-11-30T21:47:30.633Z"
+  },
+  {
+    "id": "sky sharola|2026-11-30T18:51:05Z",
+    "type": "pvp",
+    "character": "Sky Sharola",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 303,
+    "time": "2026-11-30T18:51:05Z",
+    "killers": [
+      "Pulga Bombinha",
+      "feral sphinx"
+    ],
+    "reason": "Killed at Level 303 by Pulga Bombinha and feral sphinx. Assisted by Monoxido Famosao, Killa Skillz and Rpe Fredbombaum.",
+    "recordedAt": "2026-11-30T21:57:32.911Z"
+  },
+  {
+    "id": "juvizer torn|2026-11-30T18:47:17Z",
+    "type": "pve",
+    "character": "Juvizer Torn",
+    "vocation": "Master Sorcerer",
+    "rank": "Member",
+    "level": 282,
+    "time": "2026-11-30T18:47:17Z",
+    "killers": [
+      "werehyaena"
+    ],
+    "reason": "Died at Level 282 by werehyaena.",
+    "recordedAt": "2026-11-30T21:47:30.633Z"
+  },
+  {
+    "id": "juvizer torn|2026-11-30T18:19:05Z",
+    "type": "pve",
+    "character": "Juvizer Torn",
+    "vocation": "Master Sorcerer",
+    "rank": "Member",
+    "level": 282,
+    "time": "2026-11-30T18:19:05Z",
+    "killers": [
+      "werehyaena"
+    ],
+    "reason": "Died at Level 282 by werehyaena.",
+    "recordedAt": "2026-11-30T21:47:30.633Z"
+  },
+  {
+    "id": "master'guns|2026-11-30T17:36:33Z",
+    "type": "pve",
+    "character": "Master'Guns",
+    "vocation": "Master Sorcerer",
+    "rank": "Member",
+    "level": 270,
+    "time": "2026-11-30T17:36:33Z",
+    "killers": [
+      "mammoth"
+    ],
+    "reason": "Died at Level 270 by mammoth.",
+    "recordedAt": "2026-11-30T21:51:40.287Z"
+  },
+  {
+    "id": "lub lubs|2026-11-30T17:21:30Z",
+    "type": "pve",
+    "character": "Lub lubs",
+    "vocation": "Royal Paladin",
+    "rank": "Member",
+    "level": 661,
+    "time": "2026-11-30T17:21:30Z",
+    "killers": [
+      "agony"
+    ],
+    "reason": "Died at Level 661 by agony.",
+    "recordedAt": "2026-11-30T21:50:24.587Z"
+  },
+  {
+    "id": "juvizer torn|2026-11-30T15:21:47Z",
+    "type": "pve",
+    "character": "Juvizer Torn",
+    "vocation": "Master Sorcerer",
+    "rank": "Member",
+    "level": 283,
+    "time": "2026-11-30T15:21:47Z",
+    "killers": [
+      "bluebeak"
+    ],
+    "reason": "Died at Level 283 by bluebeak.",
+    "recordedAt": "2026-11-30T21:47:30.633Z"
+  },
+  {
+    "id": "juvizer torn|2026-11-30T15:17:57Z",
+    "type": "pve",
+    "character": "Juvizer Torn",
+    "vocation": "Master Sorcerer",
+    "rank": "Member",
+    "level": 284,
+    "time": "2026-11-30T15:17:57Z",
+    "killers": [
+      "lion hydra"
+    ],
+    "reason": "Died at Level 284 by lion hydra.",
+    "recordedAt": "2026-11-30T21:47:30.633Z"
+  },
+  {
+    "id": "juvizer torn|2026-11-30T15:15:23Z",
+    "type": "pve",
+    "character": "Juvizer Torn",
+    "vocation": "Master Sorcerer",
+    "rank": "Member",
+    "level": 284,
+    "time": "2026-11-30T15:15:23Z",
+    "killers": [
+      "bluebeak"
+    ],
+    "reason": "Died at Level 284 by bluebeak.",
+    "recordedAt": "2026-11-30T21:47:30.633Z"
+  },
+  {
+    "id": "neri isback|2026-11-30T13:40:26Z",
+    "type": "pve",
+    "character": "Neri Isback",
+    "vocation": "Master Sorcerer",
+    "rank": "Member",
+    "level": 1606,
+    "time": "2026-11-30T13:40:26Z",
+    "killers": [
+      "sorcerer's apparition"
+    ],
+    "reason": "Died at Level 1606 by sorcerer's apparition.",
+    "recordedAt": "2026-11-30T21:52:43.928Z"
+  },
+  {
     "id": "garrukks|2026-11-30T04:37:18Z",
     "type": "pvp",
     "character": "Garrukks",
@@ -23,6 +164,67 @@
     ],
     "reason": "Crushed at Level 150 by Maga Agnas, Kawan Mododiabllo, Mezenguinha Slayer, Lower Netdown, Terrour Ziggy, Fantasma Vitimada Sociedade, Venzom, Mudrekz Patrocinamais Um, Luizz mage, Black Faire, Moon Retrozeroh and Mordechaj Aaron Blumsztajn.",
     "recordedAt": "2026-11-30T08:27:35.216Z"
+  },
+  {
+    "id": "mullekotty|2026-11-30T04:35:50Z",
+    "type": "pvp",
+    "character": "Mullekotty",
+    "vocation": "Royal Paladin",
+    "rank": "Member",
+    "level": 714,
+    "time": "2026-11-30T04:35:50Z",
+    "killers": [
+      "Mullekotty",
+      "Jonakz",
+      "Kawan Mododiabllo",
+      "Colim Smith",
+      "Lower Netdown",
+      "Terrour Ziggy",
+      "Fantasma Vitimada Sociedade",
+      "Venzom",
+      "Mordechaj Aaron Blumsztajn",
+      "Sargento Queiroz",
+      "Agent Sigi",
+      "Mudrekz Patrocinamais Um"
+    ],
+    "reason": "Crushed at Level 714 by Mullekotty, Jonakz, Kawan Mododiabllo, Colim Smith, Lower Netdown, Terrour Ziggy, Fantasma Vitimada Sociedade, Venzom, Mordechaj Aaron Blumsztajn, Sargento Queiroz, Agent Sigi and druid familiar of Mudrekz Patrocinamais Um. Assisted by Mulek Zica.",
+    "recordedAt": "2026-11-30T21:52:31.881Z"
+  },
+  {
+    "id": "mulek zica|2026-11-30T04:35:31Z",
+    "type": "pvp",
+    "character": "Mulek Zica",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 830,
+    "time": "2026-11-30T04:35:31Z",
+    "killers": [
+      "Mulek Zica",
+      "Maga Agnas",
+      "Ozzy Potee",
+      "Kajuferent Rilia",
+      "Kruxus on Jacabra",
+      "Jonakz",
+      "Kawan Mododiabllo",
+      "Mezenguinha Slayer",
+      "Colim Smith",
+      "Lower Netdown",
+      "Kiing Andreziinho",
+      "Terrour Ziggy",
+      "Fantasma Vitimada Sociedade",
+      "Venzom",
+      "Mudrekz Patrocinamais Um",
+      "Luizz mage",
+      "Black Faire",
+      "Moon Retrozeroh",
+      "Sorcerer Do Mau",
+      "Mordechaj Aaron Blumsztajn",
+      "Sargento Queiroz",
+      "Dizkovery",
+      "Agent Sigi"
+    ],
+    "reason": "Annihilated at Level 830 by Mulek Zica, Maga Agnas, Ozzy Potee, Kajuferent Rilia, Kruxus on Jacabra, Jonakz, Kawan Mododiabllo, Mezenguinha Slayer, Colim Smith, Lower Netdown, Kiing Andreziinho, Terrour Ziggy, Fantasma Vitimada Sociedade, Venzom, Mudrekz Patrocinamais Um, Luizz mage, Black Faire, Moon Retrozeroh, Sorcerer Do Mau, Mordechaj Aaron Blumsztajn, Sargento Queiroz, Dizkovery and Agent Sigi. Assisted by You Goji.",
+    "recordedAt": "2026-11-30T21:52:31.738Z"
   },
   {
     "id": "neri isback|2026-11-30T04:34:30Z",
@@ -91,6 +293,22 @@
     "recordedAt": "2026-11-30T08:32:12.046Z"
   },
   {
+    "id": "bluubiix|2026-11-30T01:32:19Z",
+    "type": "pvp",
+    "character": "Bluubiix",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 524,
+    "time": "2026-11-30T01:32:19Z",
+    "killers": [
+      "Magnifik Clau Clau",
+      "Silantex",
+      "gorger inferniarch"
+    ],
+    "reason": "Killed at Level 524 by Magnifik Clau Clau, Silantex and gorger inferniarch.",
+    "recordedAt": "2026-11-30T21:37:44.419Z"
+  },
+  {
     "id": "chapelino|2026-11-30T00:46:01Z",
     "type": "pvp",
     "character": "Chapelino",
@@ -135,6 +353,39 @@
     ],
     "reason": "Killed at Level 167 by Maga Agnas, Cronic Fechadocom Dejair and Foras Tero.",
     "recordedAt": "2026-11-30T08:25:52.455Z"
+  },
+  {
+    "id": "mighty anclay|2026-11-29T23:42:24Z",
+    "type": "pvp",
+    "character": "Mighty Anclay",
+    "vocation": "Elite Knight",
+    "rank": "Member",
+    "level": 627,
+    "time": "2026-11-29T23:42:24Z",
+    "killers": [
+      "Biglarsorce",
+      "Low Macabro",
+      "Mherlin",
+      "Soiiji",
+      "Defensor Chato",
+      "Makeerzin Abusadinho",
+      "Tannakka",
+      "Ignobanco",
+      "Decaying Healer",
+      "Critical Backstab",
+      "Mkee Reddington",
+      "Nolove Tributarista",
+      "Nodokzao Supreme",
+      "Foras Tero",
+      "Sorcerer Do Mau",
+      "Mighty Anclay",
+      "Mordechaj Aaron Blumsztajn",
+      "Rafa Despretencioso",
+      "Don Buddz",
+      "No Alfiler Invader"
+    ],
+    "reason": "Annihilated at Level 627 by Biglarsorce, Low Macabro, Mherlin, Soiiji, Defensor Chato, Makeerzin Abusadinho, Tannakka, Ignobanco, Decaying Healer, Critical Backstab, Mkee Reddington, Nolove Tributarista, Nodokzao Supreme, Foras Tero, Sorcerer Do Mau, Mighty Anclay, Mordechaj Aaron Blumsztajn, Rafa Despretencioso, Don Buddz and No Alfiler Invader.",
+    "recordedAt": "2026-11-30T21:52:17.812Z"
   },
   {
     "id": "ffa|2026-11-29T23:18:48Z",
@@ -310,6 +561,34 @@
     ],
     "reason": "Died at Level 504 by hulking prehemoth.",
     "recordedAt": "2026-11-30T08:27:09.852Z"
+  },
+  {
+    "id": "mayinbu|2026-11-29T19:48:33Z",
+    "type": "pve",
+    "character": "Mayinbu",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 225,
+    "time": "2026-11-29T19:48:33Z",
+    "killers": [
+      "headwalker"
+    ],
+    "reason": "Died at Level 225 by headwalker.",
+    "recordedAt": "2026-11-30T21:51:52.925Z"
+  },
+  {
+    "id": "mayinbu|2026-11-29T19:38:35Z",
+    "type": "pve",
+    "character": "Mayinbu",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 226,
+    "time": "2026-11-29T19:38:35Z",
+    "killers": [
+      "lion hydra"
+    ],
+    "reason": "Died at Level 226 by lion hydra.",
+    "recordedAt": "2026-11-30T21:51:52.925Z"
   },
   {
     "id": "mon kii nhoo|2026-11-29T19:23:54Z",
@@ -660,6 +939,30 @@
     "recordedAt": "2026-11-30T08:25:00.852Z"
   },
   {
+    "id": "sweety of hell|2026-11-29T01:06:50Z",
+    "type": "pvp",
+    "character": "Sweety Of Hell",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 337,
+    "time": "2026-11-29T01:06:50Z",
+    "killers": [
+      "Maga Agnas",
+      "Japah Fino Fino",
+      "Kruxus on Jacabra",
+      "Soiiji",
+      "Bashter Bombao",
+      "Prefeito Billionaire",
+      "Asha Arisenn",
+      "Oblivionbo",
+      "Nolove Tributarista",
+      "Black Faire",
+      "Dizkovery"
+    ],
+    "reason": "Crushed at Level 337 by Maga Agnas, Japah Fino Fino, Kruxus on Jacabra, Soiiji, Bashter Bombao, Prefeito Billionaire, Asha Arisenn, Oblivionbo, Nolove Tributarista, Black Faire and Dizkovery. Assisted by Tadin Swog, Champain, Rpe Fredbombaum, Lystolsz Malandro, Hillam Tankanada, Kandelozo and Werak Seliel.",
+    "recordedAt": "2026-11-30T21:58:23.426Z"
+  },
+  {
     "id": "maka cheira returned|2026-11-29T01:05:57Z",
     "type": "pvp",
     "character": "Maka Cheira Returned",
@@ -683,6 +986,31 @@
     ],
     "reason": "Crushed at Level 393 by Kastanic, Astra Queen, Jonakz, Soiiji, Mezenguinha Slayer, Arcanjo Daniel, Decaying Healer, Thebone Collector Zabojca, Hyoriinmaruu, We ro, Papirito and Alfredo Bombiinha. Assisted by Champain, Mon Kii Nhoo, Hillam Tankanada and Kandelozo.",
     "recordedAt": "2026-11-29T09:28:52.450Z"
+  },
+  {
+    "id": "jotaerry one|2026-11-29T01:05:18Z",
+    "type": "pvp",
+    "character": "Jotaerry One",
+    "vocation": "Master Sorcerer",
+    "rank": "Member",
+    "level": 333,
+    "time": "2026-11-29T01:05:18Z",
+    "killers": [
+      "Kastanic",
+      "Maguinho do churrasco",
+      "Mezenguinha Slayer",
+      "Boombeck",
+      "Jotao Bombinha",
+      "Arcanjo Daniel",
+      "Trallery",
+      "Thebone Collector Zabojca",
+      "Nervuura Bomb",
+      "Shrueckfyona",
+      "Kandelozo",
+      "Sweety Of Hell"
+    ],
+    "reason": "Crushed at Level 333 by Kastanic, Maguinho do churrasco, Mezenguinha Slayer, Boombeck, Jotao Bombinha, Arcanjo Daniel, Trallery, Thebone Collector Zabojca, Nervuura Bomb, Shrueckfyona, Kandelozo and Sweety Of Hell.",
+    "recordedAt": "2026-11-30T21:47:18.577Z"
   },
   {
     "id": "marquis mikolaj|2026-11-29T01:03:33Z",
@@ -1208,6 +1536,20 @@
     ],
     "reason": "Crushed at Level 349 by Fugiram com troco, Chumaquer, Og Ivar, Mandatory Namechangeiiee, Fraga Bombinha, Wesclley, Luu an, Ahito Druid, Loro Kamado, We ro, Hee eellzzzz and Agent Sigi.",
     "recordedAt": "2026-11-29T01:30:53.052Z"
+  },
+  {
+    "id": "jotaerry one|2026-11-28T16:24:36Z",
+    "type": "pve",
+    "character": "Jotaerry One",
+    "vocation": "Master Sorcerer",
+    "rank": "Member",
+    "level": 334,
+    "time": "2026-11-28T16:24:36Z",
+    "killers": [
+      "breach brood"
+    ],
+    "reason": "Died at Level 334 by breach brood.",
+    "recordedAt": "2026-11-30T21:47:18.577Z"
   },
   {
     "id": "carloseduardo|2026-11-28T16:22:32Z",
@@ -2033,6 +2375,31 @@
     ],
     "reason": "Slain at Level 262 by Vincent Cerol Finim, Killeerz, Otal do Fantasma, Wineberiid and Escangalhado.",
     "recordedAt": "2026-11-29T01:50:12.256Z"
+  },
+  {
+    "id": "bailao do sassa|2026-11-28T15:22:02Z",
+    "type": "pvp",
+    "character": "Bailao do Sassa",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 302,
+    "time": "2026-11-28T15:22:02Z",
+    "killers": [
+      "Chumaquer",
+      "Kabuloso the killer",
+      "Mimado de jacabra",
+      "Oblivionbo",
+      "Luizeras Gyn",
+      "Bolka",
+      "Tordo Nevinnyon",
+      "Wesclley",
+      "Society Man Dustin",
+      "Ahito Druid",
+      "The Major Bomba",
+      "Loro Kamado"
+    ],
+    "reason": "Crushed at Level 302 by Chumaquer, Kabuloso the killer, Mimado de jacabra, Oblivionbo, Luizeras Gyn, Bolka, Tordo Nevinnyon, Wesclley, Society Man Dustin, Ahito Druid, The Major Bomba and Loro Kamado.",
+    "recordedAt": "2026-11-30T21:37:09.158Z"
   },
   {
     "id": "quelibra bombinha|2026-11-28T15:21:40Z",
@@ -3584,6 +3951,24 @@
     "recordedAt": "2026-11-29T01:49:09.025Z"
   },
   {
+    "id": "bailao do sassa|2026-11-27T15:55:44Z",
+    "type": "pvp",
+    "character": "Bailao do Sassa",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 302,
+    "time": "2026-11-27T15:55:44Z",
+    "killers": [
+      "Soiiji",
+      "Tannakka",
+      "Wesclley",
+      "Thebone Collector Zabojca",
+      "We ro"
+    ],
+    "reason": "Slain at Level 302 by Soiiji, Tannakka, Wesclley, Thebone Collector Zabojca and We ro. Assisted by Stynnk Fellas, Mabzima and Peliczek Bombiczek.",
+    "recordedAt": "2026-11-30T21:37:09.159Z"
+  },
+  {
     "id": "juvizer torn|2026-11-27T15:55:37Z",
     "type": "pvp",
     "character": "Juvizer Torn",
@@ -4418,6 +4803,39 @@
     "recordedAt": "2026-11-29T09:29:44.793Z"
   },
   {
+    "id": "bailao do sassa|2026-11-27T15:54:04Z",
+    "type": "pvp",
+    "character": "Bailao do Sassa",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 302,
+    "time": "2026-11-27T15:54:04Z",
+    "killers": [
+      "Cronic Fechadocom Dejair",
+      "Fixx Rubinete",
+      "Bakaj Lando",
+      "Cotonas",
+      "Murillao Bombs",
+      "Chumaquer",
+      "Mchamineh",
+      "Mezenguinha Slayer",
+      "Mandatory vaccine mccreadyxx",
+      "Lower Netdown",
+      "Danvidel On Assombra",
+      "Luizeras Gyn",
+      "Maanuziita",
+      "Sanasio",
+      "Wesclley",
+      "Thebone Collector Zabojca",
+      "Drakanizin",
+      "Cardinot On",
+      "Encore zjqieoijiqwe Bombinha",
+      "Loro Kamado"
+    ],
+    "reason": "Annihilated at Level 302 by Cronic Fechadocom Dejair, Fixx Rubinete, Bakaj Lando, Cotonas, Murillao Bombs, Chumaquer, Mchamineh, Mezenguinha Slayer, Mandatory vaccine mccreadyxx, Lower Netdown, Danvidel On Assombra, Luizeras Gyn, Maanuziita, Sanasio, Wesclley, Thebone Collector Zabojca, Drakanizin, Cardinot On, Encore zjqieoijiqwe Bombinha and Loro Kamado. Assisted by Puga pina, Kajuferent Rilia, Fak Bomba Quatro, Prefeito Billionaire, Tiaguinho, Dwork, Vor Lan, Telenovela Queen, Mabzima and Mago exterminador.",
+    "recordedAt": "2026-11-30T21:37:09.159Z"
+  },
+  {
     "id": "stynnk fellas|2026-11-27T15:52:07Z",
     "type": "pvp",
     "character": "Stynnk Fellas",
@@ -4922,6 +5340,35 @@
     ],
     "reason": "Annihilated at Level 304 by Biglarsorce, Lady Quelibbra, Cronic Fechadocom Dejair, Tryzek Zabo Cowboy, Zombi of Hell, Gordaozovisk, Kajuferent Rilia, Bakaj Lando, Rusty Canalha, Pulga Bombinha, Cotonas, Murillao Bombs, Chumaquer, Mchamineh, Gbe Essi Klusejro, Mandatory vaccine mccreadyxx, Rabix Aloni, Destroy Freddy, Fraga Bombinha, Rubini Politico, Terrour Ziggy, Fantasma Vitimada Sociedade, Thebone Collector Zabojca, Zukkofy, Dougzk An Kadiq, Artorias Of Souls, Goa Bebeca, Cardinot On, Borbiinha, The Major Bomba, Black Faire, Loro Kamado, Papirito, Escangalhado and Wos Ed. Assisted by Juvizer Torn, Benzu Is Back, Don Jotaeme, Tiaguinho, Jotao Bombao, Mxiiis, Saints Zduna, Jurassic and Mago Geladeirabomb.",
     "recordedAt": "2026-11-28T20:38:38.379Z"
+  },
+  {
+    "id": "bailao do sassa|2026-11-27T15:44:37Z",
+    "type": "pvp",
+    "character": "Bailao do Sassa",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 302,
+    "time": "2026-11-27T15:44:37Z",
+    "killers": [
+      "Biglarsorce",
+      "Cotonas",
+      "Chumaquer",
+      "Mchamineh",
+      "Rabix Aloni",
+      "Gota Contra Golpistas",
+      "Rubini Politico",
+      "Fantasma Vitimada Sociedade",
+      "Thebone Collector Zabojca",
+      "Zukkofy",
+      "Dougzk An Kadiq",
+      "Goa Bebeca",
+      "Cardinot On",
+      "Encore zjqieoijiqwe Bombinha",
+      "The Major Bomba",
+      "Wineberiid"
+    ],
+    "reason": "Eliminated at Level 302 by Biglarsorce, Cotonas, Chumaquer, Mchamineh, Rabix Aloni, Gota Contra Golpistas, Rubini Politico, Fantasma Vitimada Sociedade, Thebone Collector Zabojca, Zukkofy, Dougzk An Kadiq, Goa Bebeca, Cardinot On, Encore zjqieoijiqwe Bombinha, The Major Bomba and Wineberiid. Assisted by Garra de Rato, Tadin Swog, Juvizer Torn, Don Jotaeme, Chaos Flaitt, Hawker Destroyer and Raulzikat Cuei Sete.",
+    "recordedAt": "2026-11-30T21:37:09.159Z"
   },
   {
     "id": "tepper livermore|2026-11-27T15:43:43Z",
@@ -8192,6 +8639,28 @@
     ],
     "reason": "Crushed at Level 490 by Cronic Fechadocom Dejair, Escadinha Sobe Ek, Bakaj Lando, Thayran Assombrado, Romanks, The Shazam, Habib Tnte, Hierrowns, Rabix Aloni, Lycanmare, Vaniix, We ro, Cookkie Monstah and sorcerer familiar of Rafa Despretencioso.",
     "recordedAt": "2026-11-26T02:41:51.035Z"
+  },
+  {
+    "id": "bailao do sassa|2026-11-25T17:51:18Z",
+    "type": "pvp",
+    "character": "Bailao do Sassa",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 302,
+    "time": "2026-11-25T17:51:18Z",
+    "killers": [
+      "Bakaj Lando",
+      "Thayran Assombrado",
+      "Romanks",
+      "Hierrowns",
+      "Weslotty Kamikaze",
+      "Encore zjqieoijiqwe Bombinha",
+      "Vaniix",
+      "Viliant",
+      "Rafa Despretencioso"
+    ],
+    "reason": "Slain at Level 302 by Bakaj Lando, Thayran Assombrado, Romanks, Hierrowns, Weslotty Kamikaze, Encore zjqieoijiqwe Bombinha, Vaniix, Viliant and Rafa Despretencioso.",
+    "recordedAt": "2026-11-30T21:37:09.159Z"
   },
   {
     "id": "oh dios mio|2026-11-25T17:50:09Z",
@@ -12722,6 +13191,36 @@
     ],
     "reason": "Killed at Level 716 by Oblivionbo and gore horn.",
     "recordedAt": "2026-11-20T07:47:44.235Z"
+  },
+  {
+    "id": "jotaerry one|2026-11-20T02:06:57Z",
+    "type": "pvp",
+    "character": "Jotaerry One",
+    "vocation": "Master Sorcerer",
+    "rank": "Member",
+    "level": 330,
+    "time": "2026-11-20T02:06:57Z",
+    "killers": [
+      "Knight Basculante",
+      "Mullekotty",
+      "Princesa Litrinho",
+      "Zig Blade",
+      "Zortor",
+      "Utobra Ascension Gui",
+      "Perdeu Boy",
+      "Nico Ultimatechar",
+      "Fenixsz Malandro",
+      "Megazord by Haizoon",
+      "Superstar Curujaa",
+      "Beerbatov",
+      "Lystolsz Malandro",
+      "Raulzikat Cuei Sete",
+      "King jefinho",
+      "Xinzos",
+      "Niko Niko Ni"
+    ],
+    "reason": "Eliminated at Level 330 by Knight Basculante, Mullekotty, Princesa Litrinho, Zig Blade, Zortor, Utobra Ascension Gui, Perdeu Boy, Nico Ultimatechar, Fenixsz Malandro, Megazord by Haizoon, Superstar Curujaa, Beerbatov, Lystolsz Malandro, Raulzikat Cuei Sete, King jefinho, Xinzos and Niko Niko Ni.",
+    "recordedAt": "2026-11-30T21:47:18.577Z"
   },
   {
     "id": "luiz archery|2026-11-20T01:42:33Z",
