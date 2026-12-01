@@ -1,5 +1,69 @@
 [
   {
+    "month": "2026-11",
+    "totalDeaths": 1523,
+    "total": [
+      {
+        "name": "Metralha Ninja",
+        "vocation": "Elder Druid",
+        "count": 31,
+        "lastLevel": 380
+      },
+      {
+        "name": "Chaponly",
+        "vocation": "Elder Druid",
+        "count": 28,
+        "lastLevel": 424
+      },
+      {
+        "name": "Superstar Curujaa",
+        "vocation": "Elder Druid",
+        "count": 21,
+        "lastLevel": 262
+      }
+    ],
+    "pvp": [
+      {
+        "name": "Superstar Curujaa",
+        "vocation": "Elder Druid",
+        "count": 15,
+        "lastLevel": 262
+      },
+      {
+        "name": "Attityd",
+        "vocation": "Elite Knight",
+        "count": 11,
+        "lastLevel": 346
+      },
+      {
+        "name": "Ocueistore Bombinha",
+        "vocation": "Elder Druid",
+        "count": 11,
+        "lastLevel": 714
+      }
+    ],
+    "pve": [
+      {
+        "name": "Chaponly",
+        "vocation": "Elder Druid",
+        "count": 28,
+        "lastLevel": 424
+      },
+      {
+        "name": "Metralha Ninja",
+        "vocation": "Elder Druid",
+        "count": 23,
+        "lastLevel": 380
+      },
+      {
+        "name": "Vitim do sus",
+        "vocation": "Royal Paladin",
+        "count": 11,
+        "lastLevel": 562
+      }
+    ]
+  },
+  {
     "month": "2026-10",
     "totalDeaths": 659,
     "total": [
