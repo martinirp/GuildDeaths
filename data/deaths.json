@@ -1,5 +1,76 @@
 [
   {
+    "id": "mago exterminador|2026-12-04T15:57:22Z",
+    "type": "pvp",
+    "character": "Mago exterminador",
+    "vocation": "Master Sorcerer",
+    "rank": "Member",
+    "level": 310,
+    "time": "2026-12-04T15:57:22Z",
+    "killers": [
+      "Darconyn",
+      "retching horror"
+    ],
+    "reason": "Killed at Level 310 by Darconyn and retching horror.",
+    "recordedAt": "2026-12-04T16:08:30.844Z"
+  },
+  {
+    "id": "minerin bombs|2026-12-04T14:19:40Z",
+    "type": "pvp",
+    "character": "Minerin Bombs",
+    "vocation": "Royal Paladin",
+    "rank": "Member",
+    "level": 1286,
+    "time": "2026-12-04T14:19:40Z",
+    "killers": [
+      "Minerin Bombs",
+      "infernal demon"
+    ],
+    "reason": "Killed at Level 1286 by Minerin Bombs and infernal demon.",
+    "recordedAt": "2026-12-04T16:09:32.953Z"
+  },
+  {
+    "id": "nico ultimatechar|2026-12-04T13:35:01Z",
+    "type": "pvp",
+    "character": "Nico Ultimatechar",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 26,
+    "time": "2026-12-04T13:35:01Z",
+    "killers": [],
+    "reason": "Assisted by Hiaguinz, Moreno de Hat, Lannax, Ferganixd and Frankie Ak.",
+    "recordedAt": "2026-12-04T16:09:59.064Z"
+  },
+  {
+    "id": "hintz bombinha|2026-12-04T11:05:46Z",
+    "type": "pve",
+    "character": "Hintz Bombinha",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 549,
+    "time": "2026-12-04T11:05:46Z",
+    "killers": [
+      "darklight construct"
+    ],
+    "reason": "Died at Level 549 by darklight construct.",
+    "recordedAt": "2026-12-04T16:04:23.551Z"
+  },
+  {
+    "id": "gaucholoko|2026-12-04T10:13:00Z",
+    "type": "pvp",
+    "character": "Gaucholoko",
+    "vocation": "Royal Paladin",
+    "rank": "Leader",
+    "level": 1704,
+    "time": "2026-12-04T10:13:00Z",
+    "killers": [
+      "Gaucholoko",
+      "brachiodemon"
+    ],
+    "reason": "Killed at Level 1704 by Gaucholoko and brachiodemon.",
+    "recordedAt": "2026-12-04T15:56:31.821Z"
+  },
+  {
     "id": "odibrapune bombab|2026-12-04T03:58:14Z",
     "type": "pvp",
     "character": "Odibrapune Bombab",
@@ -340,6 +411,27 @@
     "recordedAt": "2026-12-04T07:16:28.371Z"
   },
   {
+    "id": "laiam macauba bomba|2026-12-04T03:10:15Z",
+    "type": "pvp",
+    "character": "Laiam Macauba Bomba",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 482,
+    "time": "2026-12-04T03:10:15Z",
+    "killers": [
+      "Libraez",
+      "Maga Agnas",
+      "Magnifik Danyshiny",
+      "Gezafoko Geza Gezafoko",
+      "Luu an",
+      "Dougzk An Kadiq",
+      "Heea",
+      "Masai Enraivado"
+    ],
+    "reason": "Slain at Level 482 by Libraez, Maga Agnas, Magnifik Danyshiny, Gezafoko Geza Gezafoko, Luu an, Dougzk An Kadiq, Heea and Masai Enraivado.",
+    "recordedAt": "2026-12-04T16:06:51.764Z"
+  },
+  {
     "id": "hero weikath|2026-12-04T03:06:57Z",
     "type": "pvp",
     "character": "Hero Weikath",
@@ -645,6 +737,42 @@
     ],
     "reason": "Slain at Level 213 by Druid Zinho, Fixx Rubinete, Zarashalis Keritrana, Oblivionbo, Venzom, Heea, Elder Freyja, Fantasma Bomba Dois and paladin familiar of Sargento Queiroz.",
     "recordedAt": "2026-12-04T07:17:48.067Z"
+  },
+  {
+    "id": "mini morenocinco|2026-12-04T03:02:18Z",
+    "type": "pvp",
+    "character": "Mini Morenocinco",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 414,
+    "time": "2026-12-04T03:02:18Z",
+    "killers": [
+      "Libraez",
+      "Kajuferent Rilia",
+      "King Athila",
+      "Pulga Bombinha",
+      "Ciel Mlkzica",
+      "Yagami Poderoso",
+      "Raafazerah Quelibra Bombinha",
+      "Kabuloso the killer",
+      "Mandatory vaccine mccreadyxx",
+      "Rektby Emiehssi",
+      "Arcanjo Daniel",
+      "Zarashalis Keritrana",
+      "No Alfiler Pune",
+      "Mandatory Namechangeiiee",
+      "Daasher Strike",
+      "Luu an",
+      "Dougzk An Kadiq",
+      "Mudrekz Patrocinamais Um",
+      "Sargento Queiroz",
+      "Papirito",
+      "Masai Enraivado",
+      "Fantasma Bomba Dois",
+      "Moon Retrozeroh"
+    ],
+    "reason": "Annihilated at Level 414 by Libraez, Kajuferent Rilia, King Athila, Pulga Bombinha, Ciel Mlkzica, Yagami Poderoso, Raafazerah Quelibra Bombinha, Kabuloso the killer, Mandatory vaccine mccreadyxx, Rektby Emiehssi, Arcanjo Daniel, Zarashalis Keritrana, No Alfiler Pune, Mandatory Namechangeiiee, Daasher Strike, Luu an, Dougzk An Kadiq, Mudrekz Patrocinamais Um, Sargento Queiroz, Papirito, Masai Enraivado, Fantasma Bomba Dois and sorcerer familiar of Moon Retrozeroh. Assisted by Mullekotty, Druid Zinho, Lady Wezoa and Shrueckfyona.",
+    "recordedAt": "2026-12-04T16:09:33.135Z"
   },
   {
     "id": "sorcerer of rafael|2026-12-04T03:02:01Z",
@@ -1476,6 +1604,20 @@
     "recordedAt": "2026-12-04T07:15:22.658Z"
   },
   {
+    "id": "rapido rasteiro|2026-12-04T01:17:23Z",
+    "type": "pve",
+    "character": "Rapido Rasteiro",
+    "vocation": "Sorcerer",
+    "rank": "Member",
+    "level": 34,
+    "time": "2026-12-04T01:17:23Z",
+    "killers": [
+      "scorpion"
+    ],
+    "reason": "Died at Level 34 by scorpion.",
+    "recordedAt": "2026-12-04T16:12:28.454Z"
+  },
+  {
     "id": "previato balaboa|2026-12-03T23:47:22Z",
     "type": "pve",
     "character": "Previato Balaboa",
@@ -1599,6 +1741,46 @@
     ],
     "reason": "Died at Level 492 by true frost flower asura.",
     "recordedAt": "2026-12-04T07:13:53.864Z"
+  },
+  {
+    "id": "almocinho secreto|2026-12-03T18:24:49Z",
+    "type": "pvp",
+    "character": "Almocinho Secreto",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 1012,
+    "time": "2026-12-03T18:24:49Z",
+    "killers": [
+      "Fabin Poderoso",
+      "Phcek",
+      "Magnifik Ekdany",
+      "Primo Rodzin",
+      "Sassazim",
+      "Hookah King Kill",
+      "Magnifik Danyshiny",
+      "No Alfiler defender",
+      "Fixx Rubinete",
+      "Pulga Bombinha",
+      "Magico Drunka",
+      "Miojo Crusher",
+      "Raijin Obscuro",
+      "Kronasz",
+      "The Shazam",
+      "Hierrowns",
+      "Lower Netdown",
+      "Weslotty Kamikaze",
+      "Lycanmare",
+      "Sanasio",
+      "Saint Hillz",
+      "Doutrinador De Goticas",
+      "Bosspoints Gems Cores",
+      "Society Man Dustin",
+      "Claudineeeeeei",
+      "Fantasma Ed Maisdois",
+      "Peliczek Bombiczek"
+    ],
+    "reason": "Annihilated at Level 1012 by Fabin Poderoso, Phcek, Magnifik Ekdany, Primo Rodzin, Sassazim, Hookah King Kill, Magnifik Danyshiny, No Alfiler defender, Fixx Rubinete, Pulga Bombinha, Magico Drunka, Miojo Crusher, Raijin Obscuro, Kronasz, The Shazam, Hierrowns, Lower Netdown, Weslotty Kamikaze, Lycanmare, Sanasio, Saint Hillz, Doutrinador De Goticas, Bosspoints Gems Cores, Society Man Dustin, Claudineeeeeei, Fantasma Ed Maisdois and Peliczek Bombiczek.",
+    "recordedAt": "2026-12-04T15:56:57.118Z"
   },
   {
     "id": "shondemu|2026-12-03T18:24:45Z",
@@ -1854,6 +2036,39 @@
     ],
     "reason": "Crushed at Level 312 by Shadow Zerah, Fixx Rubinete, Gbe Essi Klusejro, Lycanmare, Gota Contra Golpistas, Thebone Collector Zabojca, Bubu Ue, Gatunerah, Ciskinhoo, Silantex, Fantasma Bomba Um and Alfredo Bombinha.",
     "recordedAt": "2026-12-04T07:17:48.436Z"
+  },
+  {
+    "id": "vor lan|2026-12-03T16:18:22Z",
+    "type": "pvp",
+    "character": "Vor Lan",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 565,
+    "time": "2026-12-03T16:18:22Z",
+    "killers": [
+      "Megume Assombrada",
+      "Shadow Zerah",
+      "Mherlin",
+      "Bagula Doidow",
+      "Cotonas",
+      "Yagami Poderoso",
+      "Chumaquer",
+      "Nyef Cadebrinha",
+      "Mandatory vaccine mccreadyxx",
+      "Dzieeweczka",
+      "Lycanmare",
+      "Fantasma Vitimada Sociedade",
+      "Thebone Collector Zabojca",
+      "Mkee Reddington",
+      "Ciskinhoo",
+      "Diabel Bez Litosci",
+      "Rafa Despretencioso",
+      "Fantasma Bomba Um",
+      "Cha Cha Slide",
+      "Alfredo Bombinha"
+    ],
+    "reason": "Annihilated at Level 565 by Megume Assombrada, Shadow Zerah, Mherlin, Bagula Doidow, Cotonas, Yagami Poderoso, Chumaquer, Nyef Cadebrinha, Mandatory vaccine mccreadyxx, Dzieeweczka, Lycanmare, Fantasma Vitimada Sociedade, Thebone Collector Zabojca, Mkee Reddington, Ciskinhoo, Diabel Bez Litosci, Rafa Despretencioso, Fantasma Bomba Um, Cha Cha Slide and Alfredo Bombinha.",
+    "recordedAt": "2026-12-04T16:16:36.750Z"
   },
   {
     "id": "noxiuz|2026-12-03T16:18:17Z",
