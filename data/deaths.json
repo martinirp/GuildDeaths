@@ -1,5 +1,208 @@
 [
   {
+    "id": "bromi|2026-12-09T18:55:50Z",
+    "type": "pvp",
+    "character": "Bromi",
+    "vocation": "Master Sorcerer",
+    "rank": "Member",
+    "level": 530,
+    "time": "2026-12-09T18:55:50Z",
+    "killers": [
+      "King Athila",
+      "Kronasz",
+      "Fantasma Ed Maisdois",
+      "Fantasma Bomba Quatro",
+      "Fantasma Bomba Seis"
+    ],
+    "reason": "Slain at Level 530 by King Athila, Kronasz, Fantasma Ed Maisdois, Fantasma Bomba Quatro and Fantasma Bomba Seis.",
+    "recordedAt": "2026-12-09T21:08:27.041Z"
+  },
+  {
+    "id": "vinix malandro|2026-12-09T13:28:44Z",
+    "type": "pve",
+    "character": "Vinix Malandro",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 361,
+    "time": "2026-12-09T13:28:44Z",
+    "killers": [
+      "branchy crawler"
+    ],
+    "reason": "Died at Level 361 by branchy crawler.",
+    "recordedAt": "2026-12-09T21:26:40.723Z"
+  },
+  {
+    "id": "im not alvariyo|2026-12-09T12:54:08Z",
+    "type": "pvp",
+    "character": "Im Not Alvariyo",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 414,
+    "time": "2026-12-09T12:54:08Z",
+    "killers": [
+      "Boybomb",
+      "Low Macabro",
+      "No Alfiler defender",
+      "Jonakz",
+      "Thayran Assombrado",
+      "Raijin Obscuro",
+      "Sorry me",
+      "Hierrowns",
+      "Kabuloso the killer",
+      "Prefeito Billionaire",
+      "Danvidel On Assombra",
+      "Time Aggregator",
+      "Gota Contra Golpistas",
+      "King Wesley",
+      "Destroy Freddy",
+      "Wesclley",
+      "Society Man Dustin",
+      "Drakanizin",
+      "Ahito Druid",
+      "Cardinot On",
+      "Nabengala Nomercy",
+      "Shevame Bela",
+      "Hyoriinmaruu",
+      "Viliant",
+      "King Brayan",
+      "Sargento Queiroz",
+      "Kazane Hiyori",
+      "Fantasma Bomba Seis"
+    ],
+    "reason": "Annihilated at Level 414 by Boybomb, Low Macabro, No Alfiler defender, Jonakz, Thayran Assombrado, Raijin Obscuro, Sorry me, Hierrowns, Kabuloso the killer, Prefeito Billionaire, Danvidel On Assombra, Time Aggregator, Gota Contra Golpistas, King Wesley, Destroy Freddy, Wesclley, Society Man Dustin, Drakanizin, Ahito Druid, Cardinot On, Nabengala Nomercy, Shevame Bela, Hyoriinmaruu, Viliant, King Brayan, Sargento Queiroz, Kazane Hiyori and Fantasma Bomba Seis. Assisted by Digo Bombinha Dominado, Oquelibraland Bomba, Sangreal Cuneo, Mago Frigideira, Luca the White and Catra Boladaum.",
+    "recordedAt": "2026-12-09T21:14:15.786Z"
+  },
+  {
+    "id": "deal bombinha|2026-12-09T12:51:21Z",
+    "type": "pvp",
+    "character": "Deal Bombinha",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 1154,
+    "time": "2026-12-09T12:51:21Z",
+    "killers": [
+      "Anjozzin Insano",
+      "Fixx Rubinete",
+      "Bagula Doidow",
+      "King Athila",
+      "Cotonas",
+      "Thayran Assombrado",
+      "Raijin Obscuro",
+      "Kronasz",
+      "Hierrowns",
+      "Kabuloso the killer",
+      "Prefeito Billionaire",
+      "Weslotty Kamikaze",
+      "Asha Arisenn",
+      "Time Aggregator",
+      "Gota Contra Golpistas",
+      "King Wesley",
+      "Terrour Ziggy",
+      "Saint Hillz",
+      "Wesclley",
+      "Thebone Collector Zabojca",
+      "Ramoonzyn Pune",
+      "Ahito Druid",
+      "Goa Bebeca",
+      "Cardinot On",
+      "Sabugo Bomb Quelibra",
+      "Neo of Hell",
+      "Hyoriinmaruu",
+      "We ro",
+      "Shannon Arrumie",
+      "King Brayan",
+      "Sargento Queiroz",
+      "Gordoo Patrao",
+      "Don Buddz"
+    ],
+    "reason": "Annihilated at Level 1154 by Anjozzin Insano, Fixx Rubinete, Bagula Doidow, King Athila, Cotonas, Thayran Assombrado, Raijin Obscuro, Kronasz, Hierrowns, Kabuloso the killer, Prefeito Billionaire, Weslotty Kamikaze, Asha Arisenn, Time Aggregator, Gota Contra Golpistas, King Wesley, Terrour Ziggy, Saint Hillz, Wesclley, Thebone Collector Zabojca, Ramoonzyn Pune, Ahito Druid, Goa Bebeca, Cardinot On, Sabugo Bomb Quelibra, Neo of Hell, Hyoriinmaruu, We ro, Shannon Arrumie, King Brayan, Sargento Queiroz, Gordoo Patrao and Don Buddz. Assisted by Low Macabro, Shev'Sorcerer, Digo Bombinha Dominado, Sangreal Cuneo, Mago Frigideira, Ozecuei Bombinha, Luca the White, Vrsixt and Catra Boladaum.",
+    "recordedAt": "2026-12-09T21:09:41.525Z"
+  },
+  {
+    "id": "mabzima|2026-12-09T12:49:34Z",
+    "type": "pvp",
+    "character": "Mabzima",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 357,
+    "time": "2026-12-09T12:49:34Z",
+    "killers": [
+      "Hierrowns",
+      "Goa Bebeca",
+      "Kazane Hiyori",
+      "Fantasma Bomba Seis"
+    ],
+    "reason": "Killed at Level 357 by Hierrowns, Goa Bebeca, Kazane Hiyori and Fantasma Bomba Seis. Assisted by Shev'Sorcerer, Digo Bombinha Dominado, Sangreal Cuneo and Catra Boladaum.",
+    "recordedAt": "2026-12-09T21:16:58.653Z"
+  },
+  {
+    "id": "im not alvariyo|2026-12-09T12:47:02Z",
+    "type": "pvp",
+    "character": "Im Not Alvariyo",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 26,
+    "time": "2026-12-09T12:47:02Z",
+    "killers": [],
+    "reason": "Assisted by Shev'Sorcerer, Digo Bombinha Dominado, Guimba Bombinha, Henrikzs, Ozecuei Bombinha, Sio Maybe, Mabzima, Deal Bombinha, Luca the White, Vrsixt and Catra Boladaum.",
+    "recordedAt": "2026-12-09T21:14:15.786Z"
+  },
+  {
+    "id": "mabzima|2026-12-09T12:47:02Z",
+    "type": "pvp",
+    "character": "Mabzima",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 357,
+    "time": "2026-12-09T12:47:02Z",
+    "killers": [
+      "Sabugo Bomb Quelibra",
+      "Fantasma Bomba cinco"
+    ],
+    "reason": "Killed at Level 357 by Sabugo Bomb Quelibra and Fantasma Bomba cinco. Assisted by Shev'Sorcerer, Digo Bombinha Dominado, Guimba Bombinha, Mago Frigideira, Ozecuei Bombinha, Deal Bombinha, Luca the White, Vrsixt and Catra Boladaum.",
+    "recordedAt": "2026-12-09T21:16:58.653Z"
+  },
+  {
+    "id": "im not alvariyo|2026-12-09T12:42:34Z",
+    "type": "pvp",
+    "character": "Im Not Alvariyo",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 26,
+    "time": "2026-12-09T12:42:34Z",
+    "killers": [],
+    "reason": "Assisted by Dieguiin Moskitao, Flautista da Pexxte, Guimba Bombinha, Henrikzs, Ma maina, Mxiiis and Mad ev.",
+    "recordedAt": "2026-12-09T21:14:15.786Z"
+  },
+  {
+    "id": "vinix malandro|2026-12-09T11:37:43Z",
+    "type": "pve",
+    "character": "Vinix Malandro",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 361,
+    "time": "2026-12-09T11:37:43Z",
+    "killers": [
+      "turbulent elemental"
+    ],
+    "reason": "Died at Level 361 by turbulent elemental.",
+    "recordedAt": "2026-12-09T21:26:40.723Z"
+  },
+  {
+    "id": "danone volpe|2026-12-09T09:09:34Z",
+    "type": "pve",
+    "character": "Danone Volpe",
+    "vocation": "Exalted Monk",
+    "rank": "Member",
+    "level": 713,
+    "time": "2026-12-09T09:09:34Z",
+    "killers": [
+      "ink blob"
+    ],
+    "reason": "Died at Level 713 by ink blob.",
+    "recordedAt": "2026-12-09T21:09:40.690Z"
+  },
+  {
     "id": "fak bomba quatro|2026-12-09T04:23:58Z",
     "type": "pve",
     "character": "Fak Bomba Quatro",
@@ -297,6 +500,21 @@
     ],
     "reason": "Crushed at Level 1286 by Magnifik Masvis, Dejairzin, Soiji, Fabin Poderoso, Pune Errepebombinha, Magnifik Danyveiosair, Pune Bombaed, Shoockerzim, Ferobra Bombasso, Phcek Mordomo and Claudineeeeeei. Assisted by Jotao Bombao.",
     "recordedAt": "2026-12-09T06:18:01.858Z"
+  },
+  {
+    "id": "ceech chong arwenn|2026-12-08T22:25:00Z",
+    "type": "pvp",
+    "character": "Ceech Chong Arwenn",
+    "vocation": "Master Sorcerer",
+    "rank": "Member",
+    "level": 243,
+    "time": "2026-12-08T22:25:00Z",
+    "killers": [
+      "Ceech Chong Arwenn",
+      "glooth anemone"
+    ],
+    "reason": "Killed at Level 243 by Ceech Chong Arwenn and glooth anemone.",
+    "recordedAt": "2026-12-09T21:08:40.494Z"
   },
   {
     "id": "tartaruga zica|2026-12-08T22:09:57Z",
@@ -1046,6 +1264,29 @@
     "recordedAt": "2026-12-09T06:20:30.198Z"
   },
   {
+    "id": "zaniepokojony|2026-12-08T17:21:40Z",
+    "type": "pvp",
+    "character": "Zaniepokojony",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 213,
+    "time": "2026-12-08T17:21:40Z",
+    "killers": [
+      "Phcek",
+      "Astra Queen",
+      "Alfreds Love",
+      "Jonakz",
+      "Lower Netdown",
+      "Pune Edbombinhatres",
+      "Goa Bebeca",
+      "We ro",
+      "Claudineeeeeei",
+      "Fantasma Bomba Um"
+    ],
+    "reason": "Crushed at Level 213 by Phcek, Astra Queen, Alfreds Love, Jonakz, Lower Netdown, Pune Edbombinhatres, Goa Bebeca, We ro, Claudineeeeeei and Fantasma Bomba Um.",
+    "recordedAt": "2026-12-09T21:27:28.254Z"
+  },
+  {
     "id": "cueistore bombinha|2026-12-08T17:21:23Z",
     "type": "pvp",
     "character": "Cueistore Bombinha",
@@ -1070,6 +1311,28 @@
     ],
     "reason": "Crushed at Level 557 by Dura Nock, Fabin Poderoso, Phcek, Astra Queen, Alfreds Love, Jonakz, Hierrowns, Lower Netdown, Pune Edbombinhatres, Goa Bebeca, We ro, Claudineeeeeei and Fantasma Bomba Seis.",
     "recordedAt": "2026-12-08T21:48:24.262Z"
+  },
+  {
+    "id": "catra boladaum|2026-12-08T17:20:51Z",
+    "type": "pvp",
+    "character": "Catra Boladaum",
+    "vocation": "Master Sorcerer",
+    "rank": "Member",
+    "level": 518,
+    "time": "2026-12-08T17:20:51Z",
+    "killers": [
+      "Phcek",
+      "Astra Queen",
+      "Alfreds Love",
+      "Jonakz",
+      "Hierrowns",
+      "Pune Edbombinhatres",
+      "Goa Bebeca",
+      "Claudineeeeeei",
+      "Fantasma Bomba Seis"
+    ],
+    "reason": "Slain at Level 518 by Phcek, Astra Queen, Alfreds Love, Jonakz, Hierrowns, Pune Edbombinhatres, Goa Bebeca, Claudineeeeeei and Fantasma Bomba Seis.",
+    "recordedAt": "2026-12-09T21:08:40.135Z"
   },
   {
     "id": "marquis mikolaj|2026-12-08T17:09:32Z",
@@ -1418,6 +1681,20 @@
     ],
     "reason": "Died at Level 397 by crusader.",
     "recordedAt": "2026-12-09T06:17:49.019Z"
+  },
+  {
+    "id": "luan az|2026-12-08T13:44:20Z",
+    "type": "pve",
+    "character": "Luan Az",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 121,
+    "time": "2026-12-08T13:44:20Z",
+    "killers": [
+      "thanatursus"
+    ],
+    "reason": "Died at Level 121 by thanatursus.",
+    "recordedAt": "2026-12-09T21:16:32.536Z"
   },
   {
     "id": "quelibra bombinha|2026-12-08T05:35:36Z",
@@ -1779,6 +2056,37 @@
     "recordedAt": "2026-12-08T09:56:39.786Z"
   },
   {
+    "id": "bromi|2026-12-08T00:12:48Z",
+    "type": "pvp",
+    "character": "Bromi",
+    "vocation": "Master Sorcerer",
+    "rank": "Member",
+    "level": 529,
+    "time": "2026-12-08T00:12:48Z",
+    "killers": [
+      "Hookah King Kill",
+      "Mherlin",
+      "Iexival lcezarl lexival",
+      "Luchador",
+      "Lyukaah",
+      "Lady Wezoa",
+      "Magico Drunka",
+      "Raijin Obscuro",
+      "Kronasz",
+      "Gbe Essi Klusejro",
+      "The Shazam",
+      "Og Ivar",
+      "Kabuloso the killer",
+      "Arcanjo Daniel",
+      "Kiing Andreziinho",
+      "No Alfiler Pune",
+      "Hyoriinmaruu",
+      "Papirito"
+    ],
+    "reason": "Eliminated at Level 529 by Hookah King Kill, Mherlin, Iexival lcezarl lexival, Luchador, Lyukaah, Lady Wezoa, Magico Drunka, Raijin Obscuro, Kronasz, Gbe Essi Klusejro, The Shazam, Og Ivar, Kabuloso the killer, Arcanjo Daniel, Kiing Andreziinho, No Alfiler Pune, Hyoriinmaruu and Papirito.",
+    "recordedAt": "2026-12-09T21:08:27.041Z"
+  },
+  {
     "id": "yotah|2026-12-07T23:58:26Z",
     "type": "pve",
     "character": "Yotah",
@@ -2097,6 +2405,34 @@
     ],
     "reason": "Died at Level 410 by werelioness.",
     "recordedAt": "2026-12-09T06:18:02.028Z"
+  },
+  {
+    "id": "luan az|2026-12-07T05:56:59Z",
+    "type": "pve",
+    "character": "Luan Az",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 120,
+    "time": "2026-12-07T05:56:59Z",
+    "killers": [
+      "vile grandmaster"
+    ],
+    "reason": "Died at Level 120 by vile grandmaster.",
+    "recordedAt": "2026-12-09T21:16:32.536Z"
+  },
+  {
+    "id": "luan az|2026-12-07T04:23:30Z",
+    "type": "pve",
+    "character": "Luan Az",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 117,
+    "time": "2026-12-07T04:23:30Z",
+    "killers": [
+      "fire"
+    ],
+    "reason": "Died at Level 117 by fire.",
+    "recordedAt": "2026-12-09T21:16:32.536Z"
   },
   {
     "id": "valdano makkers|2026-12-07T02:56:59Z",
@@ -6573,6 +6909,20 @@
     "recordedAt": "2026-12-08T09:53:40.505Z"
   },
   {
+    "id": "luan az|2026-12-06T16:24:12Z",
+    "type": "pve",
+    "character": "Luan Az",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 118,
+    "time": "2026-12-06T16:24:12Z",
+    "killers": [
+      "renegade knight"
+    ],
+    "reason": "Died at Level 118 by renegade knight.",
+    "recordedAt": "2026-12-09T21:16:32.536Z"
+  },
+  {
     "id": "clubwinng|2026-12-06T16:11:59Z",
     "type": "pve",
     "character": "Clubwinng",
@@ -8701,6 +9051,20 @@
     ],
     "reason": "Died at Level 1081 by darklight emitter.",
     "recordedAt": "2026-12-06T19:30:52.425Z"
+  },
+  {
+    "id": "luan az|2026-12-06T12:03:29Z",
+    "type": "pve",
+    "character": "Luan Az",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 117,
+    "time": "2026-12-06T12:03:29Z",
+    "killers": [
+      "vicious squire"
+    ],
+    "reason": "Died at Level 117 by vicious squire.",
+    "recordedAt": "2026-12-09T21:16:32.536Z"
   },
   {
     "id": "atsaz|2026-12-06T10:32:44Z",
