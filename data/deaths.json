@@ -29,6 +29,20 @@
     "recordedAt": "2026-12-18T08:02:11.353Z"
   },
   {
+    "id": "monks king|2026-12-18T03:20:44Z",
+    "type": "pve",
+    "character": "Monks King",
+    "vocation": "Exalted Monk",
+    "rank": "Member",
+    "level": 841,
+    "time": "2026-12-18T03:20:44Z",
+    "killers": [
+      "raubritter skirmisher"
+    ],
+    "reason": "Died at Level 841 by raubritter skirmisher.",
+    "recordedAt": "2026-12-18T14:49:32.561Z"
+  },
+  {
     "id": "ministro irritado|2026-12-18T03:02:27Z",
     "type": "pvp",
     "character": "Ministro Irritado",
