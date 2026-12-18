@@ -1,5 +1,126 @@
 [
   {
+    "id": "ministro irritado|2026-12-18T04:37:08Z",
+    "type": "pvp",
+    "character": "Ministro Irritado",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 312,
+    "time": "2026-12-18T04:37:08Z",
+    "killers": [
+      "Bombinha Chutadora",
+      "sphinx"
+    ],
+    "reason": "Killed at Level 312 by Bombinha Chutadora and sphinx.",
+    "recordedAt": "2026-12-18T08:00:57.239Z"
+  },
+  {
+    "id": "riseek eternal|2026-12-18T03:41:23Z",
+    "type": "pve",
+    "character": "Riseek Eternal",
+    "vocation": "Royal Paladin",
+    "rank": "Member",
+    "level": 534,
+    "time": "2026-12-18T03:41:23Z",
+    "killers": [
+      "mean lost soul"
+    ],
+    "reason": "Died at Level 534 by mean lost soul.",
+    "recordedAt": "2026-12-18T08:02:11.353Z"
+  },
+  {
+    "id": "ministro irritado|2026-12-18T03:02:27Z",
+    "type": "pvp",
+    "character": "Ministro Irritado",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 312,
+    "time": "2026-12-18T03:02:27Z",
+    "killers": [
+      "Ministro Irritado",
+      "Nodokzao Supreme",
+      "Dinarte Pune"
+    ],
+    "reason": "Killed at Level 312 by Ministro Irritado, Nodokzao Supreme and Dinarte Pune.",
+    "recordedAt": "2026-12-18T08:00:57.239Z"
+  },
+  {
+    "id": "ministro irritado|2026-12-18T02:57:19Z",
+    "type": "pvp",
+    "character": "Ministro Irritado",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 313,
+    "time": "2026-12-18T02:57:19Z",
+    "killers": [
+      "Nodokzao Supreme",
+      "arachnophobica"
+    ],
+    "reason": "Killed at Level 313 by Nodokzao Supreme and arachnophobica.",
+    "recordedAt": "2026-12-18T08:00:57.239Z"
+  },
+  {
+    "id": "ministro irritado|2026-12-18T02:55:40Z",
+    "type": "pvp",
+    "character": "Ministro Irritado",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 313,
+    "time": "2026-12-18T02:55:40Z",
+    "killers": [
+      "Nodokzao Supreme",
+      "Dinarte Pune"
+    ],
+    "reason": "Killed at Level 313 by Nodokzao Supreme and Dinarte Pune.",
+    "recordedAt": "2026-12-18T08:00:57.239Z"
+  },
+  {
+    "id": "ministro irritado|2026-12-18T02:45:36Z",
+    "type": "pvp",
+    "character": "Ministro Irritado",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 314,
+    "time": "2026-12-18T02:45:36Z",
+    "killers": [
+      "Nodokzao Supreme",
+      "Dinarte Pune",
+      "burster spectre"
+    ],
+    "reason": "Killed at Level 314 by Nodokzao Supreme, Dinarte Pune and burster spectre.",
+    "recordedAt": "2026-12-18T08:00:57.239Z"
+  },
+  {
+    "id": "topeds|2026-12-18T02:30:21Z",
+    "type": "pvp",
+    "character": "Topeds",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 153,
+    "time": "2026-12-18T02:30:21Z",
+    "killers": [
+      "Rektby Emiehssi",
+      "Dinarte Pune"
+    ],
+    "reason": "Killed at Level 153 by Rektby Emiehssi and Dinarte Pune.",
+    "recordedAt": "2026-12-18T08:03:01.020Z"
+  },
+  {
+    "id": "jerzy machado|2026-12-18T02:20:48Z",
+    "type": "pvp",
+    "character": "Jerzy machado",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 172,
+    "time": "2026-12-18T02:20:48Z",
+    "killers": [
+      "Talda Thay",
+      "Dinarte Pune"
+    ],
+    "reason": "Killed at Level 172 by Talda Thay and Dinarte Pune.",
+    "recordedAt": "2026-12-18T07:59:21.246Z"
+  },
+  {
     "id": "fael matarindo|2026-12-18T01:54:58Z",
     "type": "pvp",
     "character": "Fael Matarindo",
@@ -19,6 +140,26 @@
     ],
     "reason": "Slain at Level 528 by Jonakz, Rektby Emiehssi, Fael Matarindo, Fantasma Ed Maisdois, Pjcombat Machine, Fantasma Trutado Menozincoe, Fantasma Bomba Seis and fire devil of Dinarte Pune.",
     "recordedAt": "2026-12-18T02:02:42.886Z"
+  },
+  {
+    "id": "oquelibraland bomba|2026-12-18T01:43:32Z",
+    "type": "pvp",
+    "character": "Oquelibraland Bomba",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 593,
+    "time": "2026-12-18T01:43:32Z",
+    "killers": [
+      "Jonakz",
+      "Rektby Emiehssi",
+      "Dinarte Pune",
+      "Fantasma Ed Maisdois",
+      "Pjcombat Machine",
+      "Fantasma Trutado Menozincoe",
+      "Fantasma Bomba Seis"
+    ],
+    "reason": "Slain at Level 593 by Jonakz, Rektby Emiehssi, Dinarte Pune, Fantasma Ed Maisdois, Pjcombat Machine, Fantasma Trutado Menozincoe and Fantasma Bomba Seis. Assisted by Ozecuei Bombinha.",
+    "recordedAt": "2026-12-18T08:01:27.442Z"
   },
   {
     "id": "flautista da pexxte|2026-12-18T01:42:54Z",
@@ -59,6 +200,23 @@
     ],
     "reason": "Slain at Level 528 by Jonakz, Fael Matarindo, Fantasma Ed Maisdois, Fantasma Trutado Menozincoe, Fantasma Bomba Seis and broodrider inferniarch.",
     "recordedAt": "2026-12-18T02:02:42.886Z"
+  },
+  {
+    "id": "bolandersz bomba|2026-12-18T01:26:46Z",
+    "type": "pvp",
+    "character": "Bolandersz Bomba",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 189,
+    "time": "2026-12-18T01:26:46Z",
+    "killers": [
+      "Japah Arrows Venenosa",
+      "Juruna Sincero",
+      "King Athila",
+      "Fantasma Bomba Seis"
+    ],
+    "reason": "Killed at Level 189 by Japah Arrows Venenosa, Juruna Sincero, King Athila and Fantasma Bomba Seis.",
+    "recordedAt": "2026-12-18T07:57:13.962Z"
   },
   {
     "id": "errrow|2026-12-18T01:26:17Z",
@@ -109,6 +267,38 @@
     ],
     "reason": "Killed at Level 132 by King Athila, Niron, Dinarte Pune and Fantasma Bomba Seis.",
     "recordedAt": "2026-12-18T02:02:42.112Z"
+  },
+  {
+    "id": "lanif|2026-12-18T01:20:33Z",
+    "type": "pvp",
+    "character": "Lanif",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 149,
+    "time": "2026-12-18T01:20:33Z",
+    "killers": [
+      "King Athila",
+      "Jimyzada Havoc",
+      "Dinarte Pune",
+      "Fantasma Bomba Seis"
+    ],
+    "reason": "Killed at Level 149 by King Athila, Jimyzada Havoc, Dinarte Pune and Fantasma Bomba Seis. Assisted by Emma Horoida and Mini Morenoseis.",
+    "recordedAt": "2026-12-18T07:59:53.850Z"
+  },
+  {
+    "id": "uncharted lion|2026-12-18T01:16:15Z",
+    "type": "pvp",
+    "character": "Uncharted Lion",
+    "vocation": "Master Sorcerer",
+    "rank": "Member",
+    "level": 134,
+    "time": "2026-12-18T01:16:15Z",
+    "killers": [
+      "Jimyzada Havoc",
+      "Fantasma Bomba Seis"
+    ],
+    "reason": "Killed at Level 134 by Jimyzada Havoc and Fantasma Bomba Seis. Assisted by Queen Thray.",
+    "recordedAt": "2026-12-18T08:03:01.789Z"
   },
   {
     "id": "chrisnowzin|2026-12-18T01:03:09Z",
@@ -328,6 +518,26 @@
     "recordedAt": "2026-12-17T22:57:13.697Z"
   },
   {
+    "id": "chapoca veiote novo|2026-12-17T19:27:53Z",
+    "type": "pvp",
+    "character": "Chapoca Veiote Novo",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 1051,
+    "time": "2026-12-17T19:27:53Z",
+    "killers": [
+      "Magnifik Masvis",
+      "Magnifik Curanderodany",
+      "Magnifik Danyveiosair",
+      "Retro Foso",
+      "Jeeh Darkness",
+      "Pune Bombaed",
+      "Separatyste"
+    ],
+    "reason": "Slain at Level 1051 by Magnifik Masvis, Magnifik Curanderodany, Magnifik Danyveiosair, Retro Foso, Jeeh Darkness, Pune Bombaed and Separatyste. Assisted by Nozferato, Deal Valist, Gaucholoko and Vlad Bunny.",
+    "recordedAt": "2026-12-18T07:57:31.137Z"
+  },
+  {
     "id": "digo bombinha dominado|2026-12-17T19:14:43Z",
     "type": "pvp",
     "character": "Digo Bombinha Dominado",
@@ -391,6 +601,27 @@
     "recordedAt": "2026-12-17T19:27:35.018Z"
   },
   {
+    "id": "chapoca veiote novo|2026-12-17T19:08:03Z",
+    "type": "pvp",
+    "character": "Chapoca Veiote Novo",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 1051,
+    "time": "2026-12-17T19:08:03Z",
+    "killers": [
+      "Magnifik Masvis",
+      "Fabin Poderoso",
+      "Phcek",
+      "Magnifik Ekdany",
+      "Magnifik Danyveiosair",
+      "Jeeh Darkness",
+      "Pune Bombaed",
+      "bloated man-maggot"
+    ],
+    "reason": "Slain at Level 1051 by Magnifik Masvis, Fabin Poderoso, Phcek, Magnifik Ekdany, Magnifik Danyveiosair, Jeeh Darkness, Pune Bombaed and bloated man-maggot.",
+    "recordedAt": "2026-12-18T07:57:31.137Z"
+  },
+  {
     "id": "ozecuei bombinha|2026-12-17T18:42:40Z",
     "type": "pvp",
     "character": "Ozecuei Bombinha",
@@ -411,6 +642,57 @@
     ],
     "reason": "Slain at Level 1116 by Magnifik Masvis, Dejairzin, Phcek, Magnifik Ekdany, Magnifik Danyveiosair, Felix Hastalo Infierno, Jeeh Darkness, Ozecuei Bombinha and oozing corpus. Assisted by Nozferato and Chapoca Veiote Novo.",
     "recordedAt": "2026-12-17T19:27:35.018Z"
+  },
+  {
+    "id": "chapoca veiote novo|2026-12-17T18:41:15Z",
+    "type": "pvp",
+    "character": "Chapoca Veiote Novo",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 1051,
+    "time": "2026-12-17T18:41:15Z",
+    "killers": [
+      "Dany Ellmagnifico",
+      "Magnifik Masvis",
+      "Dejairzin",
+      "Soiji",
+      "Phcek",
+      "Magnifik Ekdany",
+      "Chapoca Veiote Novo",
+      "Pune Errepebombinha",
+      "Magnifik Danyveiosair",
+      "Felix Hastalo Infierno",
+      "Retro Foso",
+      "Jeeh Darkness",
+      "Claudineeeeeei"
+    ],
+    "reason": "Crushed at Level 1051 by Dany Ellmagnifico, Magnifik Masvis, Dejairzin, Soiji, Phcek, Magnifik Ekdany, Chapoca Veiote Novo, Pune Errepebombinha, Magnifik Danyveiosair, Felix Hastalo Infierno, Retro Foso, Jeeh Darkness and Claudineeeeeei. Assisted by Ozecuei Bombinha and Garpin Commander.",
+    "recordedAt": "2026-12-18T07:57:31.137Z"
+  },
+  {
+    "id": "chapoca veiote novo|2026-12-17T18:24:46Z",
+    "type": "pvp",
+    "character": "Chapoca Veiote Novo",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 1053,
+    "time": "2026-12-17T18:24:46Z",
+    "killers": [
+      "Magnifik Masvis",
+      "Fabin Poderoso",
+      "Phcek",
+      "Magnifik Ekdany",
+      "Pune Errepebombinha",
+      "Magnifik Danyshiny",
+      "Magnifik Danyveiosair",
+      "Jeeh Darkness",
+      "Pune Bombaed",
+      "Magnifik Masflam",
+      "Separatyste",
+      "mycobiontic beetle"
+    ],
+    "reason": "Crushed at Level 1053 by Magnifik Masvis, Fabin Poderoso, Phcek, Magnifik Ekdany, Pune Errepebombinha, Magnifik Danyshiny, Magnifik Danyveiosair, Jeeh Darkness, Pune Bombaed, Magnifik Masflam, Separatyste and mycobiontic beetle.",
+    "recordedAt": "2026-12-18T07:57:31.137Z"
   },
   {
     "id": "ozecuei bombaoo|2026-12-17T18:24:39Z",
@@ -981,6 +1263,60 @@
     ],
     "reason": "Annihilated at Level 720 by Master Royality, Magnifik Curanderodany, Fabin Poderoso, Phcek, Magnifik Ekdany, Stoon Flael, Sassazim, Pune Errepebombinha, Astra Queen, Aggressive Fabbrih, Magnifik Danyveiosair, Fixx Rubinete, Nosferatu Batestun, Soiiji, Pulga Bombinha, Galegoh Delicinha, Oblivionh, Chumaquer, Raijin Obscuro, Mezenguinha Slayer, The Shazam, Og Ivar, Pune Bombaed, Magnifik Masflam, Prefeito Billionaire, Lower Netdown, Weslotty Kamikaze, Luizeras Gyn, Gota Contra Golpistas, Mikaaza Warlord Ruzad, Terrour Ziggy, Fantasma Vitimada Sociedade, Daasher Strike, Sorc Garrafinha, Tirro Max, Goa Bebeca, Bubu Ue, Sleeping Paladin, Hyoriinmaruu, Doobie Sorc, We ro, Sargor Arirosh, Mystic Kayzer, Claudineeeeeei, Popin Ed, No Alfiler Invader, Fantasma Bomba cinco and Pansaaa Sio. Assisted by Chapoca Veiote Novo.",
     "recordedAt": "2026-12-17T23:02:20.659Z"
+  },
+  {
+    "id": "oquelibraland bomba|2026-12-17T14:08:00Z",
+    "type": "pvp",
+    "character": "Oquelibraland Bomba",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 593,
+    "time": "2026-12-17T14:08:00Z",
+    "killers": [
+      "Master Royality",
+      "Magnifik Curanderodany",
+      "Fabin Poderoso",
+      "Phcek",
+      "Magnifik Ekdany",
+      "Sassazim",
+      "Astra Queen",
+      "Magnifik Danyveiosair",
+      "Fixx Rubinete",
+      "Nosferatu Batestun",
+      "Pulga Bombinha",
+      "Galegoh Delicinha",
+      "Chongas Charlovero",
+      "Oblivionh",
+      "Chumaquer",
+      "Mezenguinha Slayer",
+      "The Shazam",
+      "Magnifik Masflam",
+      "Prefeito Billionaire",
+      "Lower Netdown",
+      "Weslotty Kamikaze",
+      "Luizeras Gyn",
+      "Gota Contra Golpistas",
+      "Mikaaza Warlord Ruzad",
+      "Terrour Ziggy",
+      "Fantasma Vitimada Sociedade",
+      "Daasher Strike",
+      "Sorc Garrafinha",
+      "Tirro Max",
+      "Goa Bebeca",
+      "Bubu Ue",
+      "Sleeping Paladin",
+      "Hyoriinmaruu",
+      "Doobie Sorc",
+      "We ro",
+      "Claudineeeeeei",
+      "Popin Ed",
+      "No Alfiler Invader",
+      "Kelpz Coloca Semmassagem",
+      "Fantasma Bomba cinco",
+      "Pansaaa Sio"
+    ],
+    "reason": "Annihilated at Level 593 by Master Royality, Magnifik Curanderodany, Fabin Poderoso, Phcek, Magnifik Ekdany, Sassazim, Astra Queen, Magnifik Danyveiosair, Fixx Rubinete, Nosferatu Batestun, Pulga Bombinha, Galegoh Delicinha, Chongas Charlovero, Oblivionh, Chumaquer, Mezenguinha Slayer, The Shazam, Magnifik Masflam, Prefeito Billionaire, Lower Netdown, Weslotty Kamikaze, Luizeras Gyn, Gota Contra Golpistas, Mikaaza Warlord Ruzad, Terrour Ziggy, Fantasma Vitimada Sociedade, Daasher Strike, Sorc Garrafinha, Tirro Max, Goa Bebeca, Bubu Ue, Sleeping Paladin, Hyoriinmaruu, Doobie Sorc, We ro, Claudineeeeeei, Popin Ed, No Alfiler Invader, Kelpz Coloca Semmassagem, Fantasma Bomba cinco and Pansaaa Sio. Assisted by Chapoca Veiote Novo.",
+    "recordedAt": "2026-12-18T08:01:27.442Z"
   },
   {
     "id": "konnan of life|2026-12-17T14:07:59Z",
