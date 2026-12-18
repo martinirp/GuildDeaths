@@ -1,5 +1,277 @@
 [
   {
+    "id": "ozecuei bombaoo|2026-12-18T18:51:58Z",
+    "type": "pvp",
+    "character": "Ozecuei Bombaoo",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 1504,
+    "time": "2026-12-18T18:51:58Z",
+    "killers": [
+      "Magnifik Masvis",
+      "Phcek",
+      "Magnifik Ekdany",
+      "Pune Errepebombinha",
+      "Magnifik Danyveiosair",
+      "Alfreds Love",
+      "Retro Foso",
+      "sopping corpus"
+    ],
+    "reason": "Slain at Level 1504 by Magnifik Masvis, Phcek, Magnifik Ekdany, Pune Errepebombinha, Magnifik Danyveiosair, Alfreds Love, Retro Foso and sopping corpus.",
+    "recordedAt": "2026-12-18T19:28:20.663Z"
+  },
+  {
+    "id": "parlita|2026-12-18T18:49:05Z",
+    "type": "pve",
+    "character": "Parlita",
+    "vocation": "Master Sorcerer",
+    "rank": "Member",
+    "level": 455,
+    "time": "2026-12-18T18:49:05Z",
+    "killers": [
+      "flimsy lost soul"
+    ],
+    "reason": "Died at Level 455 by flimsy lost soul.",
+    "recordedAt": "2026-12-18T19:28:33.342Z"
+  },
+  {
+    "id": "ozecuei bombaoo|2026-12-18T18:09:55Z",
+    "type": "pvp",
+    "character": "Ozecuei Bombaoo",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 1505,
+    "time": "2026-12-18T18:09:55Z",
+    "killers": [
+      "Magnifik Masvis",
+      "Mgnfiksupremo Liderdany",
+      "Magnifik Curanderodany",
+      "Fantasma Donamaria",
+      "Phcek",
+      "Magnifik Ekdany",
+      "Pune Errepebombinha",
+      "Magnifik Danyshiny",
+      "Magnifik Danyveiosair",
+      "Alfreds Love",
+      "Jeeh Darkness",
+      "Pune Bombaed",
+      "Magnifik Masflam",
+      "Ferobra Bombasso",
+      "bloated man-maggot"
+    ],
+    "reason": "Eliminated at Level 1505 by Magnifik Masvis, Mgnfiksupremo Liderdany, Magnifik Curanderodany, Fantasma Donamaria, Phcek, Magnifik Ekdany, Pune Errepebombinha, Magnifik Danyshiny, Magnifik Danyveiosair, Alfreds Love, Jeeh Darkness, Pune Bombaed, Magnifik Masflam, Ferobra Bombasso and bloated man-maggot. Assisted by Ozecuei Bombao.",
+    "recordedAt": "2026-12-18T19:28:20.663Z"
+  },
+  {
+    "id": "dake leeniand|2026-12-18T17:51:49Z",
+    "type": "pvp",
+    "character": "Dake Leeniand",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 300,
+    "time": "2026-12-18T17:51:49Z",
+    "killers": [
+      "Hookah King Kill",
+      "Jonakz",
+      "Pandita Inlove",
+      "Numvaum Meparar",
+      "Claudineeeeeei",
+      "Fantasma Bomba Quatro",
+      "Fantasma Bomba Seis"
+    ],
+    "reason": "Slain at Level 300 by Hookah King Kill, Jonakz, Pandita Inlove, Numvaum Meparar, Claudineeeeeei, Fantasma Bomba Quatro and Fantasma Bomba Seis.",
+    "recordedAt": "2026-12-18T19:21:42.604Z"
+  },
+  {
+    "id": "ocuei poderosodez|2026-12-18T17:50:05Z",
+    "type": "pvp",
+    "character": "Ocuei Poderosodez",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 611,
+    "time": "2026-12-18T17:50:05Z",
+    "killers": [
+      "Jonakz",
+      "Pandita Inlove",
+      "Yazidd",
+      "Chumaquer",
+      "Raijin Obscuro",
+      "Kronasz",
+      "Pune Bombaed",
+      "Eduarzeraahh Renegado",
+      "Ferobra Bombasso",
+      "Numvaum Meparar",
+      "Vaniix",
+      "Claudineeeeeei",
+      "Fantasma Ed Maisdois",
+      "Fantasma Trutado Menozincoe",
+      "Fantasma Bomba Quatro",
+      "Fantasma Bomba Seis",
+      "Fantasma Bomba cinco",
+      "No Alfiler blanco"
+    ],
+    "reason": "Eliminated at Level 611 by Jonakz, Pandita Inlove, Yazidd, Chumaquer, Raijin Obscuro, Kronasz, Pune Bombaed, Eduarzeraahh Renegado, Ferobra Bombasso, Numvaum Meparar, Vaniix, Claudineeeeeei, Fantasma Ed Maisdois, Fantasma Trutado Menozincoe, Fantasma Bomba Quatro, Fantasma Bomba Seis, Fantasma Bomba cinco and No Alfiler blanco.",
+    "recordedAt": "2026-12-18T19:28:19.918Z"
+  },
+  {
+    "id": "ma maina|2026-12-18T17:49:30Z",
+    "type": "pvp",
+    "character": "Ma maina",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 654,
+    "time": "2026-12-18T17:49:30Z",
+    "killers": [
+      "Hookah King Kill",
+      "Jonakz",
+      "Pandita Inlove",
+      "Kronasz",
+      "Eduarzeraahh Renegado",
+      "Ferobra Bombasso",
+      "Claudineeeeeei",
+      "Fantasma Ed Maisdois",
+      "Fantasma Bomba Quatro",
+      "Fantasma Bomba Seis",
+      "Fantasma Bomba cinco",
+      "No Alfiler blanco"
+    ],
+    "reason": "Crushed at Level 654 by Hookah King Kill, Jonakz, Pandita Inlove, Kronasz, Eduarzeraahh Renegado, Ferobra Bombasso, Claudineeeeeei, Fantasma Ed Maisdois, Fantasma Bomba Quatro, Fantasma Bomba Seis, Fantasma Bomba cinco and No Alfiler blanco. Assisted by Digo Bombinha Dominado and Ocuei Poderosodez.",
+    "recordedAt": "2026-12-18T19:26:02.107Z"
+  },
+  {
+    "id": "gaszk|2026-12-18T17:48:25Z",
+    "type": "pvp",
+    "character": "Gaszk",
+    "vocation": "Master Sorcerer",
+    "rank": "Member",
+    "level": 518,
+    "time": "2026-12-18T17:48:25Z",
+    "killers": [
+      "Jonakz",
+      "Kronasz",
+      "Eduarzeraahh Renegado",
+      "Ferobra Bombasso",
+      "Claudineeeeeei",
+      "Fantasma Ed Maisdois",
+      "Fantasma Trutado Menozincoe",
+      "Fantasma Bomba Quatro",
+      "Fantasma Bomba Seis",
+      "Fantasma Bomba cinco",
+      "No Alfiler blanco"
+    ],
+    "reason": "Crushed at Level 518 by Jonakz, Kronasz, Eduarzeraahh Renegado, Ferobra Bombasso, Claudineeeeeei, Fantasma Ed Maisdois, Fantasma Trutado Menozincoe, Fantasma Bomba Quatro, Fantasma Bomba Seis, Fantasma Bomba cinco and No Alfiler blanco.",
+    "recordedAt": "2026-12-18T19:23:29.740Z"
+  },
+  {
+    "id": "hero weikath|2026-12-18T17:47:53Z",
+    "type": "pvp",
+    "character": "Hero Weikath",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 308,
+    "time": "2026-12-18T17:47:53Z",
+    "killers": [
+      "Kronasz",
+      "Eduarzeraahh Renegado",
+      "Fantasma Ed Maisdois",
+      "Fantasma Trutado Menozincoe",
+      "Fantasma Bomba Quatro",
+      "Fantasma Bomba cinco"
+    ],
+    "reason": "Slain at Level 308 by Kronasz, Eduarzeraahh Renegado, Fantasma Ed Maisdois, Fantasma Trutado Menozincoe, Fantasma Bomba Quatro and Fantasma Bomba cinco. Assisted by Maka Cheira Returned.",
+    "recordedAt": "2026-12-18T19:23:43.290Z"
+  },
+  {
+    "id": "paraalinka|2026-12-18T17:47:44Z",
+    "type": "pvp",
+    "character": "Paraalinka",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 322,
+    "time": "2026-12-18T17:47:44Z",
+    "killers": [
+      "Eduarzeraahh Renegado",
+      "Fantasma Ed Maisdois"
+    ],
+    "reason": "Killed at Level 322 by Eduarzeraahh Renegado and Fantasma Ed Maisdois. Assisted by Ocuei Poderosodez and Maka Cheira Returned.",
+    "recordedAt": "2026-12-18T19:28:33.019Z"
+  },
+  {
+    "id": "kaephas|2026-12-18T17:47:07Z",
+    "type": "pvp",
+    "character": "Kaephas",
+    "vocation": "Master Sorcerer",
+    "rank": "Member",
+    "level": 329,
+    "time": "2026-12-18T17:47:07Z",
+    "killers": [
+      "Kronasz",
+      "Eduarzeraahh Renegado",
+      "Fantasma Ed Maisdois",
+      "Fantasma Bomba Quatro",
+      "Fantasma Bomba cinco"
+    ],
+    "reason": "Slain at Level 329 by Kronasz, Eduarzeraahh Renegado, Fantasma Ed Maisdois, Fantasma Bomba Quatro and Fantasma Bomba cinco. Assisted by Maka Cheira Returned.",
+    "recordedAt": "2026-12-18T19:24:33.071Z"
+  },
+  {
+    "id": "mullekotty|2026-12-18T17:28:10Z",
+    "type": "pve",
+    "character": "Mullekotty",
+    "vocation": "Royal Paladin",
+    "rank": "Member",
+    "level": 712,
+    "time": "2026-12-18T17:28:10Z",
+    "killers": [
+      "falcon knight"
+    ],
+    "reason": "Died at Level 712 by falcon knight.",
+    "recordedAt": "2026-12-18T19:27:42.332Z"
+  },
+  {
+    "id": "mullekotty|2026-12-18T17:04:45Z",
+    "type": "pve",
+    "character": "Mullekotty",
+    "vocation": "Royal Paladin",
+    "rank": "Member",
+    "level": 713,
+    "time": "2026-12-18T17:04:45Z",
+    "killers": [
+      "falcon paladin"
+    ],
+    "reason": "Died at Level 713 by falcon paladin.",
+    "recordedAt": "2026-12-18T19:27:42.332Z"
+  },
+  {
+    "id": "elemental fist|2026-12-18T16:39:51Z",
+    "type": "pve",
+    "character": "Elemental Fist",
+    "vocation": "Exalted Monk",
+    "rank": "Member",
+    "level": 1010,
+    "time": "2026-12-18T16:39:51Z",
+    "killers": [
+      "oozing corpus"
+    ],
+    "reason": "Died at Level 1010 by oozing corpus.",
+    "recordedAt": "2026-12-18T19:23:02.071Z"
+  },
+  {
+    "id": "master'guns|2026-12-18T12:14:59Z",
+    "type": "pvp",
+    "character": "Master'Guns",
+    "vocation": "Master Sorcerer",
+    "rank": "Member",
+    "level": 275,
+    "time": "2026-12-18T12:14:59Z",
+    "killers": [
+      "Master'Guns",
+      "trap"
+    ],
+    "reason": "Killed at Level 275 by Master'Guns and a trap.",
+    "recordedAt": "2026-12-18T19:26:51.526Z"
+  },
+  {
     "id": "ministro irritado|2026-12-18T04:37:08Z",
     "type": "pvp",
     "character": "Ministro Irritado",
