@@ -1,5 +1,145 @@
 [
   {
+    "id": "fael matarindo|2026-12-18T01:54:58Z",
+    "type": "pvp",
+    "character": "Fael Matarindo",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 528,
+    "time": "2026-12-18T01:54:58Z",
+    "killers": [
+      "Jonakz",
+      "Rektby Emiehssi",
+      "Fael Matarindo",
+      "Fantasma Ed Maisdois",
+      "Pjcombat Machine",
+      "Fantasma Trutado Menozincoe",
+      "Fantasma Bomba Seis",
+      "Dinarte Pune"
+    ],
+    "reason": "Slain at Level 528 by Jonakz, Rektby Emiehssi, Fael Matarindo, Fantasma Ed Maisdois, Pjcombat Machine, Fantasma Trutado Menozincoe, Fantasma Bomba Seis and fire devil of Dinarte Pune.",
+    "recordedAt": "2026-12-18T02:02:42.886Z"
+  },
+  {
+    "id": "flautista da pexxte|2026-12-18T01:42:54Z",
+    "type": "pvp",
+    "character": "Flautista da Pexxte",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 593,
+    "time": "2026-12-18T01:42:54Z",
+    "killers": [
+      "Flautista da Pexxte",
+      "Jonakz",
+      "Rektby Emiehssi",
+      "Dinarte Pune",
+      "Fantasma Ed Maisdois",
+      "Pjcombat Machine",
+      "Fantasma Trutado Menozincoe",
+      "Fantasma Bomba Seis"
+    ],
+    "reason": "Slain at Level 593 by Flautista da Pexxte, Jonakz, Rektby Emiehssi, Dinarte Pune, Fantasma Ed Maisdois, Pjcombat Machine, Fantasma Trutado Menozincoe and Fantasma Bomba Seis.",
+    "recordedAt": "2026-12-18T02:03:07.236Z"
+  },
+  {
+    "id": "fael matarindo|2026-12-18T01:41:49Z",
+    "type": "pvp",
+    "character": "Fael Matarindo",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 528,
+    "time": "2026-12-18T01:41:49Z",
+    "killers": [
+      "Jonakz",
+      "Fael Matarindo",
+      "Fantasma Ed Maisdois",
+      "Fantasma Trutado Menozincoe",
+      "Fantasma Bomba Seis",
+      "broodrider inferniarch"
+    ],
+    "reason": "Slain at Level 528 by Jonakz, Fael Matarindo, Fantasma Ed Maisdois, Fantasma Trutado Menozincoe, Fantasma Bomba Seis and broodrider inferniarch.",
+    "recordedAt": "2026-12-18T02:02:42.886Z"
+  },
+  {
+    "id": "errrow|2026-12-18T01:26:17Z",
+    "type": "pvp",
+    "character": "Errrow",
+    "vocation": "Royal Paladin",
+    "rank": "Member",
+    "level": 156,
+    "time": "2026-12-18T01:26:17Z",
+    "killers": [
+      "Japah Arrows Venenosa",
+      "King Athila",
+      "Dinarte Pune",
+      "Fantasma Bomba Seis"
+    ],
+    "reason": "Killed at Level 156 by Japah Arrows Venenosa, King Athila, Dinarte Pune and Fantasma Bomba Seis.",
+    "recordedAt": "2026-12-18T02:02:42.233Z"
+  },
+  {
+    "id": "deetzy|2026-12-18T01:25:24Z",
+    "type": "pvp",
+    "character": "Deetzy",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 194,
+    "time": "2026-12-18T01:25:24Z",
+    "killers": [
+      "King Athila",
+      "Dinarte Pune",
+      "Fantasma Bomba Seis"
+    ],
+    "reason": "Killed at Level 194 by King Athila, Dinarte Pune and Fantasma Bomba Seis.",
+    "recordedAt": "2026-12-18T02:02:27.031Z"
+  },
+  {
+    "id": "emma horoida|2026-12-18T01:21:45Z",
+    "type": "pvp",
+    "character": "Emma Horoida",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 132,
+    "time": "2026-12-18T01:21:45Z",
+    "killers": [
+      "King Athila",
+      "Niron",
+      "Dinarte Pune",
+      "Fantasma Bomba Seis"
+    ],
+    "reason": "Killed at Level 132 by King Athila, Niron, Dinarte Pune and Fantasma Bomba Seis.",
+    "recordedAt": "2026-12-18T02:02:42.112Z"
+  },
+  {
+    "id": "chrisnowzin|2026-12-18T01:03:09Z",
+    "type": "pvp",
+    "character": "Chrisnowzin",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 101,
+    "time": "2026-12-18T01:03:09Z",
+    "killers": [
+      "King Athila",
+      "Maestro John"
+    ],
+    "reason": "Killed at Level 101 by King Athila and Maestro John.",
+    "recordedAt": "2026-12-18T02:02:13.521Z"
+  },
+  {
+    "id": "queen lela|2026-12-18T00:38:51Z",
+    "type": "pve",
+    "character": "Queen Lela",
+    "vocation": "Royal Paladin",
+    "rank": "Member",
+    "level": 228,
+    "time": "2026-12-18T00:38:51Z",
+    "killers": [
+      "werehyaena"
+    ],
+    "reason": "Died at Level 228 by werehyaena.",
+    "recordedAt": "2026-12-18T02:08:30.319Z"
+  },
+  {
     "id": "monoxido famosao|2026-12-17T22:56:12Z",
     "type": "pvp",
     "character": "Monoxido Famosao",
@@ -43,6 +183,20 @@
     "recordedAt": "2026-12-17T23:01:37.547Z"
   },
   {
+    "id": "dani return|2026-12-17T22:23:05Z",
+    "type": "pve",
+    "character": "Dani return",
+    "vocation": "Elite Knight",
+    "rank": "Member",
+    "level": 734,
+    "time": "2026-12-17T22:23:05Z",
+    "killers": [
+      "knowledge elemental"
+    ],
+    "reason": "Died at Level 734 by knowledge elemental.",
+    "recordedAt": "2026-12-18T02:02:14.524Z"
+  },
+  {
     "id": "wharlord|2026-12-17T20:34:33Z",
     "type": "pvp",
     "character": "Wharlord",
@@ -56,6 +210,21 @@
     ],
     "reason": "Killed at Level 865 by Wharlord and ice crawler.",
     "recordedAt": "2026-12-17T23:07:31.488Z"
+  },
+  {
+    "id": "mad yotto|2026-12-17T20:33:52Z",
+    "type": "pvp",
+    "character": "Mad Yotto",
+    "vocation": "Elite Knight",
+    "rank": "Member",
+    "level": 861,
+    "time": "2026-12-17T20:33:52Z",
+    "killers": [
+      "Mad Yotto",
+      "ice crawler"
+    ],
+    "reason": "Killed at Level 861 by Mad Yotto and ice crawler.",
+    "recordedAt": "2026-12-18T02:06:31.903Z"
   },
   {
     "id": "ozecuei bombinha|2026-12-17T19:55:57Z",
@@ -1279,6 +1448,87 @@
     ],
     "reason": "Annihilated at Level 772 by Magnifik Curanderodany, Fabin Poderoso, Phcek, Magnifik Ekdany, Stoon Flael, Sassazim, Astra Queen, Magnifik Danyveiosair, Pulga Bombinha, Chongas Charlovero, Oblivionh, Mezenguinha Slayer, The Shazam, Magnifik Masflam, Prefeito Billionaire, Lower Netdown, Luizeras Gyn, Gota Contra Golpistas, Mikaaza Warlord Ruzad, Terrour Ziggy, Sorc Garrafinha, Tirro Max, Goa Bebeca, Hyoriinmaruu, Claudineeeeeei, Popin Ed, No Alfiler Invader, Kelpz Coloca Semmassagem, Pansaaa Sio and Serpent Gowar. Assisted by Chapoca Veiote Novo, Ourobra Bomba Um, Young Zig, Ozecuei Bombinha, Luzao Arcobomba um, Mxiiis and Im Not Alvariyo.",
     "recordedAt": "2026-12-17T23:07:22.644Z"
+  },
+  {
+    "id": "ourobra bomba um|2026-12-17T14:07:29Z",
+    "type": "pvp",
+    "character": "Ourobra Bomba Um",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 544,
+    "time": "2026-12-17T14:07:29Z",
+    "killers": [
+      "Magnifik Curanderodany",
+      "Magnifik Ekdany",
+      "Astra Queen",
+      "Magnifik Danyveiosair",
+      "Pulga Bombinha",
+      "Galegoh Delicinha",
+      "Chongas Charlovero",
+      "Oblivionh",
+      "Mezenguinha Slayer",
+      "The Shazam",
+      "Pune Bombaed",
+      "Magnifik Masflam",
+      "Prefeito Billionaire",
+      "Gota Contra Golpistas",
+      "Mikaaza Warlord Ruzad",
+      "Terrour Ziggy",
+      "Fantasma Vitimada Sociedade",
+      "Sorc Garrafinha",
+      "Tirro Max",
+      "Goa Bebeca",
+      "Doobie Sorc",
+      "Mystic Kayzer",
+      "Claudineeeeeei",
+      "Popin Ed"
+    ],
+    "reason": "Annihilated at Level 544 by Magnifik Curanderodany, Magnifik Ekdany, Astra Queen, Magnifik Danyveiosair, Pulga Bombinha, Galegoh Delicinha, Chongas Charlovero, Oblivionh, Mezenguinha Slayer, The Shazam, Pune Bombaed, Magnifik Masflam, Prefeito Billionaire, Gota Contra Golpistas, Mikaaza Warlord Ruzad, Terrour Ziggy, Fantasma Vitimada Sociedade, Sorc Garrafinha, Tirro Max, Goa Bebeca, Doobie Sorc, Mystic Kayzer, Claudineeeeeei and Popin Ed. Assisted by Chapoca Veiote Novo, Young Zig and Mxiiis.",
+    "recordedAt": "2026-12-18T02:07:50.824Z"
+  },
+  {
+    "id": "mad ev|2026-12-17T14:07:27Z",
+    "type": "pvp",
+    "character": "Mad ev",
+    "vocation": "Master Sorcerer",
+    "rank": "Member",
+    "level": 514,
+    "time": "2026-12-17T14:07:27Z",
+    "killers": [
+      "Master Royality",
+      "Magnifik Curanderodany",
+      "Magnifik Ekdany",
+      "Sassazim",
+      "Astra Queen",
+      "Magnifik Danyveiosair",
+      "Soiiji",
+      "Pulga Bombinha",
+      "Galegoh Delicinha",
+      "Oblivionh",
+      "Mezenguinha Slayer",
+      "The Shazam",
+      "Og Ivar",
+      "Pune Bombaed",
+      "Magnifik Masflam",
+      "Prefeito Billionaire",
+      "Weslotty Kamikaze",
+      "No Alfiler Pune",
+      "Gota Contra Golpistas",
+      "Mikaaza Warlord Ruzad",
+      "Terrour Ziggy",
+      "Fantasma Vitimada Sociedade",
+      "Sorc Garrafinha",
+      "Tirro Max",
+      "Goa Bebeca",
+      "Bubu Ue",
+      "Hyoriinmaruu",
+      "Doobie Sorc",
+      "Claudineeeeeei",
+      "Popin Ed",
+      "No Alfiler Invader"
+    ],
+    "reason": "Annihilated at Level 514 by Master Royality, Magnifik Curanderodany, Magnifik Ekdany, Sassazim, Astra Queen, Magnifik Danyveiosair, Soiiji, Pulga Bombinha, Galegoh Delicinha, Oblivionh, Mezenguinha Slayer, The Shazam, Og Ivar, Pune Bombaed, Magnifik Masflam, Prefeito Billionaire, Weslotty Kamikaze, No Alfiler Pune, Gota Contra Golpistas, Mikaaza Warlord Ruzad, Terrour Ziggy, Fantasma Vitimada Sociedade, Sorc Garrafinha, Tirro Max, Goa Bebeca, Bubu Ue, Hyoriinmaruu, Doobie Sorc, Claudineeeeeei, Popin Ed and No Alfiler Invader. Assisted by Chapoca Veiote Novo.",
+    "recordedAt": "2026-12-18T02:06:31.994Z"
   },
   {
     "id": "lightrunner|2026-12-17T14:07:25Z",
