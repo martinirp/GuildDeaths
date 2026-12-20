@@ -71,6 +71,45 @@
     "recordedAt": "2026-12-20T15:05:57.994Z"
   },
   {
+    "id": "maitmith ring|2026-12-20T13:34:48Z",
+    "type": "pvp",
+    "character": "Maitmith Ring",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 708,
+    "time": "2026-12-20T13:34:48Z",
+    "killers": [
+      "Libraez",
+      "Maga Agnas",
+      "Matao primeiro",
+      "Cronic Fechadocom Dejair",
+      "Tayzin Loveks Libertabrapune",
+      "Anjozzin Insano",
+      "Zayrgharz",
+      "Mchamineh",
+      "Kronasz",
+      "Gbe Essi Klusejro",
+      "Mezenguinha Slayer",
+      "Liban Shermis",
+      "Boombeck",
+      "Captain Modoy",
+      "Mandatory vaccine mccreadyxx",
+      "Miguel Patrao Ed",
+      "Prefeito Billionaire",
+      "Maitmith Ring",
+      "Pune Edbombinhatres",
+      "Ahito Druid",
+      "Bubu Ue",
+      "Hyoriinmaruu",
+      "Ciskinhoo",
+      "King Brayan",
+      "Separatyste",
+      "Fantasma Bomba cinco"
+    ],
+    "reason": "Annihilated at Level 708 by Libraez, Maga Agnas, Matao primeiro, Cronic Fechadocom Dejair, Tayzin Loveks Libertabrapune, Anjozzin Insano, Zayrgharz, Mchamineh, Kronasz, Gbe Essi Klusejro, Mezenguinha Slayer, Liban Shermis, Boombeck, Captain Modoy, Mandatory vaccine mccreadyxx, Miguel Patrao Ed, Prefeito Billionaire, Maitmith Ring, Pune Edbombinhatres, Ahito Druid, Bubu Ue, Hyoriinmaruu, Ciskinhoo, King Brayan, Separatyste and Fantasma Bomba cinco. Assisted by Knight Basculante, Luzao Arcobomba um and Luzao Druidbombinha.",
+    "recordedAt": "2026-12-20T19:10:47.166Z"
+  },
+  {
     "id": "comandante fury|2026-12-20T13:33:24Z",
     "type": "pvp",
     "character": "Comandante Fury",
@@ -347,6 +386,42 @@
     "recordedAt": "2026-12-20T15:06:12.281Z"
   },
   {
+    "id": "ambra bomba yellow|2026-12-20T13:31:12Z",
+    "type": "pvp",
+    "character": "Ambra Bomba Yellow",
+    "vocation": "Royal Paladin",
+    "rank": "Member",
+    "level": 536,
+    "time": "2026-12-20T13:31:12Z",
+    "killers": [
+      "Nozferatinho",
+      "Cronic Fechadocom Dejair",
+      "Captain Modoy",
+      "Bubu Ue",
+      "Ciskinhoo",
+      "Separatyste"
+    ],
+    "reason": "Slain at Level 536 by Nozferatinho, Cronic Fechadocom Dejair, Captain Modoy, Bubu Ue, Ciskinhoo and Separatyste. Assisted by Zig Blade, Zapa is Gangster, Drifox Megazord, Dertser, Mortificare, Sangreal Montana, Ozecuei Bombinha, Luzao Arcobomba um, Luzao Druidbombinha, Im Not Alvariyo, Mini Morenocinco, Raulzikat Cuei Sete, Saints Zduna and Shondemu.",
+    "recordedAt": "2026-12-20T19:02:02.844Z"
+  },
+  {
+    "id": "raulzikat cuei sete|2026-12-20T13:31:12Z",
+    "type": "pvp",
+    "character": "Raulzikat Cuei Sete",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 458,
+    "time": "2026-12-20T13:31:12Z",
+    "killers": [
+      "Cronic Fechadocom Dejair",
+      "Captain Modoy",
+      "Bubu Ue",
+      "Ciskinhoo"
+    ],
+    "reason": "Killed at Level 458 by Cronic Fechadocom Dejair, Captain Modoy, Bubu Ue and Ciskinhoo. Assisted by Knight Basculante, Zapa is Gangster, Shainy Sounatural, Sangreal Montana, Ozecuei Bombinha, Vaso De Alexisz and Saints Zduna.",
+    "recordedAt": "2026-12-20T19:13:56.451Z"
+  },
+  {
     "id": "zig blade|2026-12-20T13:29:37Z",
     "type": "pvp",
     "character": "Zig Blade",
@@ -435,6 +510,35 @@
     ],
     "reason": "Crushed at Level 1018 by Cronic Fechadocom Dejair, Tayzin Loveks Libertabrapune, Zayrgharz, Kronasz, Mezenguinha Slayer, Mandatory vaccine mccreadyxx, Miguel Patrao Ed, Lycanmare, King Wesley, Hyoriinmaruu, Fantasma Bomba Quatro, Fantasma Bomba Seis and Fantasma Bomba cinco.",
     "recordedAt": "2026-12-20T15:06:12.369Z"
+  },
+  {
+    "id": "atsaz|2026-12-20T12:38:25Z",
+    "type": "pve",
+    "character": "Atsaz",
+    "vocation": "Elite Knight",
+    "rank": "Member",
+    "level": 892,
+    "time": "2026-12-20T12:38:25Z",
+    "killers": [
+      "orewalker"
+    ],
+    "reason": "Died at Level 892 by orewalker.",
+    "recordedAt": "2026-12-20T19:02:27.676Z"
+  },
+  {
+    "id": "axefight oz|2026-12-20T12:07:28Z",
+    "type": "pvp",
+    "character": "Axefight Oz",
+    "vocation": "Elite Knight",
+    "rank": "Member",
+    "level": 862,
+    "time": "2026-12-20T12:07:28Z",
+    "killers": [
+      "Axefight Oz",
+      "agony"
+    ],
+    "reason": "Killed at Level 862 by Axefight Oz and agony.",
+    "recordedAt": "2026-12-20T19:02:27.804Z"
   },
   {
     "id": "dwork|2026-12-20T07:23:06Z",
@@ -1122,6 +1226,25 @@
     ],
     "reason": "Died at Level 300 by moonspawn blightspitter.",
     "recordedAt": "2026-12-20T15:05:59.356Z"
+  },
+  {
+    "id": "kouthxd|2026-12-20T01:39:29Z",
+    "type": "pvp",
+    "character": "Kouthxd",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 519,
+    "time": "2026-12-20T01:39:29Z",
+    "killers": [
+      "Fantasma Donamaria",
+      "Decaying Healer",
+      "Karlos Alberto",
+      "Foras Tero",
+      "Fantasma Bomba Um",
+      "Separatyste"
+    ],
+    "reason": "Slain at Level 519 by Fantasma Donamaria, Decaying Healer, Karlos Alberto, Foras Tero, Fantasma Bomba Um and Separatyste.",
+    "recordedAt": "2026-12-20T19:09:55.311Z"
   },
   {
     "id": "mago frigideira|2026-12-20T01:39:23Z",
@@ -2028,6 +2151,50 @@
     ],
     "reason": "Annihilated at Level 368 by Mgnfiksupremo Liderdany, Phcek, Libraez, Pehaga, Gordaozovisk, Tayzin Loveks Libertabrapune, Gezafoko Geza Gezafoko, Fixx Rubinete, Bagula Doidow, Kajuferent Rilia, Romanks, Kronasz, Mezenguinha Slayer, Pune Bombaed, Lower Netdown, Praguinha Lady Mdtank, Darconyn, Numvaum Meparar, Borbiinha, Neo of Hell, Black Faire, Mentado Prime, Hyoriinmaruu, Viliant, Hee eellzzzz, Pirica Edbombinha and Fantasma Trutado Menozincoe. Assisted by Shainy Sounatural and Brunao Warmode Roleteiro.",
     "recordedAt": "2026-12-20T15:03:51.654Z"
+  },
+  {
+    "id": "kouthxd|2026-12-19T21:29:29Z",
+    "type": "pvp",
+    "character": "Kouthxd",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 519,
+    "time": "2026-12-19T21:29:29Z",
+    "killers": [
+      "Mgnfiksupremo Liderdany",
+      "Phcek",
+      "Libraez",
+      "Cronic Fechadocom Dejair",
+      "Primo Rodzin",
+      "Pehaga",
+      "Tayzin Loveks Libertabrapune",
+      "Gezafoko Geza Gezafoko",
+      "Fixx Rubinete",
+      "Bagula Doidow",
+      "Oblivionh",
+      "Romanks",
+      "Kronasz",
+      "Mezenguinha Slayer",
+      "What Doing",
+      "Prefeito Billionaire",
+      "Lower Netdown",
+      "Luizeras Gyn",
+      "Gota Contra Golpistas",
+      "Mandatory Namechangeiiee",
+      "Goa Bebeca",
+      "Borbiinha",
+      "The Major Bomba",
+      "Neo of Hell",
+      "Black Faire",
+      "Hyoriinmaruu",
+      "Viliant",
+      "Don Buddz",
+      "Fantasma Trutado Menozincoe",
+      "Bu Venvanse",
+      "Lemyth Warmachine"
+    ],
+    "reason": "Annihilated at Level 519 by Mgnfiksupremo Liderdany, Phcek, Libraez, Cronic Fechadocom Dejair, Primo Rodzin, Pehaga, Tayzin Loveks Libertabrapune, Gezafoko Geza Gezafoko, Fixx Rubinete, Bagula Doidow, Oblivionh, Romanks, Kronasz, Mezenguinha Slayer, What Doing, Prefeito Billionaire, Lower Netdown, Luizeras Gyn, Gota Contra Golpistas, Mandatory Namechangeiiee, Goa Bebeca, Borbiinha, The Major Bomba, Neo of Hell, Black Faire, Hyoriinmaruu, Viliant, Don Buddz, Fantasma Trutado Menozincoe, Bu Venvanse and Lemyth Warmachine. Assisted by Oquelibraland Bomba, Brunao Warmode Roleteiro, Lannax, Fael Matarindo, Sangreal Montana, Yotah, Vaso De Alexisz, Sakor Mire and Sweety Of Hell.",
+    "recordedAt": "2026-12-20T19:09:55.311Z"
   },
   {
     "id": "oquelibraland bomba|2026-12-19T21:29:17Z",
@@ -3603,6 +3770,37 @@
     ],
     "reason": "Annihilated at Level 412 by Vincent Cerol Finim, Primo Rodzin, Sassazim, Pehaga, King Athila, Zayrgharz, Mezenguinha Slayer, Godzillla, Hierrowns, Miguel Patrao Ed, Ston Zharayost, Miguel joga liso, Ivezz, Ramoonzyn Pune, Borbiinha, Mentado Prime, Fabrigoll, Hyoriinmaruu, Viliant, Pjcombat Machine, Papirito, Speeddaz, Bu Venvanse and Maumau Afronta Os.",
     "recordedAt": "2026-12-19T20:57:23.048Z"
+  },
+  {
+    "id": "kouthxd|2026-12-19T20:55:11Z",
+    "type": "pvp",
+    "character": "Kouthxd",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 519,
+    "time": "2026-12-19T20:55:11Z",
+    "killers": [
+      "Phcek",
+      "Pehaga",
+      "Gordaozovisk",
+      "Soiiji",
+      "Zayrgharz",
+      "Kronasz",
+      "Mandatory vaccine mccreadyxx",
+      "Miguel Patrao Ed",
+      "Arcanjo Daniel",
+      "Miguel joga liso",
+      "Borbiinha",
+      "Fabrigoll",
+      "Hyoriinmaruu",
+      "Pjcombat Machine",
+      "Papirito",
+      "Fantasma Trutado Menozincoe",
+      "Bu Venvanse",
+      "demon"
+    ],
+    "reason": "Eliminated at Level 519 by Phcek, Pehaga, Gordaozovisk, Soiiji, Zayrgharz, Kronasz, Mandatory vaccine mccreadyxx, Miguel Patrao Ed, Arcanjo Daniel, Miguel joga liso, Borbiinha, Fabrigoll, Hyoriinmaruu, Pjcombat Machine, Papirito, Fantasma Trutado Menozincoe, Bu Venvanse and demon.",
+    "recordedAt": "2026-12-20T19:09:55.311Z"
   },
   {
     "id": "ozecuei bombinha|2026-12-19T20:54:45Z",
