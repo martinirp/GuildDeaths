@@ -1,5 +1,139 @@
 [
   {
+    "id": "ozecuei bombinha|2026-12-21T17:00:33Z",
+    "type": "pvp",
+    "character": "Ozecuei Bombinha",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 1109,
+    "time": "2026-12-21T17:00:33Z",
+    "killers": [
+      "Magnifik Masvis",
+      "Phcek",
+      "Pune Errepebombinha",
+      "Magnifik Danyshiny",
+      "Magnifik Danyveiosair",
+      "Felix Hastalo Infierno",
+      "Retro Foso",
+      "Jeeh Darkness",
+      "Kiing Andreziinho",
+      "Separatyste",
+      "bloated man-maggot"
+    ],
+    "reason": "Crushed at Level 1109 by Magnifik Masvis, Phcek, Pune Errepebombinha, Magnifik Danyshiny, Magnifik Danyveiosair, Felix Hastalo Infierno, Retro Foso, Jeeh Darkness, Kiing Andreziinho, Separatyste and bloated man-maggot.",
+    "recordedAt": "2026-12-21T17:22:27.036Z"
+  },
+  {
+    "id": "saen chai|2026-12-21T15:50:08Z",
+    "type": "pve",
+    "character": "Saen Chai",
+    "vocation": "Exalted Monk",
+    "rank": "Member",
+    "level": 399,
+    "time": "2026-12-21T15:50:08Z",
+    "killers": [
+      "white weretiger"
+    ],
+    "reason": "Died at Level 399 by white weretiger.",
+    "recordedAt": "2026-12-21T17:24:07.832Z"
+  },
+  {
+    "id": "ozecuei bombaoo|2026-12-21T15:50:07Z",
+    "type": "pvp",
+    "character": "Ozecuei Bombaoo",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 1504,
+    "time": "2026-12-21T15:50:07Z",
+    "killers": [
+      "Magnifik Masvis",
+      "Mgnfiksupremo Liderdany",
+      "Magnifik Curanderodany",
+      "Dejairzin",
+      "Fabin Poderoso",
+      "Phcek",
+      "Magnifik Ekdany",
+      "Pune Errepebombinha",
+      "Magnifik Danyveiosair",
+      "Retro Foso",
+      "Jeeh Darkness",
+      "Ferobra Bombasso"
+    ],
+    "reason": "Crushed at Level 1504 by Magnifik Masvis, Mgnfiksupremo Liderdany, Magnifik Curanderodany, Dejairzin, Fabin Poderoso, Phcek, Magnifik Ekdany, Pune Errepebombinha, Magnifik Danyveiosair, Retro Foso, Jeeh Darkness and Ferobra Bombasso. Assisted by Deal Valist.",
+    "recordedAt": "2026-12-21T17:22:26.912Z"
+  },
+  {
+    "id": "knight get|2026-12-21T15:38:26Z",
+    "type": "pve",
+    "character": "Knight Get",
+    "vocation": "Elite Knight",
+    "rank": "Member",
+    "level": 460,
+    "time": "2026-12-21T15:38:26Z",
+    "killers": [
+      "sparkion"
+    ],
+    "reason": "Died at Level 460 by sparkion.",
+    "recordedAt": "2026-12-21T17:21:03.557Z"
+  },
+  {
+    "id": "lupin halan|2026-12-21T14:46:55Z",
+    "type": "pve",
+    "character": "Lupin Halan",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 359,
+    "time": "2026-12-21T14:46:55Z",
+    "killers": [
+      "cobra vizier"
+    ],
+    "reason": "Died at Level 359 by cobra vizier.",
+    "recordedAt": "2026-12-21T17:21:42.905Z"
+  },
+  {
+    "id": "nikah|2026-12-21T14:46:53Z",
+    "type": "pve",
+    "character": "Nikah",
+    "vocation": "Elite Knight",
+    "rank": "Member",
+    "level": 526,
+    "time": "2026-12-21T14:46:53Z",
+    "killers": [
+      "cobra assassin"
+    ],
+    "reason": "Died at Level 526 by cobra assassin.",
+    "recordedAt": "2026-12-21T17:22:12.644Z"
+  },
+  {
+    "id": "kurty classic|2026-12-21T12:57:29Z",
+    "type": "pvp",
+    "character": "Kurty Classic",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 212,
+    "time": "2026-12-21T12:57:29Z",
+    "killers": [
+      "Kurty Classic",
+      "Alejandro Hopes"
+    ],
+    "reason": "Killed at Level 212 by Kurty Classic and Alejandro Hopes.",
+    "recordedAt": "2026-12-21T17:21:28.046Z"
+  },
+  {
+    "id": "lady'silverinha|2026-12-21T12:31:00Z",
+    "type": "pve",
+    "character": "Lady'Silverinha",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 469,
+    "time": "2026-12-21T12:31:00Z",
+    "killers": [
+      "crazed summer vanguard"
+    ],
+    "reason": "Died at Level 469 by crazed summer vanguard.",
+    "recordedAt": "2026-12-21T17:21:28.625Z"
+  },
+  {
     "id": "vitim do sus|2026-12-21T07:02:44Z",
     "type": "pve",
     "character": "Vitim do sus",
@@ -97,6 +231,58 @@
     ],
     "reason": "Crushed at Level 246 by Zayrgharz, Thayran Assombrado, Bell Rush, Mandatory vaccine mccreadyxx, Libu Visabriano, Kiing Andreziinho, Pune Edbombinhatres, Hantarokz, Numvaum Meparar, Goa Bebeca, Winter Moon, Dieguin Maroto, Fantasma Trutado Menozincoe and Tekoo Boladaoo. Assisted by Errrow, Sangreal Costello and Paraalinka.",
     "recordedAt": "2026-12-21T07:44:42.813Z"
+  },
+  {
+    "id": "pela kaczaza|2026-12-21T04:14:53Z",
+    "type": "pvp",
+    "character": "Pela Kaczaza",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 385,
+    "time": "2026-12-21T04:14:53Z",
+    "killers": [
+      "Zayrgharz",
+      "Thayran Assombrado",
+      "Bell Rush",
+      "Mandatory vaccine mccreadyxx",
+      "Libu Visabriano",
+      "Kiing Andreziinho",
+      "Russin Feroz",
+      "Pune Edbombinhatres",
+      "Hantarokz",
+      "Numvaum Meparar",
+      "Goa Bebeca",
+      "Winter Moon",
+      "Fantasma Trutado Menozincoe",
+      "Tekoo Boladaoo"
+    ],
+    "reason": "Crushed at Level 385 by Zayrgharz, Thayran Assombrado, Bell Rush, Mandatory vaccine mccreadyxx, Libu Visabriano, Kiing Andreziinho, Russin Feroz, Pune Edbombinhatres, Hantarokz, Numvaum Meparar, Goa Bebeca, Winter Moon, Fantasma Trutado Menozincoe and Tekoo Boladaoo. Assisted by Cotocake, Kouthxd, Brunao Warmode Roleteiro and Paraalinka.",
+    "recordedAt": "2026-12-21T17:22:40.772Z"
+  },
+  {
+    "id": "aprendiz de alquimiista|2026-12-21T04:14:36Z",
+    "type": "pvp",
+    "character": "Aprendiz de Alquimiista",
+    "vocation": "Master Sorcerer",
+    "rank": "Member",
+    "level": 344,
+    "time": "2026-12-21T04:14:36Z",
+    "killers": [
+      "Zayrgharz",
+      "Bell Rush",
+      "Mandatory vaccine mccreadyxx",
+      "Libu Visabriano",
+      "Kiing Andreziinho",
+      "Pune Edbombinhatres",
+      "Hantarokz",
+      "Numvaum Meparar",
+      "Goa Bebeca",
+      "Winter Moon",
+      "Fantasma Trutado Menozincoe",
+      "Tekoo Boladaoo"
+    ],
+    "reason": "Crushed at Level 344 by Zayrgharz, Bell Rush, Mandatory vaccine mccreadyxx, Libu Visabriano, Kiing Andreziinho, Pune Edbombinhatres, Hantarokz, Numvaum Meparar, Goa Bebeca, Winter Moon, Fantasma Trutado Menozincoe and Tekoo Boladaoo.",
+    "recordedAt": "2026-12-21T17:15:13.715Z"
   },
   {
     "id": "paraalinka|2026-12-21T04:14:19Z",
@@ -239,6 +425,20 @@
     "recordedAt": "2026-12-21T07:47:41.014Z"
   },
   {
+    "id": "hintz bombinha|2026-12-21T03:37:09Z",
+    "type": "pve",
+    "character": "Hintz Bombinha",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 542,
+    "time": "2026-12-21T03:37:09Z",
+    "killers": [
+      "moonsilver custodian"
+    ],
+    "reason": "Died at Level 542 by moonsilver custodian.",
+    "recordedAt": "2026-12-21T17:20:24.024Z"
+  },
+  {
     "id": "mandatory namechuayeg|2026-12-21T03:35:09Z",
     "type": "pve",
     "character": "Mandatory Namechuayeg",
@@ -299,6 +499,29 @@
     "recordedAt": "2026-12-21T07:50:17.774Z"
   },
   {
+    "id": "mini moreno|2026-12-21T02:51:31Z",
+    "type": "pvp",
+    "character": "Mini Moreno",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 338,
+    "time": "2026-12-21T02:51:31Z",
+    "killers": [
+      "Magnifik Curanderodany",
+      "Dorill Paralayz",
+      "Hookah King Kill",
+      "Mandatory Namechangeiiee",
+      "Terrour Ziggy",
+      "Magnifik Clau Clau",
+      "Karlos Alberto",
+      "Borbiinha",
+      "Nodokzao Supreme",
+      "Masai Enraivado"
+    ],
+    "reason": "Crushed at Level 338 by Magnifik Curanderodany, Dorill Paralayz, Hookah King Kill, Mandatory Namechangeiiee, Terrour Ziggy, Magnifik Clau Clau, Karlos Alberto, Borbiinha, Nodokzao Supreme and Masai Enraivado.",
+    "recordedAt": "2026-12-21T17:21:57.855Z"
+  },
+  {
     "id": "wars flamus|2026-12-21T02:50:24Z",
     "type": "pvp",
     "character": "Wars Flamus",
@@ -311,6 +534,32 @@
     ],
     "reason": "Killed at Level 297 by Nolove Tributarista.",
     "recordedAt": "2026-12-21T07:51:54.245Z"
+  },
+  {
+    "id": "aprendiz de alquimiista|2026-12-21T02:50:06Z",
+    "type": "pvp",
+    "character": "Aprendiz de Alquimiista",
+    "vocation": "Master Sorcerer",
+    "rank": "Member",
+    "level": 344,
+    "time": "2026-12-21T02:50:06Z",
+    "killers": [
+      "Magnifik Curanderodany",
+      "Hookah King Kill",
+      "Leozerah Diferentao",
+      "No Alfiler defender",
+      "Jonakz",
+      "Mandatory Namechangeiiee",
+      "Terrour Ziggy",
+      "Magnifik Clau Clau",
+      "Karlos Alberto",
+      "Nolove Tributarista",
+      "Borbiinha",
+      "Nodokzao Supreme",
+      "Masai Enraivado"
+    ],
+    "reason": "Crushed at Level 344 by Magnifik Curanderodany, Hookah King Kill, Leozerah Diferentao, No Alfiler defender, Jonakz, Mandatory Namechangeiiee, Terrour Ziggy, Magnifik Clau Clau, Karlos Alberto, Nolove Tributarista, Borbiinha, Nodokzao Supreme and Masai Enraivado. Assisted by Ministro Irritado, Mini Moreno and Qsarah.",
+    "recordedAt": "2026-12-21T17:15:13.715Z"
   },
   {
     "id": "wina surama|2026-12-21T02:49:56Z",
@@ -338,6 +587,31 @@
     ],
     "reason": "Crushed at Level 366 by Magnifik Curanderodany, Dorill Paralayz, Hookah King Kill, Leozerah Diferentao, No Alfiler defender, Jonakz, Mandatory Namechangeiiee, Terrour Ziggy, Magnifik Clau Clau, Karlos Alberto, Nolove Tributarista, Borbiinha, Nodokzao Supreme and Masai Enraivado. Assisted by Ministro Irritado, Mini Moreno and Aprendiz de Alquimiista.",
     "recordedAt": "2026-12-21T07:51:54.789Z"
+  },
+  {
+    "id": "sweety of hell|2026-12-21T02:49:54Z",
+    "type": "pvp",
+    "character": "Sweety Of Hell",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 335,
+    "time": "2026-12-21T02:49:54Z",
+    "killers": [
+      "Magnifik Curanderodany",
+      "Dorill Paralayz",
+      "Hookah King Kill",
+      "Leozerah Diferentao",
+      "No Alfiler defender",
+      "Mandatory Namechangeiiee",
+      "Magnifik Clau Clau",
+      "Karlos Alberto",
+      "Borbiinha",
+      "Nodokzao Supreme",
+      "Masai Enraivado",
+      "Jonakz"
+    ],
+    "reason": "Crushed at Level 335 by Magnifik Curanderodany, Dorill Paralayz, Hookah King Kill, Leozerah Diferentao, No Alfiler defender, Mandatory Namechangeiiee, Magnifik Clau Clau, Karlos Alberto, Borbiinha, Nodokzao Supreme, Masai Enraivado and druid familiar of Jonakz. Assisted by Papi Nikoo, Hellbombinha and Aprendiz de Alquimiista.",
+    "recordedAt": "2026-12-21T17:24:59.994Z"
   },
   {
     "id": "yotah|2026-12-21T02:49:50Z",
@@ -526,6 +800,20 @@
     ],
     "reason": "Died at Level 616 by wardragon.",
     "recordedAt": "2026-12-21T01:36:11.513Z"
+  },
+  {
+    "id": "junior isgod|2026-12-20T15:28:03Z",
+    "type": "pve",
+    "character": "Junior Isgod",
+    "vocation": "Royal Paladin",
+    "rank": "Member",
+    "level": 1290,
+    "time": "2026-12-20T15:28:03Z",
+    "killers": [
+      "branchy crawler"
+    ],
+    "reason": "Died at Level 1290 by branchy crawler.",
+    "recordedAt": "2026-12-21T17:20:49.651Z"
   },
   {
     "id": "mago geladeira|2026-12-20T14:43:25Z",
@@ -1125,6 +1413,29 @@
     ],
     "reason": "Killed at Level 558 by Cronic Fechadocom Dejair, Captain Modoy, Prefeito Billionaire and Ciskinhoo. Assisted by Knight Basculante, Zapa is Gangster, Drifox Megazord, Shainy Sounatural, Dertser, Young Zig, Mortificare, Maitmith Ring, Ambra Bomba Yellow, Sangreal Montana, Vaper Of Satanaiz, Luzao Druidbombinha, Comandante Fury, Im Not Alvariyo, Mini Morenocinco, Vaso De Alexisz, Raulzikat Cuei Sete, Saints Zduna and Shondemu.",
     "recordedAt": "2026-12-21T07:48:34.404Z"
+  },
+  {
+    "id": "marquis mikolaj|2026-12-20T13:29:38Z",
+    "type": "pvp",
+    "character": "Marquis Mikolaj",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 363,
+    "time": "2026-12-20T13:29:38Z",
+    "killers": [
+      "Cronic Fechadocom Dejair",
+      "Mezenguinha Slayer",
+      "The Shazam",
+      "Boombeck",
+      "Captain Modoy",
+      "Prefeito Billionaire",
+      "Bubu Ue",
+      "Hyoriinmaruu",
+      "Ciskinhoo",
+      "King Brayan"
+    ],
+    "reason": "Crushed at Level 363 by Cronic Fechadocom Dejair, Mezenguinha Slayer, The Shazam, Boombeck, Captain Modoy, Prefeito Billionaire, Bubu Ue, Hyoriinmaruu, Ciskinhoo and King Brayan.",
+    "recordedAt": "2026-12-21T17:21:56.385Z"
   },
   {
     "id": "zig blade|2026-12-20T13:29:37Z",
