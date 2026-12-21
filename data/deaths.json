@@ -1,5 +1,126 @@
 [
   {
+    "id": "metralha ninja|2026-12-21T22:12:41Z",
+    "type": "pve",
+    "character": "Metralha Ninja",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 409,
+    "time": "2026-12-21T22:12:41Z",
+    "killers": [
+      "Frenzy"
+    ],
+    "reason": "Died at Level 409 by Frenzy.",
+    "recordedAt": "2026-12-21T23:45:57.535Z"
+  },
+  {
+    "id": "edzin brisado|2026-12-21T21:44:06Z",
+    "type": "pvp",
+    "character": "Edzin Brisado",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 154,
+    "time": "2026-12-21T21:44:06Z",
+    "killers": [
+      "Elder Ladroninha",
+      "gazer spectre"
+    ],
+    "reason": "Killed at Level 154 by Elder Ladroninha and gazer spectre.",
+    "recordedAt": "2026-12-21T23:42:41.216Z"
+  },
+  {
+    "id": "ozecuei bombaoo|2026-12-21T18:35:57Z",
+    "type": "pvp",
+    "character": "Ozecuei Bombaoo",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 1503,
+    "time": "2026-12-21T18:35:57Z",
+    "killers": [
+      "Magnifik Masvis",
+      "Magnifik Curanderodany",
+      "Dejairzin",
+      "Soiji",
+      "Fabin Poderoso",
+      "Phcek",
+      "Pune Errepebombinha",
+      "Magnifik Danyshiny",
+      "Magnifik Danyveiosair",
+      "Felix Hastalo Infierno",
+      "Magnifik Danytank",
+      "Retro Foso",
+      "Jeeh Darkness",
+      "Ozecuei Bombaoo",
+      "Magnifik Masflam",
+      "Ferobra Bombasso",
+      "Separatyste"
+    ],
+    "reason": "Eliminated at Level 1503 by Magnifik Masvis, Magnifik Curanderodany, Dejairzin, Soiji, Fabin Poderoso, Phcek, Pune Errepebombinha, Magnifik Danyshiny, Magnifik Danyveiosair, Felix Hastalo Infierno, Magnifik Danytank, Retro Foso, Jeeh Darkness, Ozecuei Bombaoo, Magnifik Masflam, Ferobra Bombasso and Separatyste. Assisted by Deal Valist.",
+    "recordedAt": "2026-12-21T23:47:26.476Z"
+  },
+  {
+    "id": "ozecuei bombinha|2026-12-21T18:31:55Z",
+    "type": "pvp",
+    "character": "Ozecuei Bombinha",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 1108,
+    "time": "2026-12-21T18:31:55Z",
+    "killers": [
+      "Magnifik Masvis",
+      "Magnifik Curanderodany",
+      "Dejairzin",
+      "Soiji",
+      "Fabin Poderoso",
+      "Magnifik Danyshiny",
+      "Magnifik Danyveiosair",
+      "Retro Foso",
+      "Jeeh Darkness",
+      "Og Ivar",
+      "Kiing Andreziinho",
+      "Ferobra Bombasso",
+      "Separatyste",
+      "bloated man-maggot"
+    ],
+    "reason": "Crushed at Level 1108 by Magnifik Masvis, Magnifik Curanderodany, Dejairzin, Soiji, Fabin Poderoso, Magnifik Danyshiny, Magnifik Danyveiosair, Retro Foso, Jeeh Darkness, Og Ivar, Kiing Andreziinho, Ferobra Bombasso, Separatyste and bloated man-maggot.",
+    "recordedAt": "2026-12-21T23:47:26.802Z"
+  },
+  {
+    "id": "ozecuei bombinha|2026-12-21T17:43:46Z",
+    "type": "pvp",
+    "character": "Ozecuei Bombinha",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 1108,
+    "time": "2026-12-21T17:43:46Z",
+    "killers": [
+      "Magnifik Masvis",
+      "Fabin Poderoso",
+      "Phcek",
+      "Pune Errepebombinha",
+      "Retro Foso",
+      "Jeeh Darkness",
+      "Separatyste",
+      "bloated man-maggot"
+    ],
+    "reason": "Slain at Level 1108 by Magnifik Masvis, Fabin Poderoso, Phcek, Pune Errepebombinha, Retro Foso, Jeeh Darkness, Separatyste and bloated man-maggot. Assisted by Digo Bombinha Dominado.",
+    "recordedAt": "2026-12-21T23:47:26.802Z"
+  },
+  {
+    "id": "ezarel galante|2026-12-21T17:23:31Z",
+    "type": "pve",
+    "character": "Ezarel Galante",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 241,
+    "time": "2026-12-21T17:23:31Z",
+    "killers": [
+      "bluebeak"
+    ],
+    "reason": "Died at Level 241 by bluebeak.",
+    "recordedAt": "2026-12-21T23:42:42.504Z"
+  },
+  {
     "id": "ozecuei bombinha|2026-12-21T17:00:33Z",
     "type": "pvp",
     "character": "Ozecuei Bombinha",
@@ -75,6 +196,20 @@
     ],
     "reason": "Died at Level 460 by sparkion.",
     "recordedAt": "2026-12-21T17:21:03.557Z"
+  },
+  {
+    "id": "pextinha paladin|2026-12-21T15:02:34Z",
+    "type": "pvp",
+    "character": "Pextinha Paladin",
+    "vocation": "Royal Paladin",
+    "rank": "Member",
+    "level": 1109,
+    "time": "2026-12-21T15:02:34Z",
+    "killers": [
+      "Pextinha Paladin"
+    ],
+    "reason": "Killed at Level 1109 by Pextinha Paladin.",
+    "recordedAt": "2026-12-21T23:47:52.334Z"
   },
   {
     "id": "lupin halan|2026-12-21T14:46:55Z",
@@ -204,6 +339,31 @@
     ],
     "reason": "Died at Level 593 by radiant warden.",
     "recordedAt": "2026-12-21T07:46:36.574Z"
+  },
+  {
+    "id": "real dbrezin|2026-12-21T04:14:58Z",
+    "type": "pvp",
+    "character": "Real Dbrezin",
+    "vocation": "Royal Paladin",
+    "rank": "Member",
+    "level": 99,
+    "time": "2026-12-21T04:14:58Z",
+    "killers": [
+      "Zayrgharz",
+      "Thayran Assombrado",
+      "Bell Rush",
+      "Mandatory vaccine mccreadyxx",
+      "Libu Visabriano",
+      "Russin Feroz",
+      "Numvaum Meparar",
+      "Goa Bebeca",
+      "Nodokzao Supreme",
+      "Dieguin Maroto",
+      "Wos Ed",
+      "Fantasma Trutado Menozincoe"
+    ],
+    "reason": "Crushed at Level 99 by Zayrgharz, Thayran Assombrado, Bell Rush, Mandatory vaccine mccreadyxx, Libu Visabriano, Russin Feroz, Numvaum Meparar, Goa Bebeca, Nodokzao Supreme, Dieguin Maroto, Wos Ed and Fantasma Trutado Menozincoe.",
+    "recordedAt": "2026-12-21T23:48:31.101Z"
   },
   {
     "id": "cotocake|2026-12-21T04:14:56Z",
@@ -386,6 +546,71 @@
     "recordedAt": "2026-12-21T07:51:54.398Z"
   },
   {
+    "id": "errrow|2026-12-21T04:13:34Z",
+    "type": "pvp",
+    "character": "Errrow",
+    "vocation": "Royal Paladin",
+    "rank": "Member",
+    "level": 156,
+    "time": "2026-12-21T04:13:34Z",
+    "killers": [
+      "Zayrgharz",
+      "Thayran Assombrado",
+      "Bell Rush",
+      "Kiing Andreziinho",
+      "Pune Edbombinhatres",
+      "Hantarokz",
+      "Numvaum Meparar",
+      "Goa Bebeca",
+      "Fantasma Trutado Menozincoe",
+      "Tekoo Boladaoo"
+    ],
+    "reason": "Crushed at Level 156 by Zayrgharz, Thayran Assombrado, Bell Rush, Kiing Andreziinho, Pune Edbombinhatres, Hantarokz, Numvaum Meparar, Goa Bebeca, Fantasma Trutado Menozincoe and Tekoo Boladaoo. Assisted by Sangreal Costello, Real Dbrezin and Paraalinka.",
+    "recordedAt": "2026-12-21T23:42:41.963Z"
+  },
+  {
+    "id": "real dbrezin|2026-12-21T04:13:33Z",
+    "type": "pvp",
+    "character": "Real Dbrezin",
+    "vocation": "Royal Paladin",
+    "rank": "Member",
+    "level": 99,
+    "time": "2026-12-21T04:13:33Z",
+    "killers": [
+      "Zayrgharz",
+      "Bell Rush",
+      "Kiing Andreziinho",
+      "Pune Edbombinhatres",
+      "Numvaum Meparar",
+      "Tekoo Boladaoo"
+    ],
+    "reason": "Slain at Level 99 by Zayrgharz, Bell Rush, Kiing Andreziinho, Pune Edbombinhatres, Numvaum Meparar and Tekoo Boladaoo. Assisted by Kuikaz Gyn, Errrow, Sangreal Costello and Paraalinka.",
+    "recordedAt": "2026-12-21T23:48:31.101Z"
+  },
+  {
+    "id": "kuikaz gyn|2026-12-21T04:13:20Z",
+    "type": "pvp",
+    "character": "Kuikaz Gyn",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 309,
+    "time": "2026-12-21T04:13:20Z",
+    "killers": [
+      "Kuikaz Gyn",
+      "Thayran Assombrado",
+      "Bell Rush",
+      "Mandatory vaccine mccreadyxx",
+      "Kiing Andreziinho",
+      "Pune Edbombinhatres",
+      "Numvaum Meparar",
+      "Goa Bebeca",
+      "Fantasma Trutado Menozincoe",
+      "Tekoo Boladaoo"
+    ],
+    "reason": "Crushed at Level 309 by Kuikaz Gyn, Thayran Assombrado, Bell Rush, Mandatory vaccine mccreadyxx, Kiing Andreziinho, Pune Edbombinhatres, Numvaum Meparar, Goa Bebeca, Fantasma Trutado Menozincoe and Tekoo Boladaoo. Assisted by Brunao Warmode Roleteiro, Sangreal Costello, Real Dbrezin, Aprendiz de Alquimiista and Paraalinka.",
+    "recordedAt": "2026-12-21T23:44:52.138Z"
+  },
+  {
     "id": "sangreal costello|2026-12-21T04:13:13Z",
     "type": "pvp",
     "character": "Sangreal Costello",
@@ -423,6 +648,21 @@
     ],
     "reason": "Killed at Level 173 by Siratina and Bell Rush. Assisted by Bombox Gyn.",
     "recordedAt": "2026-12-21T07:47:41.014Z"
+  },
+  {
+    "id": "real dbrezin|2026-12-21T03:54:55Z",
+    "type": "pvp",
+    "character": "Real Dbrezin",
+    "vocation": "Royal Paladin",
+    "rank": "Member",
+    "level": 100,
+    "time": "2026-12-21T03:54:55Z",
+    "killers": [
+      "Hiilander",
+      "Jerzy machado"
+    ],
+    "reason": "Killed at Level 100 by Hiilander and Jerzy machado.",
+    "recordedAt": "2026-12-21T23:48:31.101Z"
   },
   {
     "id": "hintz bombinha|2026-12-21T03:37:09Z",
@@ -4499,6 +4739,25 @@
     "recordedAt": "2026-12-19T23:51:00.668Z"
   },
   {
+    "id": "sangreal cuneo|2026-12-19T21:24:25Z",
+    "type": "pvp",
+    "character": "Sangreal Cuneo",
+    "vocation": "Royal Paladin",
+    "rank": "Member",
+    "level": 588,
+    "time": "2026-12-19T21:24:25Z",
+    "killers": [
+      "Fabin Poderoso",
+      "Phcek",
+      "Magnifik Danyveiosair",
+      "Pune Bombaed",
+      "Fantasma Trutado Menozincoe",
+      "Fantasma Bomba Seis"
+    ],
+    "reason": "Slain at Level 588 by Fabin Poderoso, Phcek, Magnifik Danyveiosair, Pune Bombaed, Fantasma Trutado Menozincoe and Fantasma Bomba Seis. Assisted by Cueistore Bombinha, Ambra Bomba Yellow, Vaper Of Satanaiz and Saints Zduna.",
+    "recordedAt": "2026-12-21T23:48:56.403Z"
+  },
+  {
     "id": "mini moreno|2026-12-19T21:24:13Z",
     "type": "pvp",
     "character": "Mini Moreno",
@@ -4968,6 +5227,36 @@
     ],
     "reason": "Crushed at Level 1110 by Mgnfiksupremo Liderdany, Magnifik Curanderodany, Phcek, Magnifik Ekdany, Pune Errepebombinha, Magnifik Danyveiosair, Pune Bombaed, Ferobra Bombasso, Numvaum Meparar, Ozecuei Bombinha, Hyoriinmaruu and Vine Nofear.",
     "recordedAt": "2026-12-19T20:58:38.348Z"
+  },
+  {
+    "id": "sangreal cuneo|2026-12-19T20:54:27Z",
+    "type": "pvp",
+    "character": "Sangreal Cuneo",
+    "vocation": "Royal Paladin",
+    "rank": "Member",
+    "level": 588,
+    "time": "2026-12-19T20:54:27Z",
+    "killers": [
+      "Phcek",
+      "Pehaga",
+      "Gordaozovisk",
+      "Gezafoko Geza Gezafoko",
+      "Kronasz",
+      "Ninja Zabach",
+      "Hierrowns",
+      "Pune Bombaed",
+      "Arcanjo Daniel",
+      "Ivezz",
+      "Borbiinha",
+      "Fabrigoll",
+      "Hyoriinmaruu",
+      "Viliant",
+      "Kazane Hiyori",
+      "Speeddaz",
+      "Bu Venvanse"
+    ],
+    "reason": "Eliminated at Level 588 by Phcek, Pehaga, Gordaozovisk, Gezafoko Geza Gezafoko, Kronasz, Ninja Zabach, Hierrowns, Pune Bombaed, Arcanjo Daniel, Ivezz, Borbiinha, Fabrigoll, Hyoriinmaruu, Viliant, Kazane Hiyori, Speeddaz and Bu Venvanse.",
+    "recordedAt": "2026-12-21T23:48:56.403Z"
   },
   {
     "id": "luckyzeraah|2026-12-19T20:53:50Z",
@@ -10809,6 +11098,26 @@
     ],
     "reason": "Slain at Level 568 by Magnifik Masvis, Mgnfiksupremo Liderdany, Phcek, Magnifik Danyveiosair, Alfreds Love and Fantasma Ed Maisdois.",
     "recordedAt": "2026-12-19T02:01:49.677Z"
+  },
+  {
+    "id": "sangreal cuneo|2026-12-18T22:20:39Z",
+    "type": "pvp",
+    "character": "Sangreal Cuneo",
+    "vocation": "Royal Paladin",
+    "rank": "Member",
+    "level": 589,
+    "time": "2026-12-18T22:20:39Z",
+    "killers": [
+      "Magnifik Masvis",
+      "Mgnfiksupremo Liderdany",
+      "Phcek",
+      "Magnifik Danyveiosair",
+      "Alfreds Love",
+      "Oblivionbo",
+      "Fantasma Ed Maisdois"
+    ],
+    "reason": "Slain at Level 589 by Magnifik Masvis, Mgnfiksupremo Liderdany, Phcek, Magnifik Danyveiosair, Alfreds Love, Oblivionbo and Fantasma Ed Maisdois. Assisted by Digo Bombinha Dominado, Talla Izenny, Oquelibraland Bombado, Henrikzs, Mortificare, Fael Matarindo, Mof Dragn, Ambra Bomba Yellow and Riseek Eternal.",
+    "recordedAt": "2026-12-21T23:48:56.403Z"
   },
   {
     "id": "chapoca veio novinho|2026-12-18T22:20:38Z",
