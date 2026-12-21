@@ -1,5 +1,75 @@
 [
   {
+    "id": "naju bombom|2026-12-21T01:36:21Z",
+    "type": "pvp",
+    "character": "Naju Bombom",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 72,
+    "time": "2026-12-21T01:36:21Z",
+    "killers": [
+      "Heea",
+      "Fantasma Bomba Quatro"
+    ],
+    "reason": "Killed at Level 72 by Heea and Fantasma Bomba Quatro.",
+    "recordedAt": "2026-12-21T01:37:39.028Z"
+  },
+  {
+    "id": "deal bombinha|2026-12-21T01:03:37Z",
+    "type": "pvp",
+    "character": "Deal Bombinha",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 1153,
+    "time": "2026-12-21T01:03:37Z",
+    "killers": [
+      "Dorill Paralayz",
+      "Iexival lcezarl lexival",
+      "Miguel joga liso",
+      "No Alfiler Pune",
+      "Phcek Mordomo",
+      "Nolove Tributarista",
+      "Ciskinhoo",
+      "Foras Tero",
+      "Heea",
+      "Viernes Trece Matanovatos",
+      "No Alfiler Invader",
+      "Fantasma Bomba cinco",
+      "Fantasma Bomba Quatro"
+    ],
+    "reason": "Crushed at Level 1153 by Dorill Paralayz, Iexival lcezarl lexival, Miguel joga liso, No Alfiler Pune, Phcek Mordomo, Nolove Tributarista, Ciskinhoo, Foras Tero, Heea, Viernes Trece Matanovatos, No Alfiler Invader, Fantasma Bomba cinco and druid familiar of Fantasma Bomba Quatro. Assisted by Digo Bombinha Dominado, Yotah and Gustavin Obala.",
+    "recordedAt": "2026-12-21T01:31:19.390Z"
+  },
+  {
+    "id": "mago geladeira|2026-12-20T17:58:19Z",
+    "type": "pve",
+    "character": "Mago Geladeira",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 616,
+    "time": "2026-12-20T17:58:19Z",
+    "killers": [
+      "wardragon"
+    ],
+    "reason": "Died at Level 616 by wardragon.",
+    "recordedAt": "2026-12-21T01:36:11.513Z"
+  },
+  {
+    "id": "mago geladeira|2026-12-20T14:43:25Z",
+    "type": "pvp",
+    "character": "Mago Geladeira",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 616,
+    "time": "2026-12-20T14:43:25Z",
+    "killers": [
+      "Mago Geladeira",
+      "energetic book"
+    ],
+    "reason": "Killed at Level 616 by Mago Geladeira and energetic book.",
+    "recordedAt": "2026-12-21T01:36:11.513Z"
+  },
+  {
     "id": "zapa is gangster|2026-12-20T13:36:34Z",
     "type": "pvp",
     "character": "Zapa is Gangster",
@@ -310,6 +380,32 @@
     ],
     "reason": "Crushed at Level 592 by Nozferatinho, Matao primeiro, Cronic Fechadocom Dejair, Yazidd, Kronasz, Mezenguinha Slayer, The Shazam, Captain Modoy, Miguel Patrao Ed, Prefeito Billionaire, Bubu Ue, Ciskinhoo, King Brayan and Separatyste. Assisted by Knight Basculante, Zig Blade, Dertser, Young Zig, Mortificare, Maitmith Ring, Ambra Bomba Yellow, Sangreal Montana, Luzao Arcobomba um, Vaso De Alexisz, Raulzikat Cuei Sete and Shondemu.",
     "recordedAt": "2026-12-20T22:31:44.173Z"
+  },
+  {
+    "id": "drifox megazord|2026-12-20T13:31:34Z",
+    "type": "pvp",
+    "character": "Drifox Megazord",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 567,
+    "time": "2026-12-20T13:31:34Z",
+    "killers": [
+      "Nozferatinho",
+      "Libraez",
+      "Cronic Fechadocom Dejair",
+      "Kronasz",
+      "Mezenguinha Slayer",
+      "The Shazam",
+      "Liban Shermis",
+      "Boombeck",
+      "Captain Modoy",
+      "Mandatory vaccine mccreadyxx",
+      "Bubu Ue",
+      "Ciskinhoo",
+      "Separatyste"
+    ],
+    "reason": "Crushed at Level 567 by Nozferatinho, Libraez, Cronic Fechadocom Dejair, Kronasz, Mezenguinha Slayer, The Shazam, Liban Shermis, Boombeck, Captain Modoy, Mandatory vaccine mccreadyxx, Bubu Ue, Ciskinhoo and Separatyste. Assisted by Knight Basculante, Ambra Bomba Yellow, Vaper Of Satanaiz, Luzao Arcobomba um and Comandante Fury.",
+    "recordedAt": "2026-12-21T01:31:33.493Z"
   },
   {
     "id": "cueistore bombinha|2026-12-20T13:31:13Z",
@@ -658,6 +754,20 @@
     ],
     "reason": "Killed at Level 862 by Axefight Oz and agony.",
     "recordedAt": "2026-12-20T19:02:27.804Z"
+  },
+  {
+    "id": "leozerah magnata|2026-12-20T10:22:36Z",
+    "type": "pve",
+    "character": "Leozerah Magnata",
+    "vocation": "Elite Knight",
+    "rank": "Member",
+    "level": 1465,
+    "time": "2026-12-20T10:22:36Z",
+    "killers": [
+      "bulltaur forgepriest"
+    ],
+    "reason": "Died at Level 1465 by bulltaur forgepriest.",
+    "recordedAt": "2026-12-21T01:35:32.683Z"
   },
   {
     "id": "dwork|2026-12-20T07:23:06Z",
