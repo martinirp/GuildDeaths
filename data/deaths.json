@@ -1,5 +1,20 @@
 [
   {
+    "id": "sir winnix|2026-12-22T10:41:02Z",
+    "type": "pvp",
+    "character": "Sir Winnix",
+    "vocation": "Elite Knight",
+    "rank": "Member",
+    "level": 773,
+    "time": "2026-12-22T10:41:02Z",
+    "killers": [
+      "Sir Winnix",
+      "hellhunter inferniarch"
+    ],
+    "reason": "Killed at Level 773 by Sir Winnix and hellhunter inferniarch.",
+    "recordedAt": "2026-12-22T12:04:16.041Z"
+  },
+  {
     "id": "mago geladeirabomb dois|2026-12-22T02:39:46Z",
     "type": "pvp",
     "character": "Mago Geladeirabomb dois",
@@ -87,6 +102,20 @@
     ],
     "reason": "Died at Level 616 by squid warden.",
     "recordedAt": "2026-12-22T04:18:56.357Z"
+  },
+  {
+    "id": "hig arch|2026-12-21T23:10:40Z",
+    "type": "pve",
+    "character": "Hig Arch",
+    "vocation": "Royal Paladin",
+    "rank": "Member",
+    "level": 618,
+    "time": "2026-12-21T23:10:40Z",
+    "killers": [
+      "agony"
+    ],
+    "reason": "Died at Level 618 by agony.",
+    "recordedAt": "2026-12-22T12:00:51.647Z"
   },
   {
     "id": "metralha ninja|2026-12-21T22:12:41Z",
@@ -1021,6 +1050,26 @@
     ],
     "reason": "Crushed at Level 573 by Zayrgharz, Thayran Assombrado, Bell Rush, Mandatory vaccine mccreadyxx, Sangreal Costello, Kiing Andreziinho, Pune Edbombinhatres, Numvaum Meparar, Goa Bebeca, Fantasma Trutado Menozincoe and Tekoo Boladaoo. Assisted by Paraalinka.",
     "recordedAt": "2026-12-21T07:50:58.558Z"
+  },
+  {
+    "id": "ocuei poderosodez|2026-12-21T04:12:45Z",
+    "type": "pvp",
+    "character": "Ocuei Poderosodez",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 611,
+    "time": "2026-12-21T04:12:45Z",
+    "killers": [
+      "Bell Rush",
+      "Mandatory vaccine mccreadyxx",
+      "Kiing Andreziinho",
+      "Pune Edbombinhatres",
+      "Numvaum Meparar",
+      "Goa Bebeca",
+      "Tekoo Boladaoo"
+    ],
+    "reason": "Slain at Level 611 by Bell Rush, Mandatory vaccine mccreadyxx, Kiing Andreziinho, Pune Edbombinhatres, Numvaum Meparar, Goa Bebeca and Tekoo Boladaoo. Assisted by Sangreal Costello and Paraalinka.",
+    "recordedAt": "2026-12-22T12:03:06.442Z"
   },
   {
     "id": "jerzy machado|2026-12-21T03:55:41Z",
