@@ -1,5 +1,33 @@
 [
   {
+    "id": "mago batedeira|2026-12-23T10:13:10Z",
+    "type": "pve",
+    "character": "Mago Batedeira",
+    "vocation": "Master Sorcerer",
+    "rank": "Member",
+    "level": 628,
+    "time": "2026-12-23T10:13:10Z",
+    "killers": [
+      "orclops bloodbreaker"
+    ],
+    "reason": "Died at Level 628 by orclops bloodbreaker.",
+    "recordedAt": "2026-12-23T11:01:46.722Z"
+  },
+  {
+    "id": "shaolin wkong|2026-12-23T07:32:42Z",
+    "type": "pve",
+    "character": "Shaolin Wkong",
+    "vocation": "Exalted Monk",
+    "rank": "Member",
+    "level": 213,
+    "time": "2026-12-23T07:32:42Z",
+    "killers": [
+      "ripper spectre"
+    ],
+    "reason": "Died at Level 213 by ripper spectre.",
+    "recordedAt": "2026-12-23T11:06:39.494Z"
+  },
+  {
     "id": "errrow|2026-12-23T03:07:37Z",
     "type": "pvp",
     "character": "Errrow",
@@ -12,6 +40,20 @@
     ],
     "reason": "Killed at Level 158 by Wenwu.",
     "recordedAt": "2026-12-23T03:43:23.222Z"
+  },
+  {
+    "id": "cositalinda|2026-12-23T03:01:00Z",
+    "type": "pvp",
+    "character": "Cositalinda",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 109,
+    "time": "2026-12-23T03:01:00Z",
+    "killers": [
+      "Wakaranger El Patron"
+    ],
+    "reason": "Killed at Level 109 by Wakaranger El Patron. Assisted by Djiku.",
+    "recordedAt": "2026-12-23T10:58:17.340Z"
   },
   {
     "id": "marquis mikolaj|2026-12-23T03:00:14Z",
@@ -190,6 +232,20 @@
     "recordedAt": "2026-12-23T03:44:02.434Z"
   },
   {
+    "id": "herebo|2026-12-23T00:51:00Z",
+    "type": "pve",
+    "character": "Herebo",
+    "vocation": "Master Sorcerer",
+    "rank": "Member",
+    "level": 305,
+    "time": "2026-12-23T00:51:00Z",
+    "killers": [
+      "Gaz'haragoth"
+    ],
+    "reason": "Died at Level 305 by Gaz'haragoth.",
+    "recordedAt": "2026-12-23T10:59:28.526Z"
+  },
+  {
     "id": "ravenous goanna|2026-12-23T00:44:06Z",
     "type": "pve",
     "character": "Ravenous Goanna",
@@ -353,6 +409,20 @@
     ],
     "reason": "Killed at Level 340 by Attityd and undead elite gladiator.",
     "recordedAt": "2026-12-23T03:48:21.839Z"
+  },
+  {
+    "id": "gymkox|2026-12-23T00:16:14Z",
+    "type": "pve",
+    "character": "Gymkox",
+    "vocation": "Exalted Monk",
+    "rank": "Member",
+    "level": 308,
+    "time": "2026-12-23T00:16:14Z",
+    "killers": [
+      "Gaz'haragoth"
+    ],
+    "reason": "Died at Level 308 by Gaz'haragoth.",
+    "recordedAt": "2026-12-23T10:59:16.358Z"
   },
   {
     "id": "previato balaboa|2026-12-23T00:13:25Z",
@@ -654,6 +724,28 @@
     "recordedAt": "2026-12-22T23:44:13.490Z"
   },
   {
+    "id": "pinx deadly|2026-12-22T18:37:54Z",
+    "type": "pvp",
+    "character": "Pinx Deadly",
+    "vocation": "Master Sorcerer",
+    "rank": "Member",
+    "level": 150,
+    "time": "2026-12-22T18:37:54Z",
+    "killers": [
+      "Gezafoko Geza Gezafoko",
+      "Soiiji",
+      "Lebranco James",
+      "Numvaum Meparar",
+      "Loro Kamado",
+      "Sargor Arirosh",
+      "Popin Ed",
+      "Escangalhado",
+      "Fantasma Bomba Dois"
+    ],
+    "reason": "Slain at Level 150 by Gezafoko Geza Gezafoko, Soiiji, Lebranco James, Numvaum Meparar, Loro Kamado, Sargor Arirosh, Popin Ed, Escangalhado and Fantasma Bomba Dois.",
+    "recordedAt": "2026-12-23T11:05:34.597Z"
+  },
+  {
     "id": "kyuu neutrinho|2026-12-22T18:37:26Z",
     "type": "pvp",
     "character": "Kyuu Neutrinho",
@@ -809,6 +901,39 @@
     ],
     "reason": "Eliminated at Level 315 by Master Royality, Sassazim, Jonakz, Soiiji, Miguel Patrao Ed, Oblivionbo, Lycanmare, Eoutras Parada, Praguinha Jeeh Bombnove, Dougzk An Kadiq, The Major Bomba, Luizz mage, Dieguin Maroto, Escangalhado, Fantasma Bomba Dois, Fantasma Trutado Menozincoe and Fantasma Bomba cinco. Assisted by Chapoca Veiote Novo, Tochichan, Voidlox, Garpin Commander, Drako Arbalest, Parlita and Paramaxxx Fred.",
     "recordedAt": "2026-12-22T18:57:46.401Z"
+  },
+  {
+    "id": "pinx deadly|2026-12-22T18:34:53Z",
+    "type": "pvp",
+    "character": "Pinx Deadly",
+    "vocation": "Master Sorcerer",
+    "rank": "Member",
+    "level": 150,
+    "time": "2026-12-22T18:34:53Z",
+    "killers": [
+      "Sassazim",
+      "Gezafoko Geza Gezafoko",
+      "Ruthlesspedzel",
+      "Jonakz",
+      "Boombeck",
+      "Weslotty Kamikaze",
+      "Danvidel On Assombra",
+      "Ignobanco",
+      "Lycanmare",
+      "Gota Contra Golpistas",
+      "Rubini Politico",
+      "Eoutras Parada",
+      "Praguinha Jeeh Bombnove",
+      "Dougzk An Kadiq",
+      "The Major Bomba",
+      "Draynees Millar",
+      "We ro",
+      "Popin Ed",
+      "Fantasma Bomba Quatro",
+      "Alfredo Boombiinha"
+    ],
+    "reason": "Annihilated at Level 150 by Sassazim, Gezafoko Geza Gezafoko, Ruthlesspedzel, Jonakz, Boombeck, Weslotty Kamikaze, Danvidel On Assombra, Ignobanco, Lycanmare, Gota Contra Golpistas, Rubini Politico, Eoutras Parada, Praguinha Jeeh Bombnove, Dougzk An Kadiq, The Major Bomba, Draynees Millar, We ro, Popin Ed, Fantasma Bomba Quatro and Alfredo Boombiinha.",
+    "recordedAt": "2026-12-23T11:05:34.597Z"
   },
   {
     "id": "garrukks|2026-12-22T18:34:46Z",
@@ -1068,6 +1193,40 @@
     ],
     "reason": "Annihilated at Level 1047 by Master Royality, Primo Rodzin, Sassazim, Escadinha Sobe Ek, Gezafoko Geza Gezafoko, Ruthlesspedzel, Jonakz, Soiiji, Clicaem Saibamais, Punckerzinho, Defensor Chato, Oblivionbo, Lycanmare, Gota Contra Golpistas, Mandatory Namechangeiiee, Rubini Politico, Eoutras Parada, Night Defender Edu, Praguinha Jeeh Bombnove, Bubu Ue, Draynees Millar, Vaniix, Escangalhado, Fantasma Bomba Dois, Fantasma Trutado Menozincoe, Fantasma Bomba Quatro and Fantasma Bomba cinco. Assisted by Suelz, Cueistore Bombinha, Icevortex, Djiku, Garpin Commander, Drako Arbalest, Im Not Alvariyo, Ozecuei Bombao, Kiyo Galhego kikiki and Paramaxxx Fred.",
     "recordedAt": "2026-12-22T18:51:12.587Z"
+  },
+  {
+    "id": "carloseduardo|2026-12-22T18:31:15Z",
+    "type": "pvp",
+    "character": "Carloseduardo",
+    "vocation": "Master Sorcerer",
+    "rank": "Member",
+    "level": 323,
+    "time": "2026-12-22T18:31:15Z",
+    "killers": [
+      "Low Macabro",
+      "Soiiji",
+      "Kronasz",
+      "Le hib",
+      "Danvidel On Assombra",
+      "Rabix Aloni",
+      "Darconyn",
+      "Wesclley",
+      "Numvaum Meparar",
+      "Phcek Mordomo",
+      "Dala Iror",
+      "Bubu Ue",
+      "Luizz mage",
+      "Neo of Hell",
+      "We ro",
+      "Diabel Bez Litosci",
+      "Gordoo Patrao",
+      "Carloseduardo",
+      "Silantex",
+      "Dieguin Maroto",
+      "Fantasma Trutado Menozincoe"
+    ],
+    "reason": "Annihilated at Level 323 by Low Macabro, Soiiji, Kronasz, Le hib, Danvidel On Assombra, Rabix Aloni, Darconyn, Wesclley, Numvaum Meparar, Phcek Mordomo, Dala Iror, Bubu Ue, Luizz mage, Neo of Hell, We ro, Diabel Bez Litosci, Gordoo Patrao, Carloseduardo, Silantex, Dieguin Maroto and Fantasma Trutado Menozincoe. Assisted by Chapoca Veiote Novo, Garpin Commander and Paramaxxx Fred.",
+    "recordedAt": "2026-12-23T10:57:51.489Z"
   },
   {
     "id": "chapoca veio novinho|2026-12-22T18:30:47Z",
@@ -2608,6 +2767,20 @@
     ],
     "reason": "Died at Level 157 by gazer spectre.",
     "recordedAt": "2026-12-22T18:51:55.195Z"
+  },
+  {
+    "id": "attityd|2026-12-22T15:50:17Z",
+    "type": "pve",
+    "character": "Attityd",
+    "vocation": "Elite Knight",
+    "rank": "Member",
+    "level": 375,
+    "time": "2026-12-22T15:50:17Z",
+    "killers": [
+      "frazzlemaw"
+    ],
+    "reason": "Died at Level 375 by frazzlemaw.",
+    "recordedAt": "2026-12-23T10:57:12.135Z"
   },
   {
     "id": "balthor corrompido|2026-12-22T15:27:41Z",
