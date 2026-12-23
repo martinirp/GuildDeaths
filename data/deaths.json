@@ -1,5 +1,249 @@
 [
   {
+    "id": "shaolin wkong|2026-12-23T17:49:27Z",
+    "type": "pve",
+    "character": "Shaolin Wkong",
+    "vocation": "Exalted Monk",
+    "rank": "Member",
+    "level": 215,
+    "time": "2026-12-23T17:49:27Z",
+    "killers": [
+      "exotic bat"
+    ],
+    "reason": "Died at Level 215 by exotic bat.",
+    "recordedAt": "2026-12-23T17:53:50.674Z"
+  },
+  {
+    "id": "hero weikath|2026-12-23T16:40:45Z",
+    "type": "pvp",
+    "character": "Hero Weikath",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 308,
+    "time": "2026-12-23T16:40:45Z",
+    "killers": [
+      "Dejairzin",
+      "Phcek",
+      "Jonakz",
+      "Zayrgharz",
+      "Prefeito Billionaire",
+      "Numvaum Meparar",
+      "Fantasma Ed Maisdois"
+    ],
+    "reason": "Slain at Level 308 by Dejairzin, Phcek, Jonakz, Zayrgharz, Prefeito Billionaire, Numvaum Meparar and Fantasma Ed Maisdois.",
+    "recordedAt": "2026-12-23T17:48:50.562Z"
+  },
+  {
+    "id": "valdano pkzin bomb|2026-12-23T16:37:44Z",
+    "type": "pvp",
+    "character": "Valdano Pkzin Bomb",
+    "vocation": "Royal Paladin",
+    "rank": "Member",
+    "level": 489,
+    "time": "2026-12-23T16:37:44Z",
+    "killers": [
+      "Magnifik Curanderodany",
+      "Phcek",
+      "Kruxus on Jacabra",
+      "Jonakz",
+      "Pulga Bombinha",
+      "Colim Smith",
+      "Magnifik Masflam",
+      "Lycanmare",
+      "Numvaum Meparar",
+      "Telenovela Queen",
+      "King Brayan",
+      "Fantasma Ed Maisdois"
+    ],
+    "reason": "Crushed at Level 489 by Magnifik Curanderodany, Phcek, Kruxus on Jacabra, Jonakz, Pulga Bombinha, Colim Smith, Magnifik Masflam, Lycanmare, Numvaum Meparar, Telenovela Queen, King Brayan and Fantasma Ed Maisdois.",
+    "recordedAt": "2026-12-23T17:55:56.145Z"
+  },
+  {
+    "id": "drynor|2026-12-23T16:36:29Z",
+    "type": "pvp",
+    "character": "Drynor",
+    "vocation": "Royal Paladin",
+    "rank": "Member",
+    "level": 288,
+    "time": "2026-12-23T16:36:29Z",
+    "killers": [
+      "Beerbatov"
+    ],
+    "reason": "Killed at Level 288 by Beerbatov.",
+    "recordedAt": "2026-12-23T17:47:20.616Z"
+  },
+  {
+    "id": "vor lan|2026-12-23T16:35:24Z",
+    "type": "pvp",
+    "character": "Vor Lan",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 573,
+    "time": "2026-12-23T16:35:24Z",
+    "killers": [
+      "Escadinha Sobe Ek",
+      "Kruxus on Jacabra",
+      "Jonakz",
+      "Pulga Bombinha",
+      "Pandita Inlove",
+      "Zayrgharz",
+      "Raijin Obscuro",
+      "Colim Smith",
+      "Zamil Nightshade",
+      "Lycanmare",
+      "Mikaaza Warlord Ruzad",
+      "Sanasio",
+      "Eoutras Parada",
+      "Ahito Druid",
+      "Telenovela Queen",
+      "King Brayan",
+      "Pansaaa Sio"
+    ],
+    "reason": "Eliminated at Level 573 by Escadinha Sobe Ek, Kruxus on Jacabra, Jonakz, Pulga Bombinha, Pandita Inlove, Zayrgharz, Raijin Obscuro, Colim Smith, Zamil Nightshade, Lycanmare, Mikaaza Warlord Ruzad, Sanasio, Eoutras Parada, Ahito Druid, Telenovela Queen, King Brayan and Pansaaa Sio.",
+    "recordedAt": "2026-12-23T17:56:09.508Z"
+  },
+  {
+    "id": "zig blade|2026-12-23T16:35:04Z",
+    "type": "pvp",
+    "character": "Zig Blade",
+    "vocation": "Master Sorcerer",
+    "rank": "Member",
+    "level": 315,
+    "time": "2026-12-23T16:35:04Z",
+    "killers": [
+      "Magnifik Masvis",
+      "Pandita Inlove",
+      "Guto Verz",
+      "Luizeras Gyn",
+      "Gota Contra Golpistas",
+      "Numvaum Meparar",
+      "Black Faire",
+      "Diabel Bez Litosci"
+    ],
+    "reason": "Slain at Level 315 by Magnifik Masvis, Pandita Inlove, Guto Verz, Luizeras Gyn, Gota Contra Golpistas, Numvaum Meparar, Black Faire and Diabel Bez Litosci.",
+    "recordedAt": "2026-12-23T17:56:23.523Z"
+  },
+  {
+    "id": "vrsixt|2026-12-23T16:32:45Z",
+    "type": "pvp",
+    "character": "Vrsixt",
+    "vocation": "Master Sorcerer",
+    "rank": "Member",
+    "level": 792,
+    "time": "2026-12-23T16:32:45Z",
+    "killers": [
+      "Sassazim",
+      "Escadinha Sobe Ek",
+      "Jonakz",
+      "Pulga Bombinha",
+      "Prefeito Billionaire",
+      "Kiing Andreziinho",
+      "Destroy Freddy",
+      "Nolove Tributarista",
+      "We ro",
+      "Diabel Bez Litosci",
+      "King Brayan",
+      "Fantasma Trutado Menozincoe"
+    ],
+    "reason": "Crushed at Level 792 by Sassazim, Escadinha Sobe Ek, Jonakz, Pulga Bombinha, Prefeito Billionaire, Kiing Andreziinho, Destroy Freddy, Nolove Tributarista, We ro, Diabel Bez Litosci, King Brayan and Fantasma Trutado Menozincoe.",
+    "recordedAt": "2026-12-23T17:56:09.556Z"
+  },
+  {
+    "id": "mad ev|2026-12-23T16:29:31Z",
+    "type": "pvp",
+    "character": "Mad ev",
+    "vocation": "Master Sorcerer",
+    "rank": "Member",
+    "level": 513,
+    "time": "2026-12-23T16:29:31Z",
+    "killers": [
+      "Magnifik Masvis",
+      "Magnifik Curanderodany",
+      "Phcek",
+      "Escadinha Sobe Ek",
+      "Jonakz",
+      "Habib Tnte",
+      "Sorry me",
+      "Kiing Andreziinho",
+      "Pune Edbombinhatres",
+      "Gabs Entediado",
+      "Black Faire",
+      "Sleeping Paladin",
+      "Kaizer Alzado",
+      "We ro",
+      "King Brayan",
+      "Popin Ed"
+    ],
+    "reason": "Eliminated at Level 513 by Magnifik Masvis, Magnifik Curanderodany, Phcek, Escadinha Sobe Ek, Jonakz, Habib Tnte, Sorry me, Kiing Andreziinho, Pune Edbombinhatres, Gabs Entediado, Black Faire, Sleeping Paladin, Kaizer Alzado, We ro, King Brayan and Popin Ed.",
+    "recordedAt": "2026-12-23T17:50:58.182Z"
+  },
+  {
+    "id": "garpin commander|2026-12-23T16:18:44Z",
+    "type": "pvp",
+    "character": "Garpin Commander",
+    "vocation": "Elite Knight",
+    "rank": "Member",
+    "level": 1076,
+    "time": "2026-12-23T16:18:44Z",
+    "killers": [
+      "Magnifik Danyveiosair",
+      "Garpin Commander",
+      "skeleton elite warrior"
+    ],
+    "reason": "Killed at Level 1076 by Magnifik Danyveiosair, Garpin Commander and skeleton elite warrior. Assisted by Lii ne, Chapoca Veiote Novo, Leozim Indestrutivel, Chapoca Bahea, Ozecuei Bombinha and Ozecuei Bombao.",
+    "recordedAt": "2026-12-23T17:48:12.816Z"
+  },
+  {
+    "id": "shaolin wkong|2026-12-23T15:40:40Z",
+    "type": "pve",
+    "character": "Shaolin Wkong",
+    "vocation": "Exalted Monk",
+    "rank": "Member",
+    "level": 215,
+    "time": "2026-12-23T15:40:40Z",
+    "killers": [
+      "pirat cutthroat"
+    ],
+    "reason": "Died at Level 215 by pirat cutthroat.",
+    "recordedAt": "2026-12-23T17:53:50.674Z"
+  },
+  {
+    "id": "wayersz|2026-12-23T15:24:27Z",
+    "type": "pve",
+    "character": "Wayersz",
+    "vocation": "Master Sorcerer",
+    "rank": "Member",
+    "level": 1370,
+    "time": "2026-12-23T15:24:27Z",
+    "killers": [
+      "bloated man-maggot"
+    ],
+    "reason": "Died at Level 1370 by bloated man-maggot.",
+    "recordedAt": "2026-12-23T17:56:09.885Z"
+  },
+  {
+    "id": "monza grind|2026-12-23T12:45:14Z",
+    "type": "pvp",
+    "character": "Monza Grind",
+    "vocation": "Master Sorcerer",
+    "rank": "Member",
+    "level": 782,
+    "time": "2026-12-23T12:45:14Z",
+    "killers": [
+      "Cronic Fechadocom Dejair",
+      "Pulga Bombinha",
+      "Shevame Bela",
+      "Sabugo Bomb Quelibra",
+      "Vaniix",
+      "Fantasma Ed Maisdois",
+      "Fantasma Trutado Menozincoe",
+      "Fantasma Bomba cinco",
+      "Fantasma Bomba Quatro"
+    ],
+    "reason": "Slain at Level 782 by Cronic Fechadocom Dejair, Pulga Bombinha, Shevame Bela, Sabugo Bomb Quelibra, Vaniix, Fantasma Ed Maisdois, Fantasma Trutado Menozincoe, Fantasma Bomba cinco and druid familiar of Fantasma Bomba Quatro.",
+    "recordedAt": "2026-12-23T17:51:38.338Z"
+  },
+  {
     "id": "mago batedeira|2026-12-23T10:13:10Z",
     "type": "pve",
     "character": "Mago Batedeira",
@@ -26,6 +270,21 @@
     ],
     "reason": "Died at Level 213 by ripper spectre.",
     "recordedAt": "2026-12-23T11:06:39.494Z"
+  },
+  {
+    "id": "neri isback|2026-12-23T03:08:08Z",
+    "type": "pvp",
+    "character": "Neri Isback",
+    "vocation": "Master Sorcerer",
+    "rank": "Member",
+    "level": 1614,
+    "time": "2026-12-23T03:08:08Z",
+    "killers": [
+      "Neri Isback",
+      "infernal demon"
+    ],
+    "reason": "Killed at Level 1614 by Neri Isback and infernal demon.",
+    "recordedAt": "2026-12-23T17:51:40.249Z"
   },
   {
     "id": "errrow|2026-12-23T03:07:37Z",
@@ -160,6 +419,20 @@
     ],
     "reason": "Annihilated at Level 720 by Libraez, Tayzin Loveks Libertabrapune, Gezafoko Geza Gezafoko, Rusty Canalha, Pandita Inlove, Dzieeweczka, Ignobanco, Decaying Healer, Rubini Politico, Koondaa Everlast, Daasher Strike, Thebone Collector Zabojca, Critical Backstab, Black Faire, Ciskinhoo, Loro Kamado, Winter Moon, Pirica Edbombinha, Speeddaz and Fantasma Bomba Dois. Assisted by Hizurak, Jotao Bombinha, Sangreal Montana, Garpin Commander and Drako Arbalest.",
     "recordedAt": "2026-12-23T03:46:31.522Z"
+  },
+  {
+    "id": "lysa lys|2026-12-23T00:54:22Z",
+    "type": "pve",
+    "character": "Lysa Lys",
+    "vocation": "Master Sorcerer",
+    "rank": "Member",
+    "level": 601,
+    "time": "2026-12-23T00:54:22Z",
+    "killers": [
+      "Gaz'haragoth"
+    ],
+    "reason": "Died at Level 601 by Gaz'haragoth.",
+    "recordedAt": "2026-12-23T17:50:57.461Z"
   },
   {
     "id": "goojiiraa|2026-12-23T00:52:42Z",
@@ -2247,6 +2520,44 @@
     ],
     "reason": "Crushed at Level 315 by Sassazim, Guto Verz, Mikaaza Warlord Ruzad, Rubini Politico, Bubu Ue, Shevame Bela, Kaizer Alzado, Sargor Arirosh, Silantex, Liebee and Fantasma Trutado Menozincoe.",
     "recordedAt": "2026-12-22T18:57:46.401Z"
+  },
+  {
+    "id": "mini morenoseis|2026-12-22T18:08:31Z",
+    "type": "pvp",
+    "character": "Mini Morenoseis",
+    "vocation": "Master Sorcerer",
+    "rank": "Member",
+    "level": 754,
+    "time": "2026-12-22T18:08:31Z",
+    "killers": [
+      "Soiji",
+      "Matao primeiro",
+      "Primo Rodzin",
+      "Sassazim",
+      "Anjozzin Insano",
+      "Gezafoko Geza Gezafoko",
+      "Jonakz",
+      "Mini Morenoseis",
+      "Mandatory vaccine mccreadyxx",
+      "Guto Verz",
+      "Mandatory Namechangeiiee",
+      "Mikaaza Warlord Ruzad",
+      "Mkee Reddington",
+      "Phcek Mordomo",
+      "Dala Iror",
+      "Bubu Ue",
+      "Shevame Bela",
+      "Ciskinhoo",
+      "Beerbatov",
+      "Kaizer Alzado",
+      "Sargor Arirosh",
+      "Silantex",
+      "Dizkovery",
+      "Liebee",
+      "Fantasma Trutado Menozincoe"
+    ],
+    "reason": "Annihilated at Level 754 by Soiji, Matao primeiro, Primo Rodzin, Sassazim, Anjozzin Insano, Gezafoko Geza Gezafoko, Jonakz, Mini Morenoseis, Mandatory vaccine mccreadyxx, Guto Verz, Mandatory Namechangeiiee, Mikaaza Warlord Ruzad, Mkee Reddington, Phcek Mordomo, Dala Iror, Bubu Ue, Shevame Bela, Ciskinhoo, Beerbatov, Kaizer Alzado, Sargor Arirosh, Silantex, Dizkovery, Liebee and Fantasma Trutado Menozincoe.",
+    "recordedAt": "2026-12-23T17:51:25.270Z"
   },
   {
     "id": "dieguiin moskitao|2026-12-22T18:08:01Z",
