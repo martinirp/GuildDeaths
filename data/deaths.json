@@ -1,5 +1,47 @@
 [
   {
+    "id": "praguinha bysen bombinha|2026-12-23T19:20:17Z",
+    "type": "pve",
+    "character": "Praguinha Bysen Bombinha",
+    "vocation": "Elite Knight",
+    "rank": "Member",
+    "level": 698,
+    "time": "2026-12-23T19:20:17Z",
+    "killers": [
+      "sight of surrender"
+    ],
+    "reason": "Died at Level 698 by sight of surrender.",
+    "recordedAt": "2026-12-23T22:24:19.365Z"
+  },
+  {
+    "id": "fabbe warface|2026-12-23T18:40:53Z",
+    "type": "pvp",
+    "character": "Fabbe Warface",
+    "vocation": "Master Sorcerer",
+    "rank": "Member",
+    "level": 1344,
+    "time": "2026-12-23T18:40:53Z",
+    "killers": [
+      "Fabbe Warface"
+    ],
+    "reason": "Killed at Level 1344 by Fabbe Warface.",
+    "recordedAt": "2026-12-23T22:18:52.723Z"
+  },
+  {
+    "id": "konnan of life|2026-12-23T18:14:02Z",
+    "type": "pve",
+    "character": "Konnan Of Life",
+    "vocation": "Exalted Monk",
+    "rank": "Member",
+    "level": 509,
+    "time": "2026-12-23T18:14:02Z",
+    "killers": [
+      "mean lost soul"
+    ],
+    "reason": "Died at Level 509 by mean lost soul.",
+    "recordedAt": "2026-12-23T22:20:44.472Z"
+  },
+  {
     "id": "shaolin wkong|2026-12-23T17:49:27Z",
     "type": "pve",
     "character": "Shaolin Wkong",
@@ -12,6 +54,29 @@
     ],
     "reason": "Died at Level 215 by exotic bat.",
     "recordedAt": "2026-12-23T17:53:50.674Z"
+  },
+  {
+    "id": "ozecuei bombinha|2026-12-23T17:43:07Z",
+    "type": "pvp",
+    "character": "Ozecuei Bombinha",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 1105,
+    "time": "2026-12-23T17:43:07Z",
+    "killers": [
+      "Magnifik Masvis",
+      "Magnifik Curanderodany",
+      "Phcek",
+      "Pune Errepebombinha",
+      "Magnifik Danyveiosair",
+      "Retro Foso",
+      "Jeeh Darkness",
+      "Geramoo",
+      "Ferobra Bombasso",
+      "Claudineeeeeei"
+    ],
+    "reason": "Crushed at Level 1105 by Magnifik Masvis, Magnifik Curanderodany, Phcek, Pune Errepebombinha, Magnifik Danyveiosair, Retro Foso, Jeeh Darkness, Geramoo, Ferobra Bombasso and Claudineeeeeei. Assisted by Ganig iz back, Leozim Indestrutivel and Geladeira Bjalchemist Bomba.",
+    "recordedAt": "2026-12-23T22:24:05.127Z"
   },
   {
     "id": "hero weikath|2026-12-23T16:40:45Z",
@@ -32,6 +97,26 @@
     ],
     "reason": "Slain at Level 308 by Dejairzin, Phcek, Jonakz, Zayrgharz, Prefeito Billionaire, Numvaum Meparar and Fantasma Ed Maisdois.",
     "recordedAt": "2026-12-23T17:48:50.562Z"
+  },
+  {
+    "id": "luzao arcobomba um|2026-12-23T16:40:18Z",
+    "type": "pvp",
+    "character": "Luzao Arcobomba um",
+    "vocation": "Royal Paladin",
+    "rank": "Member",
+    "level": 558,
+    "time": "2026-12-23T16:40:18Z",
+    "killers": [
+      "Magnifik Masvis",
+      "Gota Contra Golpistas",
+      "Sanasio",
+      "Ciskinhoo",
+      "Diabel Bez Litosci",
+      "Fantasma Trutado Menozincoe",
+      "Pansaaa Sio"
+    ],
+    "reason": "Slain at Level 558 by Magnifik Masvis, Gota Contra Golpistas, Sanasio, Ciskinhoo, Diabel Bez Litosci, Fantasma Trutado Menozincoe and Pansaaa Sio.",
+    "recordedAt": "2026-12-23T22:21:23.427Z"
   },
   {
     "id": "valdano pkzin bomb|2026-12-23T16:37:44Z",
@@ -178,6 +263,20 @@
     "recordedAt": "2026-12-23T17:50:58.182Z"
   },
   {
+    "id": "pitita monk|2026-12-23T16:29:07Z",
+    "type": "pve",
+    "character": "Pitita monk",
+    "vocation": "Exalted Monk",
+    "rank": "Member",
+    "level": 166,
+    "time": "2026-12-23T16:29:07Z",
+    "killers": [
+      "grim reaper"
+    ],
+    "reason": "Died at Level 166 by grim reaper.",
+    "recordedAt": "2026-12-23T22:24:19.231Z"
+  },
+  {
     "id": "garpin commander|2026-12-23T16:18:44Z",
     "type": "pvp",
     "character": "Garpin Commander",
@@ -222,6 +321,20 @@
     "recordedAt": "2026-12-23T17:56:09.885Z"
   },
   {
+    "id": "lady'silverinha|2026-12-23T14:19:17Z",
+    "type": "pve",
+    "character": "Lady'Silverinha",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 471,
+    "time": "2026-12-23T14:19:17Z",
+    "killers": [
+      "raubritter chastener"
+    ],
+    "reason": "Died at Level 471 by raubritter chastener.",
+    "recordedAt": "2026-12-23T22:20:58.213Z"
+  },
+  {
     "id": "monza grind|2026-12-23T12:45:14Z",
     "type": "pvp",
     "character": "Monza Grind",
@@ -242,6 +355,21 @@
     ],
     "reason": "Slain at Level 782 by Cronic Fechadocom Dejair, Pulga Bombinha, Shevame Bela, Sabugo Bomb Quelibra, Vaniix, Fantasma Ed Maisdois, Fantasma Trutado Menozincoe, Fantasma Bomba cinco and druid familiar of Fantasma Bomba Quatro.",
     "recordedAt": "2026-12-23T17:51:38.338Z"
+  },
+  {
+    "id": "edzin brisado|2026-12-23T11:56:58Z",
+    "type": "pvp",
+    "character": "Edzin Brisado",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 161,
+    "time": "2026-12-23T11:56:58Z",
+    "killers": [
+      "Edzin Brisado",
+      "gazer spectre"
+    ],
+    "reason": "Killed at Level 161 by Edzin Brisado and gazer spectre.",
+    "recordedAt": "2026-12-23T22:18:39.355Z"
   },
   {
     "id": "mago batedeira|2026-12-23T10:13:10Z",
@@ -519,6 +647,20 @@
     "recordedAt": "2026-12-23T10:59:28.526Z"
   },
   {
+    "id": "ceech chong arwenn|2026-12-23T00:44:08Z",
+    "type": "pve",
+    "character": "Ceech Chong Arwenn",
+    "vocation": "Master Sorcerer",
+    "rank": "Member",
+    "level": 244,
+    "time": "2026-12-23T00:44:08Z",
+    "killers": [
+      "minion of Gaz'haragoth"
+    ],
+    "reason": "Died at Level 244 by minion of Gaz'haragoth.",
+    "recordedAt": "2026-12-23T22:17:47.132Z"
+  },
+  {
     "id": "ravenous goanna|2026-12-23T00:44:06Z",
     "type": "pve",
     "character": "Ravenous Goanna",
@@ -766,6 +908,20 @@
     ],
     "reason": "Died at Level 245 by lost berserker.",
     "recordedAt": "2026-12-22T23:40:57.896Z"
+  },
+  {
+    "id": "soxe knight|2026-12-22T20:19:07Z",
+    "type": "pve",
+    "character": "Soxe Knight",
+    "vocation": "Elite Knight",
+    "rank": "Member",
+    "level": 513,
+    "time": "2026-12-22T20:19:07Z",
+    "killers": [
+      "true dawnfire asura"
+    ],
+    "reason": "Died at Level 513 by true dawnfire asura.",
+    "recordedAt": "2026-12-23T22:25:12.194Z"
   },
   {
     "id": "edzin brisado|2026-12-22T19:35:44Z",
@@ -1949,6 +2105,35 @@
     ],
     "reason": "Annihilated at Level 458 by Sassazim, Low Macabro, Gezafoko Geza Gezafoko, Jonakz, Oblivionh, Miguel Patrao Ed, Eduarzeraahh Renegado, Darconyn, Lycanmare, Mandatory Namechangeiiee, Terrour Ziggy, Eoutras Parada, Night Defender Edu, Praguinha Jeeh Bombnove, Sorc Garrafinha, Dala Iror, Draynees Millar, Sargor Arirosh, Diabel Bez Litosci, Fantasma Bomba Dois, Fantasma Trutado Menozincoe, Fantasma Bomba Quatro and Fantasma Bomba cinco. Assisted by Chapoca Veiote Novo.",
     "recordedAt": "2026-12-23T03:49:32.225Z"
+  },
+  {
+    "id": "lightrunner|2026-12-22T18:27:22Z",
+    "type": "pvp",
+    "character": "Lightrunner",
+    "vocation": "Master Sorcerer",
+    "rank": "Member",
+    "level": 581,
+    "time": "2026-12-22T18:27:22Z",
+    "killers": [
+      "Master Royality",
+      "Sassazim",
+      "Gezafoko Geza Gezafoko",
+      "Jonakz",
+      "Soiiji",
+      "Miguel Patrao Ed",
+      "Oblivionbo",
+      "Darconyn",
+      "Mandatory Namechangeiiee",
+      "Eoutras Parada",
+      "Night Defender Edu",
+      "Dougzk An Kadiq",
+      "Ahito Druid",
+      "Fantasma Bomba Dois",
+      "Fantasma Trutado Menozincoe",
+      "Serpent Gowar"
+    ],
+    "reason": "Eliminated at Level 581 by Master Royality, Sassazim, Gezafoko Geza Gezafoko, Jonakz, Soiiji, Miguel Patrao Ed, Oblivionbo, Darconyn, Mandatory Namechangeiiee, Eoutras Parada, Night Defender Edu, Dougzk An Kadiq, Ahito Druid, Fantasma Bomba Dois, Fantasma Trutado Menozincoe and Serpent Gowar. Assisted by Maka Cheira Returned, Luzao Druidbombinha, Drako Arbalest, Mabzima, Romopollis Respblock, Kiyo Galhego kikiki and Paramaxxx Fred.",
+    "recordedAt": "2026-12-23T22:21:10.151Z"
   },
   {
     "id": "superstar curujaa|2026-12-22T18:27:14Z",
