@@ -1,5 +1,34 @@
 [
   {
+    "id": "kuikaz gyn|2026-12-24T03:32:12Z",
+    "type": "pvp",
+    "character": "Kuikaz Gyn",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 311,
+    "time": "2026-12-24T03:32:12Z",
+    "killers": [
+      "Wakaranger El Patron",
+      "Wenwu"
+    ],
+    "reason": "Killed at Level 311 by Wakaranger El Patron and Wenwu.",
+    "recordedAt": "2026-12-24T09:53:22.963Z"
+  },
+  {
+    "id": "shaolin wkong|2026-12-24T02:44:46Z",
+    "type": "pve",
+    "character": "Shaolin Wkong",
+    "vocation": "Exalted Monk",
+    "rank": "Member",
+    "level": 217,
+    "time": "2026-12-24T02:44:46Z",
+    "killers": [
+      "grim reaper"
+    ],
+    "reason": "Died at Level 217 by grim reaper.",
+    "recordedAt": "2026-12-24T09:57:15.598Z"
+  },
+  {
     "id": "lupin halan|2026-12-24T01:14:18Z",
     "type": "pve",
     "character": "Lupin Halan",
@@ -140,6 +169,21 @@
     ],
     "reason": "Died at Level 815 by cloak of terror.",
     "recordedAt": "2026-12-24T02:54:48.460Z"
+  },
+  {
+    "id": "luckyzeraah|2026-12-23T22:52:40Z",
+    "type": "pvp",
+    "character": "Luckyzeraah",
+    "vocation": "Royal Paladin",
+    "rank": "Member",
+    "level": 1003,
+    "time": "2026-12-23T22:52:40Z",
+    "killers": [
+      "Luckyzeraah",
+      "Mushroom"
+    ],
+    "reason": "Killed at Level 1003 by Luckyzeraah and Mushroom.",
+    "recordedAt": "2026-12-24T09:53:49.035Z"
   },
   {
     "id": "caiquezera freiodablazer|2026-12-23T22:50:32Z",
@@ -427,6 +471,23 @@
     "recordedAt": "2026-12-23T17:55:56.145Z"
   },
   {
+    "id": "superstar curujaa|2026-12-23T16:37:44Z",
+    "type": "pvp",
+    "character": "Superstar Curujaa",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 262,
+    "time": "2026-12-23T16:37:44Z",
+    "killers": [
+      "Magnifik Masvis",
+      "Numvaum Meparar",
+      "Ahito Druid",
+      "Sir Nictros"
+    ],
+    "reason": "Killed at Level 262 by Magnifik Masvis, Numvaum Meparar, Ahito Druid and Sir Nictros.",
+    "recordedAt": "2026-12-24T09:57:31.222Z"
+  },
+  {
     "id": "drynor|2026-12-23T16:36:29Z",
     "type": "pvp",
     "character": "Drynor",
@@ -549,6 +610,22 @@
     ],
     "reason": "Crushed at Level 792 by Sassazim, Escadinha Sobe Ek, Jonakz, Pulga Bombinha, Prefeito Billionaire, Kiing Andreziinho, Destroy Freddy, Nolove Tributarista, We ro, Diabel Bez Litosci, King Brayan and Fantasma Trutado Menozincoe.",
     "recordedAt": "2026-12-23T17:56:09.556Z"
+  },
+  {
+    "id": "electric hanss|2026-12-23T16:30:52Z",
+    "type": "pvp",
+    "character": "Electric Hanss",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 306,
+    "time": "2026-12-23T16:30:52Z",
+    "killers": [
+      "Pune Errepebombinha",
+      "Numvaum Meparar",
+      "Ahito Druid"
+    ],
+    "reason": "Killed at Level 306 by Pune Errepebombinha, Numvaum Meparar and Ahito Druid. Assisted by Jotao Bombinha and Valdano Pkzin Bomb.",
+    "recordedAt": "2026-12-24T09:51:47.514Z"
   },
   {
     "id": "mad ev|2026-12-23T16:29:31Z",
@@ -830,6 +907,20 @@
     ],
     "reason": "Died at Level 213 by ripper spectre.",
     "recordedAt": "2026-12-23T11:06:39.494Z"
+  },
+  {
+    "id": "sushiman on quelibra|2026-12-23T07:27:36Z",
+    "type": "pve",
+    "character": "Sushiman On Quelibra",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 108,
+    "time": "2026-12-23T07:27:36Z",
+    "killers": [
+      "demon"
+    ],
+    "reason": "Died at Level 108 by demon.",
+    "recordedAt": "2026-12-24T09:57:31.494Z"
   },
   {
     "id": "neri isback|2026-12-23T03:08:08Z",
