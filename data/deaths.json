@@ -1,5 +1,128 @@
 [
   {
+    "id": "ozecuei bombao|2026-12-24T16:06:01Z",
+    "type": "pvp",
+    "character": "Ozecuei Bombao",
+    "vocation": "Elder Druid",
+    "rank": "Leader",
+    "level": 1720,
+    "time": "2026-12-24T16:06:01Z",
+    "killers": [
+      "Magnifik Masvis",
+      "Mgnfiksupremo Liderdany",
+      "Magnifik Curanderodany",
+      "Fantasma Donamaria",
+      "Dejairzin",
+      "Phcek",
+      "Pune Errepebombinha",
+      "Magnifik Danyveiosair",
+      "Felix Hastalo Infierno",
+      "Retro Foso",
+      "Jeeh Darkness",
+      "Bosspoints Gems Cores",
+      "Separatyste",
+      "mycobiontic beetle"
+    ],
+    "reason": "Crushed at Level 1720 by Magnifik Masvis, Mgnfiksupremo Liderdany, Magnifik Curanderodany, Fantasma Donamaria, Dejairzin, Phcek, Pune Errepebombinha, Magnifik Danyveiosair, Felix Hastalo Infierno, Retro Foso, Jeeh Darkness, Bosspoints Gems Cores, Separatyste and mycobiontic beetle.",
+    "recordedAt": "2026-12-24T17:00:02.334Z"
+  },
+  {
+    "id": "digo bombinha dominado|2026-12-24T16:00:45Z",
+    "type": "pvp",
+    "character": "Digo Bombinha Dominado",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 1189,
+    "time": "2026-12-24T16:00:45Z",
+    "killers": [
+      "Magnifik Masvis",
+      "Mgnfiksupremo Liderdany",
+      "Magnifik Curanderodany",
+      "Fantasma Donamaria",
+      "Dejairzin",
+      "Phcek",
+      "Magnifik Danyveiosair",
+      "Felix Hastalo Infierno",
+      "Retro Foso",
+      "Jeeh Darkness",
+      "Bosspoints Gems Cores",
+      "Separatyste"
+    ],
+    "reason": "Crushed at Level 1189 by Magnifik Masvis, Mgnfiksupremo Liderdany, Magnifik Curanderodany, Fantasma Donamaria, Dejairzin, Phcek, Magnifik Danyveiosair, Felix Hastalo Infierno, Retro Foso, Jeeh Darkness, Bosspoints Gems Cores and Separatyste.",
+    "recordedAt": "2026-12-24T17:04:22.329Z"
+  },
+  {
+    "id": "praguinha bysen bombinha|2026-12-24T13:40:16Z",
+    "type": "pve",
+    "character": "Praguinha Bysen Bombinha",
+    "vocation": "Elite Knight",
+    "rank": "Member",
+    "level": 699,
+    "time": "2026-12-24T13:40:16Z",
+    "killers": [
+      "guzzlemaw"
+    ],
+    "reason": "Died at Level 699 by guzzlemaw.",
+    "recordedAt": "2026-12-24T17:10:56.678Z"
+  },
+  {
+    "id": "veenotim|2026-12-24T13:28:34Z",
+    "type": "pve",
+    "character": "Veenotim",
+    "vocation": "Elite Knight",
+    "rank": "Member",
+    "level": 288,
+    "time": "2026-12-24T13:28:34Z",
+    "killers": [
+      "burster spectre"
+    ],
+    "reason": "Died at Level 288 by burster spectre.",
+    "recordedAt": "2026-12-24T17:12:17.123Z"
+  },
+  {
+    "id": "elder druid star|2026-12-24T12:46:56Z",
+    "type": "pvp",
+    "character": "Elder Druid Star",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 1595,
+    "time": "2026-12-24T12:46:56Z",
+    "killers": [
+      "Elder Druid Star",
+      "brachiodemon"
+    ],
+    "reason": "Killed at Level 1595 by Elder Druid Star and brachiodemon.",
+    "recordedAt": "2026-12-24T17:05:24.503Z"
+  },
+  {
+    "id": "umgou bolinha|2026-12-24T10:33:15Z",
+    "type": "pve",
+    "character": "Umgou Bolinha",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 242,
+    "time": "2026-12-24T10:33:15Z",
+    "killers": [
+      "ravenous lava lurker"
+    ],
+    "reason": "Died at Level 242 by ravenous lava lurker.",
+    "recordedAt": "2026-12-24T17:12:16.557Z"
+  },
+  {
+    "id": "lysa lys|2026-12-24T04:06:32Z",
+    "type": "pve",
+    "character": "Lysa Lys",
+    "vocation": "Master Sorcerer",
+    "rank": "Member",
+    "level": 605,
+    "time": "2026-12-24T04:06:32Z",
+    "killers": [
+      "carnivostrich"
+    ],
+    "reason": "Died at Level 605 by carnivostrich.",
+    "recordedAt": "2026-12-24T17:07:47.604Z"
+  },
+  {
     "id": "kuikaz gyn|2026-12-24T03:32:12Z",
     "type": "pvp",
     "character": "Kuikaz Gyn",
@@ -315,6 +438,61 @@
     "recordedAt": "2026-12-23T22:20:44.472Z"
   },
   {
+    "id": "digo bombinha dominado|2026-12-23T18:07:10Z",
+    "type": "pvp",
+    "character": "Digo Bombinha Dominado",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 1189,
+    "time": "2026-12-23T18:07:10Z",
+    "killers": [
+      "Magnifik Masvis",
+      "Magnifik Curanderodany",
+      "Fabin Poderoso",
+      "Phcek",
+      "Magnifik Ekdany",
+      "Pune Errepebombinha",
+      "Magnifik Danyveiosair",
+      "Retro Foso",
+      "Pune Bombaed",
+      "Praguiinha Jeeh Punevc",
+      "Geramoo",
+      "Praguinha Lady Mdtank",
+      "Ferobra Bombasso",
+      "Goa Bebeca",
+      "Neo of Hell",
+      "We ro",
+      "Claudineeeeeei",
+      "Elder Freyja"
+    ],
+    "reason": "Eliminated at Level 1189 by Magnifik Masvis, Magnifik Curanderodany, Fabin Poderoso, Phcek, Magnifik Ekdany, Pune Errepebombinha, Magnifik Danyveiosair, Retro Foso, Pune Bombaed, Praguiinha Jeeh Punevc, Geramoo, Praguinha Lady Mdtank, Ferobra Bombasso, Goa Bebeca, Neo of Hell, We ro, Claudineeeeeei and Elder Freyja.",
+    "recordedAt": "2026-12-24T17:04:22.329Z"
+  },
+  {
+    "id": "digo bombinha dominado|2026-12-23T17:57:47Z",
+    "type": "pvp",
+    "character": "Digo Bombinha Dominado",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 1189,
+    "time": "2026-12-23T17:57:47Z",
+    "killers": [
+      "Magnifik Masvis",
+      "Magnifik Curanderodany",
+      "Fabin Poderoso",
+      "Phcek",
+      "Magnifik Ekdany",
+      "Pune Errepebombinha",
+      "Magnifik Danyveiosair",
+      "Retro Foso",
+      "Geramoo",
+      "Ferobra Bombasso",
+      "bloated man-maggot"
+    ],
+    "reason": "Crushed at Level 1189 by Magnifik Masvis, Magnifik Curanderodany, Fabin Poderoso, Phcek, Magnifik Ekdany, Pune Errepebombinha, Magnifik Danyveiosair, Retro Foso, Geramoo, Ferobra Bombasso and bloated man-maggot.",
+    "recordedAt": "2026-12-24T17:04:22.329Z"
+  },
+  {
     "id": "ozecuei bombaoo|2026-12-23T17:52:57Z",
     "type": "pvp",
     "character": "Ozecuei Bombaoo",
@@ -379,6 +557,84 @@
     "recordedAt": "2026-12-23T22:24:05.127Z"
   },
   {
+    "id": "ozecuei bombao|2026-12-23T17:24:23Z",
+    "type": "pvp",
+    "character": "Ozecuei Bombao",
+    "vocation": "Elder Druid",
+    "rank": "Leader",
+    "level": 1720,
+    "time": "2026-12-23T17:24:23Z",
+    "killers": [
+      "Dany Ellmagnifico",
+      "Magnifik Masvis",
+      "Magnifik Curanderodany",
+      "Fantasma Donamaria",
+      "Dejairzin",
+      "Fabin Poderoso",
+      "Phcek",
+      "Pune Errepebombinha",
+      "Magnifik Danyveiosair",
+      "Retro Foso",
+      "Jeeh Darkness",
+      "Geramoo",
+      "Magnifik Clau Clau",
+      "Ozecuei Bombao",
+      "Separatyste"
+    ],
+    "reason": "Eliminated at Level 1720 by Dany Ellmagnifico, Magnifik Masvis, Magnifik Curanderodany, Fantasma Donamaria, Dejairzin, Fabin Poderoso, Phcek, Pune Errepebombinha, Magnifik Danyveiosair, Retro Foso, Jeeh Darkness, Geramoo, Magnifik Clau Clau, Ozecuei Bombao and Separatyste.",
+    "recordedAt": "2026-12-24T17:00:02.334Z"
+  },
+  {
+    "id": "digo bombinha dominado|2026-12-23T17:22:51Z",
+    "type": "pvp",
+    "character": "Digo Bombinha Dominado",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 1189,
+    "time": "2026-12-23T17:22:51Z",
+    "killers": [
+      "Dany Ellmagnifico",
+      "Magnifik Masvis",
+      "Magnifik Curanderodany",
+      "Fantasma Donamaria",
+      "Dejairzin",
+      "Fabin Poderoso",
+      "Phcek",
+      "Pune Errepebombinha",
+      "Retro Foso",
+      "Jeeh Darkness",
+      "Geramoo",
+      "Magnifik Clau Clau",
+      "Separatyste"
+    ],
+    "reason": "Crushed at Level 1189 by Dany Ellmagnifico, Magnifik Masvis, Magnifik Curanderodany, Fantasma Donamaria, Dejairzin, Fabin Poderoso, Phcek, Pune Errepebombinha, Retro Foso, Jeeh Darkness, Geramoo, Magnifik Clau Clau and Separatyste.",
+    "recordedAt": "2026-12-24T17:04:22.329Z"
+  },
+  {
+    "id": "digo bombinha dominado|2026-12-23T17:16:06Z",
+    "type": "pvp",
+    "character": "Digo Bombinha Dominado",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 1190,
+    "time": "2026-12-23T17:16:06Z",
+    "killers": [
+      "Dany Ellmagnifico",
+      "Magnifik Masvis",
+      "Magnifik Curanderodany",
+      "Dejairzin",
+      "Phcek",
+      "Magnifik Danyveiosair",
+      "Retro Foso",
+      "Jeeh Darkness",
+      "Geramoo",
+      "Ferobra Bombasso",
+      "Separatyste"
+    ],
+    "reason": "Crushed at Level 1190 by Dany Ellmagnifico, Magnifik Masvis, Magnifik Curanderodany, Dejairzin, Phcek, Magnifik Danyveiosair, Retro Foso, Jeeh Darkness, Geramoo, Ferobra Bombasso and Separatyste. Assisted by Ganig iz back and Chapoca Bahea.",
+    "recordedAt": "2026-12-24T17:04:22.329Z"
+  },
+  {
     "id": "ambra bomba yellow|2026-12-23T16:44:56Z",
     "type": "pvp",
     "character": "Ambra Bomba Yellow",
@@ -404,6 +660,59 @@
     ],
     "reason": "Crushed at Level 536 by Magnifik Curanderodany, Dejairzin, Escadinha Sobe Ek, Cotonas, Zayrgharz, Luizeras Gyn, Gota Contra Golpistas, Sanasio, Numvaum Meparar, Society Man Dustin, Sleeping Paladin, Beerbatov, Telenovela Queen and Lemyth Warmachine.",
     "recordedAt": "2026-12-24T02:51:47.821Z"
+  },
+  {
+    "id": "digo bombinha dominado|2026-12-23T16:42:03Z",
+    "type": "pvp",
+    "character": "Digo Bombinha Dominado",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 1190,
+    "time": "2026-12-23T16:42:03Z",
+    "killers": [
+      "Magnifik Masvis",
+      "Magnifik Curanderodany",
+      "Dejairzin",
+      "Phcek",
+      "Libraez",
+      "Sassazim",
+      "Escadinha Sobe Ek",
+      "Anjozzin Insano",
+      "Kruxus on Jacabra",
+      "Jonakz",
+      "Pulga Bombinha",
+      "Cotonas",
+      "Zayrgharz",
+      "Raijin Obscuro",
+      "Mandatory vaccine mccreadyxx",
+      "Prefeito Billionaire",
+      "Kiing Andreziinho",
+      "Ignobanco",
+      "Mikaaza Warlord Ruzad",
+      "Sanasio",
+      "Magnifik Clau Clau",
+      "Wesclley",
+      "Eoutras Parada",
+      "Ferobra Bombasso",
+      "Numvaum Meparar",
+      "Society Man Dustin",
+      "Nolove Tributarista",
+      "Encore zjqieoijiqwe Bombinha",
+      "Sleeping Paladin",
+      "Ciskinhoo",
+      "Telenovela Queen",
+      "Sapecasd",
+      "Diabel Bez Litosci",
+      "King Brayan",
+      "Fantasma Ed Maisdois",
+      "Popin Ed",
+      "Fantasma Trutado Menozincoe",
+      "Pansaaa Sio",
+      "Serpent Gowar",
+      "Lemyth Warmachine"
+    ],
+    "reason": "Annihilated at Level 1190 by Magnifik Masvis, Magnifik Curanderodany, Dejairzin, Phcek, Libraez, Sassazim, Escadinha Sobe Ek, Anjozzin Insano, Kruxus on Jacabra, Jonakz, Pulga Bombinha, Cotonas, Zayrgharz, Raijin Obscuro, Mandatory vaccine mccreadyxx, Prefeito Billionaire, Kiing Andreziinho, Ignobanco, Mikaaza Warlord Ruzad, Sanasio, Magnifik Clau Clau, Wesclley, Eoutras Parada, Ferobra Bombasso, Numvaum Meparar, Society Man Dustin, Nolove Tributarista, Encore zjqieoijiqwe Bombinha, Sleeping Paladin, Ciskinhoo, Telenovela Queen, Sapecasd, Diabel Bez Litosci, King Brayan, Fantasma Ed Maisdois, Popin Ed, Fantasma Trutado Menozincoe, Pansaaa Sio, Serpent Gowar and Lemyth Warmachine.",
+    "recordedAt": "2026-12-24T17:04:22.329Z"
   },
   {
     "id": "hero weikath|2026-12-23T16:40:45Z",
@@ -737,6 +1046,25 @@
     "recordedAt": "2026-12-24T02:58:49.318Z"
   },
   {
+    "id": "mandatory namechuayeg|2026-12-23T16:27:35Z",
+    "type": "pvp",
+    "character": "Mandatory Namechuayeg",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 528,
+    "time": "2026-12-23T16:27:35Z",
+    "killers": [
+      "Pune Errepebombinha",
+      "Zamil Nightshade",
+      "Ciskinhoo",
+      "Sargor Arirosh",
+      "Fantasma Trutado Menozincoe",
+      "Serpent Gowar"
+    ],
+    "reason": "Slain at Level 528 by Pune Errepebombinha, Zamil Nightshade, Ciskinhoo, Sargor Arirosh, Fantasma Trutado Menozincoe and Serpent Gowar. Assisted by Digo Bombinha Dominado, Kouthxd, Ozecuei Bombaoo, Young Zig and Jotao Bombinha.",
+    "recordedAt": "2026-12-24T17:08:00.554Z"
+  },
+  {
     "id": "paramaxxx fred|2026-12-23T16:24:41Z",
     "type": "pvp",
     "character": "Paramaxxx Fred",
@@ -816,6 +1144,20 @@
     "recordedAt": "2026-12-23T17:53:50.674Z"
   },
   {
+    "id": "lagon kros|2026-12-23T15:27:23Z",
+    "type": "pve",
+    "character": "Lagon Kros",
+    "vocation": "Royal Paladin",
+    "rank": "Member",
+    "level": 872,
+    "time": "2026-12-23T15:27:23Z",
+    "killers": [
+      "boar man"
+    ],
+    "reason": "Died at Level 872 by boar man.",
+    "recordedAt": "2026-12-24T17:07:09.660Z"
+  },
+  {
     "id": "wayersz|2026-12-23T15:24:27Z",
     "type": "pve",
     "character": "Wayersz",
@@ -842,6 +1184,20 @@
     ],
     "reason": "Died at Level 471 by raubritter chastener.",
     "recordedAt": "2026-12-23T22:20:58.213Z"
+  },
+  {
+    "id": "terror mortall|2026-12-23T14:06:49Z",
+    "type": "pve",
+    "character": "Terror Mortall",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 518,
+    "time": "2026-12-23T14:06:49Z",
+    "killers": [
+      "cinder wyrmling"
+    ],
+    "reason": "Died at Level 518 by cinder wyrmling.",
+    "recordedAt": "2026-12-24T17:11:51.195Z"
   },
   {
     "id": "monza grind|2026-12-23T12:45:14Z",
@@ -1070,6 +1426,28 @@
     ],
     "reason": "Annihilated at Level 720 by Libraez, Tayzin Loveks Libertabrapune, Gezafoko Geza Gezafoko, Rusty Canalha, Pandita Inlove, Dzieeweczka, Ignobanco, Decaying Healer, Rubini Politico, Koondaa Everlast, Daasher Strike, Thebone Collector Zabojca, Critical Backstab, Black Faire, Ciskinhoo, Loro Kamado, Winter Moon, Pirica Edbombinha, Speeddaz and Fantasma Bomba Dois. Assisted by Hizurak, Jotao Bombinha, Sangreal Montana, Garpin Commander and Drako Arbalest.",
     "recordedAt": "2026-12-23T03:46:31.522Z"
+  },
+  {
+    "id": "flautista da pexxte|2026-12-23T01:07:58Z",
+    "type": "pvp",
+    "character": "Flautista da Pexxte",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 592,
+    "time": "2026-12-23T01:07:58Z",
+    "killers": [
+      "Praguiinha Jeeh Punevc",
+      "Shensx",
+      "Praguinha Jeeh Bombnove",
+      "Numvaum Meparar",
+      "Phcek Mordomo",
+      "Goa Bebeca",
+      "Neo of Hell",
+      "Fantasma Trutado Menozincoe",
+      "Gaz'haragoth"
+    ],
+    "reason": "Slain at Level 592 by Praguiinha Jeeh Punevc, Shensx, Praguinha Jeeh Bombnove, Numvaum Meparar, Phcek Mordomo, Goa Bebeca, Neo of Hell, Fantasma Trutado Menozincoe and Gaz'haragoth.",
+    "recordedAt": "2026-12-24T17:05:50.627Z"
   },
   {
     "id": "lysa lys|2026-12-23T00:54:22Z",
