@@ -1,5 +1,220 @@
 [
   {
+    "id": "lupin halan|2026-12-24T01:14:18Z",
+    "type": "pve",
+    "character": "Lupin Halan",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 359,
+    "time": "2026-12-24T01:14:18Z",
+    "killers": [
+      "holy"
+    ],
+    "reason": "Died at Level 359 by holy.",
+    "recordedAt": "2026-12-24T02:56:41.363Z"
+  },
+  {
+    "id": "king nesr|2026-12-24T01:01:59Z",
+    "type": "pve",
+    "character": "King Nesr",
+    "vocation": "Master Sorcerer",
+    "rank": "Member",
+    "level": 867,
+    "time": "2026-12-24T01:01:59Z",
+    "killers": [
+      "Mushroom"
+    ],
+    "reason": "Died at Level 867 by Mushroom.",
+    "recordedAt": "2026-12-24T02:55:17.902Z"
+  },
+  {
+    "id": "jotao bombinha|2026-12-24T01:00:58Z",
+    "type": "pve",
+    "character": "Jotao Bombinha",
+    "vocation": "Royal Paladin",
+    "rank": "Member",
+    "level": 1004,
+    "time": "2026-12-24T01:00:58Z",
+    "killers": [
+      "sopping corpus"
+    ],
+    "reason": "Died at Level 1004 by sopping corpus.",
+    "recordedAt": "2026-12-24T02:55:02.922Z"
+  },
+  {
+    "id": "lupin halan|2026-12-24T00:56:50Z",
+    "type": "pvp",
+    "character": "Lupin Halan",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 360,
+    "time": "2026-12-24T00:56:50Z",
+    "killers": [
+      "Lupin Halan",
+      "hellhunter inferniarch"
+    ],
+    "reason": "Killed at Level 360 by Lupin Halan and hellhunter inferniarch.",
+    "recordedAt": "2026-12-24T02:56:41.363Z"
+  },
+  {
+    "id": "gustavin obala|2026-12-24T00:41:46Z",
+    "type": "pve",
+    "character": "Gustavin Obala",
+    "vocation": "Royal Paladin",
+    "rank": "Member",
+    "level": 596,
+    "time": "2026-12-24T00:41:46Z",
+    "killers": [
+      "vibrant phantom"
+    ],
+    "reason": "Died at Level 596 by vibrant phantom.",
+    "recordedAt": "2026-12-24T02:54:48.553Z"
+  },
+  {
+    "id": "lupin halan|2026-12-24T00:40:35Z",
+    "type": "pvp",
+    "character": "Lupin Halan",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 360,
+    "time": "2026-12-24T00:40:35Z",
+    "killers": [
+      "Lupin Halan",
+      "spellreaper inferniarch"
+    ],
+    "reason": "Killed at Level 360 by Lupin Halan and spellreaper inferniarch.",
+    "recordedAt": "2026-12-24T02:56:41.363Z"
+  },
+  {
+    "id": "rotesgamer|2026-12-24T00:35:13Z",
+    "type": "pve",
+    "character": "Rotesgamer",
+    "vocation": "Exalted Monk",
+    "rank": "Member",
+    "level": 177,
+    "time": "2026-12-24T00:35:13Z",
+    "killers": [
+      "grim reaper"
+    ],
+    "reason": "Died at Level 177 by grim reaper.",
+    "recordedAt": "2026-12-24T02:59:17.933Z"
+  },
+  {
+    "id": "hanzu zen in|2026-12-24T00:21:17Z",
+    "type": "pve",
+    "character": "Hanzu Zen in",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 943,
+    "time": "2026-12-24T00:21:17Z",
+    "killers": [
+      "haunted hunter"
+    ],
+    "reason": "Died at Level 943 by haunted hunter.",
+    "recordedAt": "2026-12-24T02:54:48.852Z"
+  },
+  {
+    "id": "dge brocafull|2026-12-24T00:07:06Z",
+    "type": "pve",
+    "character": "Dge Brocafull",
+    "vocation": "Master Sorcerer",
+    "rank": "Member",
+    "level": 1110,
+    "time": "2026-12-24T00:07:06Z",
+    "killers": [
+      "lava creature"
+    ],
+    "reason": "Died at Level 1110 by lava creature.",
+    "recordedAt": "2026-12-24T02:53:30.188Z"
+  },
+  {
+    "id": "guerrero sio|2026-12-23T23:21:34Z",
+    "type": "pve",
+    "character": "Guerrero Sio",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 815,
+    "time": "2026-12-23T23:21:34Z",
+    "killers": [
+      "cloak of terror"
+    ],
+    "reason": "Died at Level 815 by cloak of terror.",
+    "recordedAt": "2026-12-24T02:54:48.460Z"
+  },
+  {
+    "id": "caiquezera freiodablazer|2026-12-23T22:50:32Z",
+    "type": "pve",
+    "character": "Caiquezera Freiodablazer",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 1111,
+    "time": "2026-12-23T22:50:32Z",
+    "killers": [
+      "orclops bloodbreaker"
+    ],
+    "reason": "Died at Level 1111 by orclops bloodbreaker.",
+    "recordedAt": "2026-12-24T02:53:14.769Z"
+  },
+  {
+    "id": "guerrero sio|2026-12-23T22:45:47Z",
+    "type": "pve",
+    "character": "Guerrero Sio",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 816,
+    "time": "2026-12-23T22:45:47Z",
+    "killers": [
+      "vibrant phantom"
+    ],
+    "reason": "Died at Level 816 by vibrant phantom.",
+    "recordedAt": "2026-12-24T02:54:48.460Z"
+  },
+  {
+    "id": "dertser|2026-12-23T22:45:42Z",
+    "type": "pvp",
+    "character": "Dertser",
+    "vocation": "Elite Knight",
+    "rank": "Member",
+    "level": 622,
+    "time": "2026-12-23T22:45:42Z",
+    "killers": [
+      "Jonakz",
+      "adult goanna"
+    ],
+    "reason": "Killed at Level 622 by Jonakz and adult goanna.",
+    "recordedAt": "2026-12-24T02:53:29.873Z"
+  },
+  {
+    "id": "hellpest|2026-12-23T22:35:00Z",
+    "type": "pve",
+    "character": "Hellpest",
+    "vocation": "Elite Knight",
+    "rank": "Member",
+    "level": 1267,
+    "time": "2026-12-23T22:35:00Z",
+    "killers": [
+      "walking dread"
+    ],
+    "reason": "Died at Level 1267 by walking dread.",
+    "recordedAt": "2026-12-24T02:54:49.222Z"
+  },
+  {
+    "id": "cat of life|2026-12-23T22:21:57Z",
+    "type": "pvp",
+    "character": "Cat Of Life",
+    "vocation": "Elite Knight",
+    "rank": "Member",
+    "level": 878,
+    "time": "2026-12-23T22:21:57Z",
+    "killers": [
+      "Fantasma Ed Maisdois",
+      "Fantasma Trutado Menozincoe",
+      "cloak of terror"
+    ],
+    "reason": "Killed at Level 878 by Fantasma Ed Maisdois, Fantasma Trutado Menozincoe and cloak of terror.",
+    "recordedAt": "2026-12-24T02:53:15.079Z"
+  },
+  {
     "id": "praguinha bysen bombinha|2026-12-23T19:20:17Z",
     "type": "pve",
     "character": "Praguinha Bysen Bombinha",
@@ -12,6 +227,20 @@
     ],
     "reason": "Died at Level 698 by sight of surrender.",
     "recordedAt": "2026-12-23T22:24:19.365Z"
+  },
+  {
+    "id": "internal gogita|2026-12-23T18:47:35Z",
+    "type": "pve",
+    "character": "Internal Gogita",
+    "vocation": "Elite Knight",
+    "rank": "Member",
+    "level": 1298,
+    "time": "2026-12-23T18:47:35Z",
+    "killers": [
+      "walking dread"
+    ],
+    "reason": "Died at Level 1298 by walking dread.",
+    "recordedAt": "2026-12-24T02:54:51.233Z"
   },
   {
     "id": "fabbe warface|2026-12-23T18:40:53Z",
@@ -40,6 +269,33 @@
     ],
     "reason": "Died at Level 509 by mean lost soul.",
     "recordedAt": "2026-12-23T22:20:44.472Z"
+  },
+  {
+    "id": "ozecuei bombaoo|2026-12-23T17:52:57Z",
+    "type": "pvp",
+    "character": "Ozecuei Bombaoo",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 1502,
+    "time": "2026-12-23T17:52:57Z",
+    "killers": [
+      "Magnifik Masvis",
+      "Magnifik Curanderodany",
+      "Fantasma Donamaria",
+      "Fabin Poderoso",
+      "Phcek",
+      "Magnifik Ekdany",
+      "Pune Errepebombinha",
+      "Magnifik Danyveiosair",
+      "Retro Foso",
+      "Jeeh Darkness",
+      "Geramoo",
+      "Ferobra Bombasso",
+      "Claudineeeeeei",
+      "oozing corpus"
+    ],
+    "reason": "Crushed at Level 1502 by Magnifik Masvis, Magnifik Curanderodany, Fantasma Donamaria, Fabin Poderoso, Phcek, Magnifik Ekdany, Pune Errepebombinha, Magnifik Danyveiosair, Retro Foso, Jeeh Darkness, Geramoo, Ferobra Bombasso, Claudineeeeeei and oozing corpus.",
+    "recordedAt": "2026-12-24T02:58:49.088Z"
   },
   {
     "id": "shaolin wkong|2026-12-23T17:49:27Z",
@@ -77,6 +333,33 @@
     ],
     "reason": "Crushed at Level 1105 by Magnifik Masvis, Magnifik Curanderodany, Phcek, Pune Errepebombinha, Magnifik Danyveiosair, Retro Foso, Jeeh Darkness, Geramoo, Ferobra Bombasso and Claudineeeeeei. Assisted by Ganig iz back, Leozim Indestrutivel and Geladeira Bjalchemist Bomba.",
     "recordedAt": "2026-12-23T22:24:05.127Z"
+  },
+  {
+    "id": "ambra bomba yellow|2026-12-23T16:44:56Z",
+    "type": "pvp",
+    "character": "Ambra Bomba Yellow",
+    "vocation": "Royal Paladin",
+    "rank": "Member",
+    "level": 536,
+    "time": "2026-12-23T16:44:56Z",
+    "killers": [
+      "Magnifik Curanderodany",
+      "Dejairzin",
+      "Escadinha Sobe Ek",
+      "Cotonas",
+      "Zayrgharz",
+      "Luizeras Gyn",
+      "Gota Contra Golpistas",
+      "Sanasio",
+      "Numvaum Meparar",
+      "Society Man Dustin",
+      "Sleeping Paladin",
+      "Beerbatov",
+      "Telenovela Queen",
+      "Lemyth Warmachine"
+    ],
+    "reason": "Crushed at Level 536 by Magnifik Curanderodany, Dejairzin, Escadinha Sobe Ek, Cotonas, Zayrgharz, Luizeras Gyn, Gota Contra Golpistas, Sanasio, Numvaum Meparar, Society Man Dustin, Sleeping Paladin, Beerbatov, Telenovela Queen and Lemyth Warmachine.",
+    "recordedAt": "2026-12-24T02:51:47.821Z"
   },
   {
     "id": "hero weikath|2026-12-23T16:40:45Z",
@@ -209,6 +492,40 @@
     "recordedAt": "2026-12-23T17:56:23.523Z"
   },
   {
+    "id": "jotao bombinha|2026-12-23T16:34:18Z",
+    "type": "pvp",
+    "character": "Jotao Bombinha",
+    "vocation": "Royal Paladin",
+    "rank": "Member",
+    "level": 1004,
+    "time": "2026-12-23T16:34:18Z",
+    "killers": [
+      "Magnifik Curanderodany",
+      "Phcek",
+      "Libraez",
+      "Magnifik Danyveiosair",
+      "Habib Tnte",
+      "Boombeck",
+      "Tobinha aka Themonster",
+      "Magnifik Masflam",
+      "Jotao Bombinha",
+      "Ignobanco",
+      "Ferobra Bombasso",
+      "Society Man Dustin",
+      "Nolove Tributarista",
+      "Gabs Entediado",
+      "Sleeping Paladin",
+      "Ciskinhoo",
+      "Beerbatov",
+      "Kaizer Alzado",
+      "Sargor Arirosh",
+      "Fantasma Trutado Menozincoe",
+      "Lemyth Warmachine"
+    ],
+    "reason": "Annihilated at Level 1004 by Magnifik Curanderodany, Phcek, Libraez, Magnifik Danyveiosair, Habib Tnte, Boombeck, Tobinha aka Themonster, Magnifik Masflam, Jotao Bombinha, Ignobanco, Ferobra Bombasso, Society Man Dustin, Nolove Tributarista, Gabs Entediado, Sleeping Paladin, Ciskinhoo, Beerbatov, Kaizer Alzado, Sargor Arirosh, Fantasma Trutado Menozincoe and Lemyth Warmachine. Assisted by Mad ev.",
+    "recordedAt": "2026-12-24T02:55:02.922Z"
+  },
+  {
     "id": "vrsixt|2026-12-23T16:32:45Z",
     "type": "pvp",
     "character": "Vrsixt",
@@ -275,6 +592,121 @@
     ],
     "reason": "Died at Level 166 by grim reaper.",
     "recordedAt": "2026-12-23T22:24:19.231Z"
+  },
+  {
+    "id": "catabagaa|2026-12-23T16:28:53Z",
+    "type": "pvp",
+    "character": "Catabagaa",
+    "vocation": "Master Sorcerer",
+    "rank": "Member",
+    "level": 1118,
+    "time": "2026-12-23T16:28:53Z",
+    "killers": [
+      "Magnifik Masvis",
+      "Magnifik Curanderodany",
+      "Phcek",
+      "Matao primeiro",
+      "Escadinha Sobe Ek",
+      "Magnifik Danyveiosair",
+      "Anjozzin Insano",
+      "Jonakz",
+      "Habib Tnte",
+      "Tobinha aka Themonster",
+      "Colim Smith",
+      "Magnifik Masflam",
+      "Mandatory vaccine mccreadyxx",
+      "Miguel Patrao Ed",
+      "Kiing Andreziinho",
+      "Luizeras Gyn",
+      "Pune Edbombinhatres",
+      "Fuiijin",
+      "Lycanmare",
+      "Destroy Freddy",
+      "Mikaaza Warlord Ruzad",
+      "Magnifik Clau Clau",
+      "Wesclley",
+      "Eoutras Parada",
+      "Ferobra Bombasso",
+      "Society Man Dustin",
+      "Tirro Max",
+      "Gabs Entediado",
+      "Sleeping Paladin",
+      "Kaizer Alzado",
+      "We ro",
+      "Sapecasd",
+      "Diabel Bez Litosci",
+      "Popin Ed",
+      "Pansaaa Sio",
+      "Serpent Gowar"
+    ],
+    "reason": "Annihilated at Level 1118 by Magnifik Masvis, Magnifik Curanderodany, Phcek, Matao primeiro, Escadinha Sobe Ek, Magnifik Danyveiosair, Anjozzin Insano, Jonakz, Habib Tnte, Tobinha aka Themonster, Colim Smith, Magnifik Masflam, Mandatory vaccine mccreadyxx, Miguel Patrao Ed, Kiing Andreziinho, Luizeras Gyn, Pune Edbombinhatres, Fuiijin, Lycanmare, Destroy Freddy, Mikaaza Warlord Ruzad, Magnifik Clau Clau, Wesclley, Eoutras Parada, Ferobra Bombasso, Society Man Dustin, Tirro Max, Gabs Entediado, Sleeping Paladin, Kaizer Alzado, We ro, Sapecasd, Diabel Bez Litosci, Popin Ed, Pansaaa Sio and Serpent Gowar. Assisted by Kouthxd, Ozecuei Bombaoo and Clubwinng.",
+    "recordedAt": "2026-12-24T02:53:15.049Z"
+  },
+  {
+    "id": "pally moraes|2026-12-23T16:28:26Z",
+    "type": "pvp",
+    "character": "Pally Moraes",
+    "vocation": "Royal Paladin",
+    "rank": "Member",
+    "level": 589,
+    "time": "2026-12-23T16:28:26Z",
+    "killers": [
+      "Magnifik Danyveiosair",
+      "Jonakz",
+      "Pally Moraes",
+      "hellflayer"
+    ],
+    "reason": "Killed at Level 589 by Magnifik Danyveiosair, Jonakz, Pally Moraes and hellflayer. Assisted by Digo Bombinha Dominado, Kouthxd, Ozecuei Bombaoo and Clubwinng.",
+    "recordedAt": "2026-12-24T02:58:49.318Z"
+  },
+  {
+    "id": "paramaxxx fred|2026-12-23T16:24:41Z",
+    "type": "pvp",
+    "character": "Paramaxxx Fred",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 848,
+    "time": "2026-12-23T16:24:41Z",
+    "killers": [
+      "Magnifik Masvis",
+      "Mgnfiksupremo Liderdany",
+      "Magnifik Curanderodany",
+      "Dejairzin",
+      "Fabin Poderoso",
+      "Phcek",
+      "Pune Errepebombinha",
+      "Retro Foso",
+      "Jeeh Darkness",
+      "Pune Bombaed",
+      "Praguiinha Jeeh Punevc",
+      "Magnifik Clau Clau",
+      "Ferobra Bombasso",
+      "Numvaum Meparar",
+      "Separatyste"
+    ],
+    "reason": "Eliminated at Level 848 by Magnifik Masvis, Mgnfiksupremo Liderdany, Magnifik Curanderodany, Dejairzin, Fabin Poderoso, Phcek, Pune Errepebombinha, Retro Foso, Jeeh Darkness, Pune Bombaed, Praguiinha Jeeh Punevc, Magnifik Clau Clau, Ferobra Bombasso, Numvaum Meparar and Separatyste.",
+    "recordedAt": "2026-12-24T02:58:49.626Z"
+  },
+  {
+    "id": "chapoca veiote novo|2026-12-23T16:23:18Z",
+    "type": "pvp",
+    "character": "Chapoca Veiote Novo",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 1047,
+    "time": "2026-12-23T16:23:18Z",
+    "killers": [
+      "Magnifik Curanderodany",
+      "Fabin Poderoso",
+      "Phcek",
+      "Pune Errepebombinha",
+      "Retro Foso",
+      "Jeeh Darkness",
+      "Pune Bombaed",
+      "Ferobra Bombasso"
+    ],
+    "reason": "Slain at Level 1047 by Magnifik Curanderodany, Fabin Poderoso, Phcek, Pune Errepebombinha, Retro Foso, Jeeh Darkness, Pune Bombaed and Ferobra Bombasso.",
+    "recordedAt": "2026-12-24T02:53:15.832Z"
   },
   {
     "id": "garpin commander|2026-12-23T16:18:44Z",
