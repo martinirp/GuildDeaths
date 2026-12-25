@@ -1,5 +1,19 @@
 [
   {
+    "id": "yotah|2026-12-25T02:35:07Z",
+    "type": "pve",
+    "character": "Yotah",
+    "vocation": "Royal Paladin",
+    "rank": "Member",
+    "level": 492,
+    "time": "2026-12-25T02:35:07Z",
+    "killers": [
+      "dark torturer"
+    ],
+    "reason": "Died at Level 492 by dark torturer.",
+    "recordedAt": "2026-12-25T09:11:21.574Z"
+  },
+  {
     "id": "yotah|2026-12-25T02:14:37Z",
     "type": "pve",
     "character": "Yotah",
@@ -26,6 +40,20 @@
     ],
     "reason": "Died at Level 997 by bashmu.",
     "recordedAt": "2026-12-25T02:14:39.930Z"
+  },
+  {
+    "id": "saen chai|2026-12-24T22:22:19Z",
+    "type": "pve",
+    "character": "Saen Chai",
+    "vocation": "Exalted Monk",
+    "rank": "Member",
+    "level": 412,
+    "time": "2026-12-24T22:22:19Z",
+    "killers": [
+      "gorger inferniarch"
+    ],
+    "reason": "Died at Level 412 by gorger inferniarch.",
+    "recordedAt": "2026-12-25T09:09:01.944Z"
   },
   {
     "id": "onix sagna|2026-12-24T21:57:21Z",
@@ -191,6 +219,20 @@
     ],
     "reason": "Crushed at Level 1046 by Magnifik Masvis, Magnifik Curanderodany, Fantasma Donamaria, Fabin Poderoso, Phcek, Magnifik Ekdany, Pune Errepebombinha, Magnifik Danyveiosair, Retro Foso, Jeeh Darkness, Pune Bombaed, Magnifik Masflam and Praguinha Darkness.",
     "recordedAt": "2026-12-24T21:56:49.152Z"
+  },
+  {
+    "id": "lekoth|2026-12-24T18:03:28Z",
+    "type": "pve",
+    "character": "Lekoth",
+    "vocation": "Elite Knight",
+    "rank": "Member",
+    "level": 1266,
+    "time": "2026-12-24T18:03:28Z",
+    "killers": [
+      "trap"
+    ],
+    "reason": "Died at Level 1266 by a trap.",
+    "recordedAt": "2026-12-25T09:07:01.271Z"
   },
   {
     "id": "oquelibraland bomba|2026-12-24T18:00:03Z",
