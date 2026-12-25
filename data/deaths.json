@@ -1,5 +1,75 @@
 [
   {
+    "id": "niro blax|2026-12-25T21:10:07Z",
+    "type": "pve",
+    "character": "Niro Blax",
+    "vocation": "Elite Knight",
+    "rank": "Member",
+    "level": 522,
+    "time": "2026-12-25T21:10:07Z",
+    "killers": [
+      "carnivostrich"
+    ],
+    "reason": "Died at Level 522 by carnivostrich.",
+    "recordedAt": "2026-12-25T21:36:42.779Z"
+  },
+  {
+    "id": "snuffly envy|2026-12-25T19:11:10Z",
+    "type": "pve",
+    "character": "Snuffly Envy",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 342,
+    "time": "2026-12-25T19:11:10Z",
+    "killers": [
+      "The Greedking"
+    ],
+    "reason": "Died at Level 342 by The Greedking.",
+    "recordedAt": "2026-12-25T21:38:37.659Z"
+  },
+  {
+    "id": "igorshabaal|2026-12-25T18:22:50Z",
+    "type": "pve",
+    "character": "Igorshabaal",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 216,
+    "time": "2026-12-25T18:22:50Z",
+    "killers": [
+      "wereboar"
+    ],
+    "reason": "Died at Level 216 by wereboar.",
+    "recordedAt": "2026-12-25T21:32:57.639Z"
+  },
+  {
+    "id": "kinghk|2026-12-25T16:58:35Z",
+    "type": "pve",
+    "character": "Kinghk",
+    "vocation": "Elite Knight",
+    "rank": "Member",
+    "level": 459,
+    "time": "2026-12-25T16:58:35Z",
+    "killers": [
+      "young goanna"
+    ],
+    "reason": "Died at Level 459 by young goanna.",
+    "recordedAt": "2026-12-25T21:33:11.950Z"
+  },
+  {
+    "id": "dertser|2026-12-25T16:22:05Z",
+    "type": "pve",
+    "character": "Dertser",
+    "vocation": "Elite Knight",
+    "rank": "Member",
+    "level": 625,
+    "time": "2026-12-25T16:22:05Z",
+    "killers": [
+      "lamassu"
+    ],
+    "reason": "Died at Level 625 by lamassu.",
+    "recordedAt": "2026-12-25T21:29:38.656Z"
+  },
+  {
     "id": "rotesgamer|2026-12-25T15:33:38Z",
     "type": "pve",
     "character": "Rotesgamer",
@@ -68,6 +138,20 @@
     ],
     "reason": "Died at Level 430 by hoarder rat.",
     "recordedAt": "2026-12-25T16:27:00.416Z"
+  },
+  {
+    "id": "taca tijoloo|2026-12-25T09:26:51Z",
+    "type": "pve",
+    "character": "Taca Tijoloo",
+    "vocation": "Royal Paladin",
+    "rank": "Member",
+    "level": 639,
+    "time": "2026-12-25T09:26:51Z",
+    "killers": [
+      "mean lost soul"
+    ],
+    "reason": "Died at Level 639 by mean lost soul.",
+    "recordedAt": "2026-12-25T21:39:02.987Z"
   },
   {
     "id": "bja|2026-12-25T04:26:49Z",
