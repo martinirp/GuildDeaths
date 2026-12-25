@@ -1,5 +1,47 @@
 [
   {
+    "id": "yotah|2026-12-25T02:14:37Z",
+    "type": "pve",
+    "character": "Yotah",
+    "vocation": "Royal Paladin",
+    "rank": "Member",
+    "level": 493,
+    "time": "2026-12-25T02:14:37Z",
+    "killers": [
+      "dark torturer"
+    ],
+    "reason": "Died at Level 493 by dark torturer.",
+    "recordedAt": "2026-12-25T02:21:53.161Z"
+  },
+  {
+    "id": "highlinder|2026-12-25T00:44:27Z",
+    "type": "pve",
+    "character": "Highlinder",
+    "vocation": "Master Sorcerer",
+    "rank": "Member",
+    "level": 997,
+    "time": "2026-12-25T00:44:27Z",
+    "killers": [
+      "bashmu"
+    ],
+    "reason": "Died at Level 997 by bashmu.",
+    "recordedAt": "2026-12-25T02:14:39.930Z"
+  },
+  {
+    "id": "onix sagna|2026-12-24T21:57:21Z",
+    "type": "pve",
+    "character": "Onix Sagna",
+    "vocation": "Master Sorcerer",
+    "rank": "Member",
+    "level": 177,
+    "time": "2026-12-24T21:57:21Z",
+    "killers": [
+      "gargoyle"
+    ],
+    "reason": "Died at Level 177 by gargoyle.",
+    "recordedAt": "2026-12-25T02:17:40.365Z"
+  },
+  {
     "id": "gustavin obala|2026-12-24T21:31:04Z",
     "type": "pve",
     "character": "Gustavin Obala",
@@ -70,6 +112,34 @@
     ],
     "reason": "Died at Level 458 by burster spectre.",
     "recordedAt": "2026-12-24T22:04:47.529Z"
+  },
+  {
+    "id": "vinix malandro|2026-12-24T19:30:40Z",
+    "type": "pve",
+    "character": "Vinix Malandro",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 380,
+    "time": "2026-12-24T19:30:40Z",
+    "killers": [
+      "crypt warrior"
+    ],
+    "reason": "Died at Level 380 by crypt warrior.",
+    "recordedAt": "2026-12-25T02:21:39.563Z"
+  },
+  {
+    "id": "kuikaz gyn|2026-12-24T19:03:19Z",
+    "type": "pve",
+    "character": "Kuikaz Gyn",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 311,
+    "time": "2026-12-24T19:03:19Z",
+    "killers": [
+      "thanatursus"
+    ],
+    "reason": "Died at Level 311 by thanatursus.",
+    "recordedAt": "2026-12-25T02:15:42.952Z"
   },
   {
     "id": "oquelibraland bomba|2026-12-24T18:07:31Z",
@@ -188,6 +258,36 @@
     "recordedAt": "2026-12-24T22:02:39.007Z"
   },
   {
+    "id": "ozecuei bombaoo|2026-12-24T17:18:46Z",
+    "type": "pvp",
+    "character": "Ozecuei Bombaoo",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 1501,
+    "time": "2026-12-24T17:18:46Z",
+    "killers": [
+      "Magnifik Masvis",
+      "Mgnfiksupremo Liderdany",
+      "Magnifik Curanderodany",
+      "Fantasma Donamaria",
+      "Fabin Poderoso",
+      "Phcek",
+      "Magnifik Ekdany",
+      "Pune Errepebombinha",
+      "Magnifik Danyveiosair",
+      "Retro Foso",
+      "Jeeh Darkness",
+      "Ozecuei Bombaoo",
+      "Pune Bombaed",
+      "Magnifik Masflam",
+      "Ferobra Bombasso",
+      "Bosspoints Gems Cores",
+      "Separatyste"
+    ],
+    "reason": "Eliminated at Level 1501 by Magnifik Masvis, Mgnfiksupremo Liderdany, Magnifik Curanderodany, Fantasma Donamaria, Fabin Poderoso, Phcek, Magnifik Ekdany, Pune Errepebombinha, Magnifik Danyveiosair, Retro Foso, Jeeh Darkness, Ozecuei Bombaoo, Pune Bombaed, Magnifik Masflam, Ferobra Bombasso, Bosspoints Gems Cores and Separatyste. Assisted by Leozim Indestrutivel, Ferganixd and Garpin Commander.",
+    "recordedAt": "2026-12-25T02:17:53.128Z"
+  },
+  {
     "id": "chapoca veiote novo|2026-12-24T17:16:26Z",
     "type": "pvp",
     "character": "Chapoca Veiote Novo",
@@ -216,6 +316,46 @@
     "recordedAt": "2026-12-24T21:56:49.152Z"
   },
   {
+    "id": "monklox|2026-12-24T17:06:22Z",
+    "type": "pve",
+    "character": "Monklox",
+    "vocation": "Exalted Monk",
+    "rank": "Member",
+    "level": 877,
+    "time": "2026-12-24T17:06:22Z",
+    "killers": [
+      "omega bastion"
+    ],
+    "reason": "Died at Level 877 by omega bastion.",
+    "recordedAt": "2026-12-25T02:17:01.726Z"
+  },
+  {
+    "id": "ozecuei bombaoo|2026-12-24T16:31:29Z",
+    "type": "pvp",
+    "character": "Ozecuei Bombaoo",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 1502,
+    "time": "2026-12-24T16:31:29Z",
+    "killers": [
+      "Magnifik Masvis",
+      "Magnifik Curanderodany",
+      "Dejairzin",
+      "Phcek",
+      "Pune Errepebombinha",
+      "Magnifik Danyveiosair",
+      "Felix Hastalo Infierno",
+      "Retro Foso",
+      "Jeeh Darkness",
+      "Ozecuei Bombaoo",
+      "Magnifik Masflam",
+      "Separatyste",
+      "sopping corpus"
+    ],
+    "reason": "Crushed at Level 1502 by Magnifik Masvis, Magnifik Curanderodany, Dejairzin, Phcek, Pune Errepebombinha, Magnifik Danyveiosair, Felix Hastalo Infierno, Retro Foso, Jeeh Darkness, Ozecuei Bombaoo, Magnifik Masflam, Separatyste and sopping corpus. Assisted by Cuei Capsbombao, Chapoca Bahea and Ferganixd.",
+    "recordedAt": "2026-12-25T02:17:53.128Z"
+  },
+  {
     "id": "chapoca veiote novo|2026-12-24T16:22:34Z",
     "type": "pvp",
     "character": "Chapoca Veiote Novo",
@@ -236,6 +376,33 @@
     ],
     "reason": "Slain at Level 1047 by Magnifik Masvis, Dejairzin, Phcek, Pune Errepebombinha, Magnifik Danyveiosair, Jeeh Darkness, Bosspoints Gems Cores, Separatyste and bloated man-maggot.",
     "recordedAt": "2026-12-24T21:56:49.152Z"
+  },
+  {
+    "id": "geladeira bjalchemist bomba|2026-12-24T16:06:22Z",
+    "type": "pvp",
+    "character": "Geladeira Bjalchemist Bomba",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 1008,
+    "time": "2026-12-24T16:06:22Z",
+    "killers": [
+      "Magnifik Masvis",
+      "Mgnfiksupremo Liderdany",
+      "Magnifik Curanderodany",
+      "Fantasma Donamaria",
+      "Dejairzin",
+      "Phcek",
+      "Pune Errepebombinha",
+      "Magnifik Danyveiosair",
+      "Felix Hastalo Infierno",
+      "Retro Foso",
+      "Jeeh Darkness",
+      "Bosspoints Gems Cores",
+      "Separatyste",
+      "mycobiontic beetle"
+    ],
+    "reason": "Crushed at Level 1008 by Magnifik Masvis, Mgnfiksupremo Liderdany, Magnifik Curanderodany, Fantasma Donamaria, Dejairzin, Phcek, Pune Errepebombinha, Magnifik Danyveiosair, Felix Hastalo Infierno, Retro Foso, Jeeh Darkness, Bosspoints Gems Cores, Separatyste and mycobiontic beetle.",
+    "recordedAt": "2026-12-25T02:14:26.349Z"
   },
   {
     "id": "ozecuei bombao|2026-12-24T16:06:01Z",
@@ -314,6 +481,21 @@
     ],
     "reason": "Crushed at Level 1047 by Magnifik Masvis, Mgnfiksupremo Liderdany, Magnifik Curanderodany, Dejairzin, Phcek, Chapoca Veiote Novo, Pune Errepebombinha, Magnifik Danyveiosair, Retro Foso, Jeeh Darkness, Bosspoints Gems Cores, Separatyste and sopping corpus. Assisted by Ozecuei Bombao.",
     "recordedAt": "2026-12-24T21:56:49.152Z"
+  },
+  {
+    "id": "maxalgina|2026-12-24T14:05:58Z",
+    "type": "pvp",
+    "character": "Maxalgina",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 211,
+    "time": "2026-12-24T14:05:58Z",
+    "killers": [
+      "Maxalgina",
+      "burster spectre"
+    ],
+    "reason": "Killed at Level 211 by Maxalgina and burster spectre.",
+    "recordedAt": "2026-12-25T02:16:48.133Z"
   },
   {
     "id": "praguinha bysen bombinha|2026-12-24T13:40:16Z",
