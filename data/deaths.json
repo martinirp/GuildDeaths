@@ -1,5 +1,89 @@
 [
   {
+    "id": "rotesgamer|2026-12-25T15:33:38Z",
+    "type": "pve",
+    "character": "Rotesgamer",
+    "vocation": "Exalted Monk",
+    "rank": "Member",
+    "level": 205,
+    "time": "2026-12-25T15:33:38Z",
+    "killers": [
+      "grim reaper"
+    ],
+    "reason": "Died at Level 205 by grim reaper.",
+    "recordedAt": "2026-12-25T16:37:30.333Z"
+  },
+  {
+    "id": "praguinha bysen bombinha|2026-12-25T15:26:21Z",
+    "type": "pve",
+    "character": "Praguinha Bysen Bombinha",
+    "vocation": "Elite Knight",
+    "rank": "Member",
+    "level": 699,
+    "time": "2026-12-25T15:26:21Z",
+    "killers": [
+      "frazzlemaw"
+    ],
+    "reason": "Died at Level 699 by frazzlemaw.",
+    "recordedAt": "2026-12-25T16:36:51.647Z"
+  },
+  {
+    "id": "dge brocafull|2026-12-25T14:58:05Z",
+    "type": "pve",
+    "character": "Dge Brocafull",
+    "vocation": "Master Sorcerer",
+    "rank": "Member",
+    "level": 1111,
+    "time": "2026-12-25T14:58:05Z",
+    "killers": [
+      "roaming dread"
+    ],
+    "reason": "Died at Level 1111 by roaming dread.",
+    "recordedAt": "2026-12-25T16:28:45.139Z"
+  },
+  {
+    "id": "bertmarik|2026-12-25T14:13:02Z",
+    "type": "pve",
+    "character": "Bertmarik",
+    "vocation": "Royal Paladin",
+    "rank": "Member",
+    "level": 744,
+    "time": "2026-12-25T14:13:02Z",
+    "killers": [
+      "omega bastion"
+    ],
+    "reason": "Died at Level 744 by omega bastion.",
+    "recordedAt": "2026-12-25T16:27:01.115Z"
+  },
+  {
+    "id": "balthor corrompido|2026-12-25T12:03:21Z",
+    "type": "pve",
+    "character": "Balthor Corrompido",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 430,
+    "time": "2026-12-25T12:03:21Z",
+    "killers": [
+      "hoarder rat"
+    ],
+    "reason": "Died at Level 430 by hoarder rat.",
+    "recordedAt": "2026-12-25T16:27:00.416Z"
+  },
+  {
+    "id": "bja|2026-12-25T04:26:49Z",
+    "type": "pve",
+    "character": "Bja",
+    "vocation": "Royal Paladin",
+    "rank": "Member",
+    "level": 657,
+    "time": "2026-12-25T04:26:49Z",
+    "killers": [
+      "mean lost soul"
+    ],
+    "reason": "Died at Level 657 by mean lost soul.",
+    "recordedAt": "2026-12-25T16:27:01.348Z"
+  },
+  {
     "id": "yotah|2026-12-25T02:35:07Z",
     "type": "pve",
     "character": "Yotah",
@@ -26,6 +110,20 @@
     ],
     "reason": "Died at Level 493 by dark torturer.",
     "recordedAt": "2026-12-25T02:21:53.161Z"
+  },
+  {
+    "id": "sushiman on quelibra|2026-12-25T01:52:35Z",
+    "type": "pve",
+    "character": "Sushiman On Quelibra",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 118,
+    "time": "2026-12-25T01:52:35Z",
+    "killers": [
+      "vicious squire"
+    ],
+    "reason": "Died at Level 118 by vicious squire.",
+    "recordedAt": "2026-12-25T16:38:11.385Z"
   },
   {
     "id": "highlinder|2026-12-25T00:44:27Z",
