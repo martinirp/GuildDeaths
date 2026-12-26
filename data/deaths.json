@@ -1,5 +1,34 @@
 [
   {
+    "id": "wharlord|2026-12-26T05:49:23Z",
+    "type": "pvp",
+    "character": "Wharlord",
+    "vocation": "Royal Paladin",
+    "rank": "Member",
+    "level": 879,
+    "time": "2026-12-26T05:49:23Z",
+    "killers": [
+      "Wharlord",
+      "orclops bloodbreaker"
+    ],
+    "reason": "Killed at Level 879 by Wharlord and orclops bloodbreaker.",
+    "recordedAt": "2026-12-26T07:57:58.428Z"
+  },
+  {
+    "id": "neorose berzerk|2026-12-25T23:58:30Z",
+    "type": "pve",
+    "character": "Neorose Berzerk",
+    "vocation": "Elite Knight",
+    "rank": "Member",
+    "level": 1144,
+    "time": "2026-12-25T23:58:30Z",
+    "killers": [
+      "undertaker"
+    ],
+    "reason": "Died at Level 1144 by undertaker.",
+    "recordedAt": "2026-12-26T07:55:34.084Z"
+  },
+  {
     "id": "king jefinho|2026-12-25T23:37:24Z",
     "type": "pve",
     "character": "King jefinho",
@@ -42,6 +71,20 @@
     "recordedAt": "2026-12-25T21:36:42.779Z"
   },
   {
+    "id": "predactor loles|2026-12-25T20:21:14Z",
+    "type": "pve",
+    "character": "Predactor Loles",
+    "vocation": "Master Sorcerer",
+    "rank": "Member",
+    "level": 806,
+    "time": "2026-12-25T20:21:14Z",
+    "killers": [
+      "rage squid"
+    ],
+    "reason": "Died at Level 806 by rage squid.",
+    "recordedAt": "2026-12-26T07:56:25.722Z"
+  },
+  {
     "id": "luiz archery|2026-12-25T19:59:16Z",
     "type": "pve",
     "character": "Luiz Archery",
@@ -54,6 +97,20 @@
     ],
     "reason": "Died at Level 839 by silencer.",
     "recordedAt": "2026-12-26T01:37:14.094Z"
+  },
+  {
+    "id": "metralha ninja|2026-12-25T19:49:05Z",
+    "type": "pve",
+    "character": "Metralha Ninja",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 417,
+    "time": "2026-12-25T19:49:05Z",
+    "killers": [
+      "crypt warrior"
+    ],
+    "reason": "Died at Level 417 by crypt warrior.",
+    "recordedAt": "2026-12-26T07:55:20.222Z"
   },
   {
     "id": "snuffly envy|2026-12-25T19:11:10Z",
@@ -182,6 +239,20 @@
     "recordedAt": "2026-12-25T16:27:01.115Z"
   },
   {
+    "id": "enigmation|2026-12-25T13:31:06Z",
+    "type": "pve",
+    "character": "Enigmation",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 815,
+    "time": "2026-12-25T13:31:06Z",
+    "killers": [
+      "omega battler"
+    ],
+    "reason": "Died at Level 815 by omega battler.",
+    "recordedAt": "2026-12-26T07:52:20.810Z"
+  },
+  {
     "id": "balthor corrompido|2026-12-25T12:03:21Z",
     "type": "pve",
     "character": "Balthor Corrompido",
@@ -196,6 +267,20 @@
     "recordedAt": "2026-12-25T16:27:00.416Z"
   },
   {
+    "id": "monklox|2026-12-25T10:42:55Z",
+    "type": "pve",
+    "character": "Monklox",
+    "vocation": "Exalted Monk",
+    "rank": "Member",
+    "level": 877,
+    "time": "2026-12-25T10:42:55Z",
+    "killers": [
+      "omega bulwark"
+    ],
+    "reason": "Died at Level 877 by omega bulwark.",
+    "recordedAt": "2026-12-26T07:55:20.893Z"
+  },
+  {
     "id": "taca tijoloo|2026-12-25T09:26:51Z",
     "type": "pve",
     "character": "Taca Tijoloo",
@@ -208,6 +293,20 @@
     ],
     "reason": "Died at Level 639 by mean lost soul.",
     "recordedAt": "2026-12-25T21:39:02.987Z"
+  },
+  {
+    "id": "ezarel galante|2026-12-25T08:30:27Z",
+    "type": "pve",
+    "character": "Ezarel Galante",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 250,
+    "time": "2026-12-25T08:30:27Z",
+    "killers": [
+      "bluebeak"
+    ],
+    "reason": "Died at Level 250 by bluebeak.",
+    "recordedAt": "2026-12-26T07:52:21.150Z"
   },
   {
     "id": "bja|2026-12-25T04:26:49Z",
@@ -514,6 +613,29 @@
     ],
     "reason": "Died at Level 1266 by a trap.",
     "recordedAt": "2026-12-25T09:07:01.271Z"
+  },
+  {
+    "id": "digo bombinha dominado|2026-12-24T18:00:07Z",
+    "type": "pvp",
+    "character": "Digo Bombinha Dominado",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 1188,
+    "time": "2026-12-24T18:00:07Z",
+    "killers": [
+      "Magnifik Masvis",
+      "Fabin Poderoso",
+      "Phcek",
+      "Pune Errepebombinha",
+      "Magnifik Danyveiosair",
+      "Alfreds Love",
+      "Retro Foso",
+      "Jeeh Darkness",
+      "Pune Bombaed",
+      "sopping corpus"
+    ],
+    "reason": "Crushed at Level 1188 by Magnifik Masvis, Fabin Poderoso, Phcek, Pune Errepebombinha, Magnifik Danyveiosair, Alfreds Love, Retro Foso, Jeeh Darkness, Pune Bombaed and sopping corpus.",
+    "recordedAt": "2026-12-26T07:51:42.878Z"
   },
   {
     "id": "oquelibraland bomba|2026-12-24T18:00:03Z",
