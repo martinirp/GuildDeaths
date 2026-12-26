@@ -1,5 +1,33 @@
 [
   {
+    "id": "king jefinho|2026-12-25T23:37:24Z",
+    "type": "pve",
+    "character": "King jefinho",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 272,
+    "time": "2026-12-25T23:37:24Z",
+    "killers": [
+      "cinder wyrmling"
+    ],
+    "reason": "Died at Level 272 by cinder wyrmling.",
+    "recordedAt": "2026-12-26T01:36:46.835Z"
+  },
+  {
+    "id": "king jefinho|2026-12-25T23:24:33Z",
+    "type": "pve",
+    "character": "King jefinho",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 272,
+    "time": "2026-12-25T23:24:33Z",
+    "killers": [
+      "shell drake"
+    ],
+    "reason": "Died at Level 272 by shell drake.",
+    "recordedAt": "2026-12-26T01:36:46.835Z"
+  },
+  {
     "id": "niro blax|2026-12-25T21:10:07Z",
     "type": "pve",
     "character": "Niro Blax",
@@ -12,6 +40,20 @@
     ],
     "reason": "Died at Level 522 by carnivostrich.",
     "recordedAt": "2026-12-25T21:36:42.779Z"
+  },
+  {
+    "id": "luiz archery|2026-12-25T19:59:16Z",
+    "type": "pve",
+    "character": "Luiz Archery",
+    "vocation": "Royal Paladin",
+    "rank": "Member",
+    "level": 839,
+    "time": "2026-12-25T19:59:16Z",
+    "killers": [
+      "silencer"
+    ],
+    "reason": "Died at Level 839 by silencer.",
+    "recordedAt": "2026-12-26T01:37:14.094Z"
   },
   {
     "id": "snuffly envy|2026-12-25T19:11:10Z",
@@ -82,6 +124,20 @@
     ],
     "reason": "Died at Level 205 by grim reaper.",
     "recordedAt": "2026-12-25T16:37:30.333Z"
+  },
+  {
+    "id": "hiaguinz|2026-12-25T15:31:27Z",
+    "type": "pve",
+    "character": "Hiaguinz",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 551,
+    "time": "2026-12-25T15:31:27Z",
+    "killers": [
+      "gorger inferniarch"
+    ],
+    "reason": "Died at Level 551 by gorger inferniarch.",
+    "recordedAt": "2026-12-26T01:35:32.155Z"
   },
   {
     "id": "praguinha bysen bombinha|2026-12-25T15:26:21Z",
@@ -352,6 +408,26 @@
     "recordedAt": "2026-12-25T02:15:42.952Z"
   },
   {
+    "id": "ozecuei bombinha|2026-12-24T18:34:12Z",
+    "type": "pvp",
+    "character": "Ozecuei Bombinha",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 1103,
+    "time": "2026-12-24T18:34:12Z",
+    "killers": [
+      "Magnifik Masvis",
+      "Magnifik Curanderodany",
+      "Magnifik Danyveiosair",
+      "Praguinha Darkness",
+      "Bosspoints Gems Cores",
+      "Separatyste",
+      "sopping corpus"
+    ],
+    "reason": "Slain at Level 1103 by Magnifik Masvis, Magnifik Curanderodany, Magnifik Danyveiosair, Praguinha Darkness, Bosspoints Gems Cores, Separatyste and sopping corpus. Assisted by Chapoca Bahea, Ferganixd and Ozecuei Bombaoo.",
+    "recordedAt": "2026-12-26T01:39:32.325Z"
+  },
+  {
     "id": "oquelibraland bomba|2026-12-24T18:07:31Z",
     "type": "pvp",
     "character": "Oquelibraland Bomba",
@@ -375,6 +451,29 @@
     ],
     "reason": "Crushed at Level 590 by Magnifik Curanderodany, Soiji, Phcek, Iexival lcezarl lexival, Felix Hastalo Infierno, Ray Pune, Pune Bombaed, Praguinha Darkness, Praguiinha Jeeh Punevc, Lebranco James, Goa Bebeca and Silantex.",
     "recordedAt": "2026-12-24T22:02:39.007Z"
+  },
+  {
+    "id": "ozecuei bombinha|2026-12-24T18:05:31Z",
+    "type": "pvp",
+    "character": "Ozecuei Bombinha",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 1104,
+    "time": "2026-12-24T18:05:31Z",
+    "killers": [
+      "Magnifik Masvis",
+      "Magnifik Curanderodany",
+      "Fabin Poderoso",
+      "Phcek",
+      "Pune Errepebombinha",
+      "Magnifik Danyveiosair",
+      "Retro Foso",
+      "Pune Bombaed",
+      "Magnifik Masflam",
+      "mycobiontic beetle"
+    ],
+    "reason": "Crushed at Level 1104 by Magnifik Masvis, Magnifik Curanderodany, Fabin Poderoso, Phcek, Pune Errepebombinha, Magnifik Danyveiosair, Retro Foso, Pune Bombaed, Magnifik Masflam and mycobiontic beetle.",
+    "recordedAt": "2026-12-26T01:39:32.325Z"
   },
   {
     "id": "chapoca veiote novo|2026-12-24T18:04:03Z",
@@ -437,6 +536,28 @@
     ],
     "reason": "Slain at Level 590 by Magnifik Masvis, Iexival lcezarl lexival, Jeeh Darkness, Ray Pune, Praguinha Darkness, Praguiinha Jeeh Punevc, Lebranco James, Sleeping Paladin and bloated man-maggot.",
     "recordedAt": "2026-12-24T22:02:39.007Z"
+  },
+  {
+    "id": "ozecuei bombinha|2026-12-24T17:56:50Z",
+    "type": "pvp",
+    "character": "Ozecuei Bombinha",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 1104,
+    "time": "2026-12-24T17:56:50Z",
+    "killers": [
+      "Magnifik Masvis",
+      "Fabin Poderoso",
+      "Phcek",
+      "Pune Errepebombinha",
+      "Magnifik Danyveiosair",
+      "Retro Foso",
+      "Jeeh Darkness",
+      "Pune Bombaed",
+      "bloated man-maggot"
+    ],
+    "reason": "Slain at Level 1104 by Magnifik Masvis, Fabin Poderoso, Phcek, Pune Errepebombinha, Magnifik Danyveiosair, Retro Foso, Jeeh Darkness, Pune Bombaed and bloated man-maggot.",
+    "recordedAt": "2026-12-26T01:39:32.325Z"
   },
   {
     "id": "oquelibraland bomba|2026-12-24T17:55:15Z",
@@ -580,6 +701,30 @@
     "recordedAt": "2026-12-25T02:17:53.128Z"
   },
   {
+    "id": "ozecuei bombinha|2026-12-24T16:29:49Z",
+    "type": "pvp",
+    "character": "Ozecuei Bombinha",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 1104,
+    "time": "2026-12-24T16:29:49Z",
+    "killers": [
+      "Magnifik Masvis",
+      "Magnifik Curanderodany",
+      "Dejairzin",
+      "Phcek",
+      "Pune Errepebombinha",
+      "Magnifik Danyveiosair",
+      "Felix Hastalo Infierno",
+      "Jeeh Darkness",
+      "Magnifik Masflam",
+      "Ozecuei Bombinha",
+      "Separatyste"
+    ],
+    "reason": "Crushed at Level 1104 by Magnifik Masvis, Magnifik Curanderodany, Dejairzin, Phcek, Pune Errepebombinha, Magnifik Danyveiosair, Felix Hastalo Infierno, Jeeh Darkness, Magnifik Masflam, Ozecuei Bombinha and Separatyste.",
+    "recordedAt": "2026-12-26T01:39:32.325Z"
+  },
+  {
     "id": "chapoca veiote novo|2026-12-24T16:22:34Z",
     "type": "pvp",
     "character": "Chapoca Veiote Novo",
@@ -600,6 +745,27 @@
     ],
     "reason": "Slain at Level 1047 by Magnifik Masvis, Dejairzin, Phcek, Pune Errepebombinha, Magnifik Danyveiosair, Jeeh Darkness, Bosspoints Gems Cores, Separatyste and bloated man-maggot.",
     "recordedAt": "2026-12-24T21:56:49.152Z"
+  },
+  {
+    "id": "ozecuei bombinha|2026-12-24T16:22:23Z",
+    "type": "pvp",
+    "character": "Ozecuei Bombinha",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 1105,
+    "time": "2026-12-24T16:22:23Z",
+    "killers": [
+      "Magnifik Masvis",
+      "Phcek",
+      "Magnifik Danyveiosair",
+      "Retro Foso",
+      "Jeeh Darkness",
+      "Bosspoints Gems Cores",
+      "Separatyste",
+      "sopping corpus"
+    ],
+    "reason": "Slain at Level 1105 by Magnifik Masvis, Phcek, Magnifik Danyveiosair, Retro Foso, Jeeh Darkness, Bosspoints Gems Cores, Separatyste and sopping corpus. Assisted by Ferganixd.",
+    "recordedAt": "2026-12-26T01:39:32.325Z"
   },
   {
     "id": "geladeira bjalchemist bomba|2026-12-24T16:06:22Z",
@@ -654,6 +820,32 @@
     ],
     "reason": "Crushed at Level 1720 by Magnifik Masvis, Mgnfiksupremo Liderdany, Magnifik Curanderodany, Fantasma Donamaria, Dejairzin, Phcek, Pune Errepebombinha, Magnifik Danyveiosair, Felix Hastalo Infierno, Retro Foso, Jeeh Darkness, Bosspoints Gems Cores, Separatyste and mycobiontic beetle.",
     "recordedAt": "2026-12-24T17:00:02.334Z"
+  },
+  {
+    "id": "ozecuei bombinha|2026-12-24T16:02:28Z",
+    "type": "pvp",
+    "character": "Ozecuei Bombinha",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 1105,
+    "time": "2026-12-24T16:02:28Z",
+    "killers": [
+      "Magnifik Masvis",
+      "Mgnfiksupremo Liderdany",
+      "Fantasma Donamaria",
+      "Dejairzin",
+      "Phcek",
+      "Pune Errepebombinha",
+      "Magnifik Danyveiosair",
+      "Felix Hastalo Infierno",
+      "Retro Foso",
+      "Jeeh Darkness",
+      "Bosspoints Gems Cores",
+      "Separatyste",
+      "bloated man-maggot"
+    ],
+    "reason": "Crushed at Level 1105 by Magnifik Masvis, Mgnfiksupremo Liderdany, Fantasma Donamaria, Dejairzin, Phcek, Pune Errepebombinha, Magnifik Danyveiosair, Felix Hastalo Infierno, Retro Foso, Jeeh Darkness, Bosspoints Gems Cores, Separatyste and bloated man-maggot.",
+    "recordedAt": "2026-12-26T01:39:32.325Z"
   },
   {
     "id": "digo bombinha dominado|2026-12-24T16:00:45Z",
