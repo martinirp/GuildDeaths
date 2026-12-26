@@ -1,5 +1,56 @@
 [
   {
+    "id": "club'loka|2026-12-26T20:23:13Z",
+    "type": "pve",
+    "character": "Club'Loka",
+    "vocation": "Elite Knight",
+    "rank": "Member",
+    "level": 240,
+    "time": "2026-12-26T20:23:13Z",
+    "killers": [
+      "werehyaena"
+    ],
+    "reason": "Died at Level 240 by werehyaena.",
+    "recordedAt": "2026-12-26T22:48:57.450Z"
+  },
+  {
+    "id": "kiriuz kser|2026-12-26T20:12:53Z",
+    "type": "pvp",
+    "character": "Kiriuz Kser",
+    "vocation": "Master Sorcerer",
+    "rank": "Member",
+    "level": 1541,
+    "time": "2026-12-26T20:12:53Z",
+    "killers": [
+      "Kiriuz Kser",
+      "elder bloodjaw"
+    ],
+    "reason": "Killed at Level 1541 by Kiriuz Kser and elder bloodjaw.",
+    "recordedAt": "2026-12-26T22:52:57.896Z"
+  },
+  {
+    "id": "digo bombinha dominado|2026-12-26T18:22:30Z",
+    "type": "pvp",
+    "character": "Digo Bombinha Dominado",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 1188,
+    "time": "2026-12-26T18:22:30Z",
+    "killers": [
+      "Dany Ellmagnifico",
+      "Dejairzin",
+      "Soiji",
+      "Fabin Poderoso",
+      "Phcek",
+      "Magnifik Ekdany",
+      "Pune Errepebombinha",
+      "Felix Hastalo Infierno",
+      "Jeeh Darkness"
+    ],
+    "reason": "Slain at Level 1188 by Dany Ellmagnifico, Dejairzin, Soiji, Fabin Poderoso, Phcek, Magnifik Ekdany, Pune Errepebombinha, Felix Hastalo Infierno and Jeeh Darkness.",
+    "recordedAt": "2026-12-26T22:49:11.558Z"
+  },
+  {
     "id": "shev'sorcerer|2026-12-26T14:13:54Z",
     "type": "pvp",
     "character": "Shev'Sorcerer",
@@ -27,6 +78,71 @@
     ],
     "reason": "Died at Level 390 by mean lost soul.",
     "recordedAt": "2026-12-26T14:51:03.753Z"
+  },
+  {
+    "id": "mxiiis|2026-12-26T14:03:14Z",
+    "type": "pvp",
+    "character": "Mxiiis",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 453,
+    "time": "2026-12-26T14:03:14Z",
+    "killers": [
+      "Matao primeiro",
+      "Pulga Bombinha",
+      "Raijin Obscuro",
+      "Gbe Essi Klusejro",
+      "Og Ivar",
+      "Rafuskao Bombao",
+      "Miguel Patrao Ed",
+      "Praguinha Darkness",
+      "Luizeras Gyn",
+      "Rabix Aloni",
+      "Society Man Dustin",
+      "Dougzk An Kadiq",
+      "Bubu Ue",
+      "Hyoriinmaruu",
+      "Beerbatov",
+      "Loro Kamado",
+      "Sapecasd",
+      "Papirito",
+      "Masai Enraivado",
+      "Kazane Hiyori",
+      "Fenixzinks",
+      "Tekopa Boladaoo Quatro",
+      "Bidek Phantom",
+      "Political Sorcerer"
+    ],
+    "reason": "Annihilated at Level 453 by Matao primeiro, Pulga Bombinha, Raijin Obscuro, Gbe Essi Klusejro, Og Ivar, Rafuskao Bombao, Miguel Patrao Ed, Praguinha Darkness, Luizeras Gyn, Rabix Aloni, Society Man Dustin, Dougzk An Kadiq, Bubu Ue, Hyoriinmaruu, Beerbatov, Loro Kamado, Sapecasd, Papirito, Masai Enraivado, Kazane Hiyori, Fenixzinks, Tekopa Boladaoo Quatro, Bidek Phantom and sorcerer familiar of Political Sorcerer. Assisted by Kurttt.",
+    "recordedAt": "2026-12-26T22:55:41.375Z"
+  },
+  {
+    "id": "mago geladeirabomb|2026-12-26T14:02:18Z",
+    "type": "pvp",
+    "character": "Mago Geladeirabomb",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 365,
+    "time": "2026-12-26T14:02:18Z",
+    "killers": [
+      "Ray Pune",
+      "Gbe Essi Klusejro",
+      "Magnifik Masflam",
+      "Guto Verz",
+      "Ivezz",
+      "Mikaaza Warlord Ruzad",
+      "Wesclley",
+      "Dougzk An Kadiq",
+      "Sorc Garrafinha",
+      "Jocker Kenovi",
+      "Luizz mage",
+      "Loro Kamado",
+      "Javiman",
+      "Separatyste",
+      "Ell Siwy"
+    ],
+    "reason": "Eliminated at Level 365 by Ray Pune, Gbe Essi Klusejro, Magnifik Masflam, Guto Verz, Ivezz, Mikaaza Warlord Ruzad, Wesclley, Dougzk An Kadiq, Sorc Garrafinha, Jocker Kenovi, Luizz mage, Loro Kamado, Javiman, Separatyste and Ell Siwy.",
+    "recordedAt": "2026-12-26T22:53:50.222Z"
   },
   {
     "id": "lannax|2026-12-26T14:01:49Z",
@@ -305,6 +421,53 @@
     "recordedAt": "2026-12-26T14:51:03.753Z"
   },
   {
+    "id": "tekopa boladaoo tres|2026-12-26T14:00:23Z",
+    "type": "pvp",
+    "character": "Tekopa Boladaoo tres",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 377,
+    "time": "2026-12-26T14:00:23Z",
+    "killers": [
+      "Matao primeiro",
+      "Primo Rodzin",
+      "Anjozzin Insano",
+      "Jonakz",
+      "Pulga Bombinha",
+      "Cotonas",
+      "Gbe Essi Klusejro",
+      "Tobinha aka Themonster",
+      "Og Ivar",
+      "Magnifik Masflam",
+      "Rafuskao Bombao",
+      "Miguel Patrao Ed",
+      "Guto Verz",
+      "Praguinha Darkness",
+      "Luizeras Gyn",
+      "Rabix Aloni",
+      "Lycanmare",
+      "Magnifik Clau Clau",
+      "Thebone Collector Zabojca",
+      "Society Man Dustin",
+      "Dougzk An Kadiq",
+      "Xedria",
+      "Bubu Ue",
+      "Hyoriinmaruu",
+      "Loro Kamado",
+      "Kaizer Alzado",
+      "Claudineeeeeei",
+      "Sapecasd",
+      "Gordoo Patrao",
+      "Masai Enraivado",
+      "Kazane Hiyori",
+      "Fantasma Trutado Menozincoe",
+      "Fenixzinks",
+      "Bidek Phantom"
+    ],
+    "reason": "Annihilated at Level 377 by Matao primeiro, Primo Rodzin, Anjozzin Insano, Jonakz, Pulga Bombinha, Cotonas, Gbe Essi Klusejro, Tobinha aka Themonster, Og Ivar, Magnifik Masflam, Rafuskao Bombao, Miguel Patrao Ed, Guto Verz, Praguinha Darkness, Luizeras Gyn, Rabix Aloni, Lycanmare, Magnifik Clau Clau, Thebone Collector Zabojca, Society Man Dustin, Dougzk An Kadiq, Xedria, Bubu Ue, Hyoriinmaruu, Loro Kamado, Kaizer Alzado, Claudineeeeeei, Sapecasd, Gordoo Patrao, Masai Enraivado, Kazane Hiyori, Fantasma Trutado Menozincoe, Fenixzinks and Bidek Phantom. Assisted by Mad ev.",
+    "recordedAt": "2026-12-26T22:59:17.836Z"
+  },
+  {
     "id": "im not alvariyo|2026-12-26T14:00:13Z",
     "type": "pvp",
     "character": "Im Not Alvariyo",
@@ -393,6 +556,45 @@
     ],
     "reason": "Annihilated at Level 375 by Leozerah Diferentao, Anjozzin Insano, Jonakz, Cotonas, Raijin Obscuro, Gbe Essi Klusejro, Tobinha aka Themonster, Magnifik Masflam, Rafuskao Bombao, Miguel Patrao Ed, Guto Verz, Praguinha Darkness, Luizeras Gyn, Rabix Aloni, Lycanmare, Magnifik Clau Clau, Thebone Collector Zabojca, Society Man Dustin, Dougzk An Kadiq, Bubu Ue, Hyoriinmaruu, Kaizer Alzado, Claudineeeeeei, Sapecasd, King Brayan, Gordoo Patrao, Masai Enraivado, Kazane Hiyori, Fantasma Trutado Menozincoe, Fenixzinks and Bidek Phantom.",
     "recordedAt": "2026-12-26T19:19:02.587Z"
+  },
+  {
+    "id": "mago geladeirabomb|2026-12-26T14:00:07Z",
+    "type": "pvp",
+    "character": "Mago Geladeirabomb",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 365,
+    "time": "2026-12-26T14:00:07Z",
+    "killers": [
+      "Primo Rodzin",
+      "Anjozzin Insano",
+      "Jonakz",
+      "Pulga Bombinha",
+      "Cotonas",
+      "Raijin Obscuro",
+      "Gbe Essi Klusejro",
+      "Tobinha aka Themonster",
+      "Rafuskao Bombao",
+      "Miguel Patrao Ed",
+      "Luizeras Gyn",
+      "Lycanmare",
+      "Ivezz",
+      "Koondaa Everlast",
+      "Magnifik Clau Clau",
+      "Thebone Collector Zabojca",
+      "Dougzk An Kadiq",
+      "Hyoriinmaruu",
+      "Kaizer Alzado",
+      "Claudineeeeeei",
+      "King Brayan",
+      "Papirito",
+      "Masai Enraivado",
+      "Kazane Hiyori",
+      "Fenixzinks",
+      "Bidek Phantom"
+    ],
+    "reason": "Annihilated at Level 365 by Primo Rodzin, Anjozzin Insano, Jonakz, Pulga Bombinha, Cotonas, Raijin Obscuro, Gbe Essi Klusejro, Tobinha aka Themonster, Rafuskao Bombao, Miguel Patrao Ed, Luizeras Gyn, Lycanmare, Ivezz, Koondaa Everlast, Magnifik Clau Clau, Thebone Collector Zabojca, Dougzk An Kadiq, Hyoriinmaruu, Kaizer Alzado, Claudineeeeeei, King Brayan, Papirito, Masai Enraivado, Kazane Hiyori, Fenixzinks and Bidek Phantom.",
+    "recordedAt": "2026-12-26T22:53:50.222Z"
   },
   {
     "id": "ryokim voices|2026-12-26T14:00:06Z",
@@ -539,6 +741,38 @@
     ],
     "reason": "Annihilated at Level 641 by Anjozzin Insano, Jonakz, Pulga Bombinha, Gbe Essi Klusejro, Tobinha aka Themonster, Og Ivar, Magnifik Masflam, Rafuskao Bombao, Praguinha Darkness, Lycanmare, Ivezz, Magnifik Clau Clau, Society Man Dustin, Xedria, Hyoriinmaruu, Kaizer Alzado, Claudineeeeeei, King Brayan, Gordoo Patrao, Masai Enraivado, Kazane Hiyori, Fantasma Trutado Menozincoe, Fenixzinks and Bidek Phantom. Assisted by Viktor Vald, Lannax and Mabzima.",
     "recordedAt": "2026-12-26T14:46:09.814Z"
+  },
+  {
+    "id": "mxiiis|2026-12-26T13:59:07Z",
+    "type": "pvp",
+    "character": "Mxiiis",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 454,
+    "time": "2026-12-26T13:59:07Z",
+    "killers": [
+      "Anjozzin Insano",
+      "Jonakz",
+      "Gbe Essi Klusejro",
+      "Tobinha aka Themonster",
+      "Og Ivar",
+      "Magnifik Masflam",
+      "Rafuskao Bombao",
+      "Praguinha Darkness",
+      "Lycanmare",
+      "Ivezz",
+      "Magnifik Clau Clau",
+      "Society Man Dustin",
+      "Hyoriinmaruu",
+      "Kaizer Alzado",
+      "Claudineeeeeei",
+      "Gordoo Patrao",
+      "Masai Enraivado",
+      "Fantasma Trutado Menozincoe",
+      "Fenixzinks"
+    ],
+    "reason": "Eliminated at Level 454 by Anjozzin Insano, Jonakz, Gbe Essi Klusejro, Tobinha aka Themonster, Og Ivar, Magnifik Masflam, Rafuskao Bombao, Praguinha Darkness, Lycanmare, Ivezz, Magnifik Clau Clau, Society Man Dustin, Hyoriinmaruu, Kaizer Alzado, Claudineeeeeei, Gordoo Patrao, Masai Enraivado, Fantasma Trutado Menozincoe and Fenixzinks. Assisted by Viktor Vald and Lannax.",
+    "recordedAt": "2026-12-26T22:55:41.375Z"
   },
   {
     "id": "marquis mikolaj|2026-12-26T13:59:00Z",
@@ -708,6 +942,33 @@
     ],
     "reason": "Eliminated at Level 456 by Anjozzin Insano, Jonakz, Gbe Essi Klusejro, Tobinha aka Themonster, Og Ivar, Magnifik Masflam, Rafuskao Bombao, Praguinha Darkness, Magnifik Clau Clau, Society Man Dustin, Hyoriinmaruu, Kaizer Alzado, Claudineeeeeei, Gordoo Patrao, Masai Enraivado and Fenixzinks. Assisted by Kurttt, Lannax and Mabzima.",
     "recordedAt": "2026-12-26T19:20:42.770Z"
+  },
+  {
+    "id": "instict dark horroroso|2026-12-26T13:58:41Z",
+    "type": "pvp",
+    "character": "Instict Dark Horroroso",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 144,
+    "time": "2026-12-26T13:58:41Z",
+    "killers": [
+      "Anjozzin Insano",
+      "Jonakz",
+      "Gbe Essi Klusejro",
+      "Tobinha aka Themonster",
+      "Og Ivar",
+      "Magnifik Masflam",
+      "Rafuskao Bombao",
+      "Praguinha Darkness",
+      "Lycanmare",
+      "Magnifik Clau Clau",
+      "Hyoriinmaruu",
+      "Kaizer Alzado",
+      "Claudineeeeeei",
+      "Gordoo Patrao"
+    ],
+    "reason": "Crushed at Level 144 by Anjozzin Insano, Jonakz, Gbe Essi Klusejro, Tobinha aka Themonster, Og Ivar, Magnifik Masflam, Rafuskao Bombao, Praguinha Darkness, Lycanmare, Magnifik Clau Clau, Hyoriinmaruu, Kaizer Alzado, Claudineeeeeei and Gordoo Patrao. Assisted by Encore Mage and Lannax.",
+    "recordedAt": "2026-12-26T22:52:19.127Z"
   },
   {
     "id": "magicwall tank|2026-12-26T13:58:33Z",
@@ -889,6 +1150,35 @@
     "recordedAt": "2026-12-26T14:48:28.632Z"
   },
   {
+    "id": "mxiiis|2026-12-26T13:18:05Z",
+    "type": "pvp",
+    "character": "Mxiiis",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 454,
+    "time": "2026-12-26T13:18:05Z",
+    "killers": [
+      "Mgnfiksupremo Liderdany",
+      "Magnifik Ekdany",
+      "Cronic Fechadocom Dejair",
+      "Tayzin Loveks Libertabrapune",
+      "Oblivionh",
+      "Raijin Obscuro",
+      "Luizeras Gyn",
+      "Cardinot On",
+      "Bubu Ue",
+      "Hyoriinmaruu",
+      "Mxiiis",
+      "Kaizer Alzado",
+      "Don Buddz",
+      "Kazane Hiyori",
+      "Separatyste",
+      "Lemyth Warmachine"
+    ],
+    "reason": "Eliminated at Level 454 by Mgnfiksupremo Liderdany, Magnifik Ekdany, Cronic Fechadocom Dejair, Tayzin Loveks Libertabrapune, Oblivionh, Raijin Obscuro, Luizeras Gyn, Cardinot On, Bubu Ue, Hyoriinmaruu, Mxiiis, Kaizer Alzado, Don Buddz, Kazane Hiyori, Separatyste and Lemyth Warmachine.",
+    "recordedAt": "2026-12-26T22:55:41.375Z"
+  },
+  {
     "id": "sangreal cuneo|2026-12-26T13:17:30Z",
     "type": "pvp",
     "character": "Sangreal Cuneo",
@@ -1052,6 +1342,20 @@
     ],
     "reason": "Died at Level 875 by rhindeer.",
     "recordedAt": "2026-12-26T14:46:10.118Z"
+  },
+  {
+    "id": "danone volpe|2026-12-26T07:16:43Z",
+    "type": "pve",
+    "character": "Danone Volpe",
+    "vocation": "Exalted Monk",
+    "rank": "Member",
+    "level": 743,
+    "time": "2026-12-26T07:16:43Z",
+    "killers": [
+      "dworc shadowstalker"
+    ],
+    "reason": "Died at Level 743 by dworc shadowstalker.",
+    "recordedAt": "2026-12-26T22:49:10.519Z"
   },
   {
     "id": "wharlord|2026-12-26T05:49:23Z",
@@ -1390,6 +1694,20 @@
     ],
     "reason": "Died at Level 877 by omega bulwark.",
     "recordedAt": "2026-12-26T07:55:20.893Z"
+  },
+  {
+    "id": "paulin hashixero vaidoso|2026-12-25T10:42:55Z",
+    "type": "pve",
+    "character": "Paulin Hashixero Vaidoso",
+    "vocation": "Exalted Monk",
+    "rank": "Member",
+    "level": 877,
+    "time": "2026-12-25T10:42:55Z",
+    "killers": [
+      "omega bulwark"
+    ],
+    "reason": "Died at Level 877 by omega bulwark.",
+    "recordedAt": "2026-12-26T22:56:32.755Z"
   },
   {
     "id": "taca tijoloo|2026-12-25T09:26:51Z",
@@ -1920,6 +2238,20 @@
     ],
     "reason": "Died at Level 877 by omega bastion.",
     "recordedAt": "2026-12-25T02:17:01.726Z"
+  },
+  {
+    "id": "paulin hashixero vaidoso|2026-12-24T17:06:22Z",
+    "type": "pve",
+    "character": "Paulin Hashixero Vaidoso",
+    "vocation": "Exalted Monk",
+    "rank": "Member",
+    "level": 877,
+    "time": "2026-12-24T17:06:22Z",
+    "killers": [
+      "omega bastion"
+    ],
+    "reason": "Died at Level 877 by omega bastion.",
+    "recordedAt": "2026-12-26T22:56:32.755Z"
   },
   {
     "id": "ozecuei bombaoo|2026-12-24T16:31:29Z",
@@ -38636,6 +38968,20 @@
     "recordedAt": "2026-12-09T06:20:43.643Z"
   },
   {
+    "id": "paulin hashixero vaidoso|2026-12-08T21:59:17Z",
+    "type": "pve",
+    "character": "Paulin Hashixero Vaidoso",
+    "vocation": "Exalted Monk",
+    "rank": "Member",
+    "level": 848,
+    "time": "2026-12-08T21:59:17Z",
+    "killers": [
+      "omega bastion"
+    ],
+    "reason": "Died at Level 848 by omega bastion.",
+    "recordedAt": "2026-12-26T22:56:32.755Z"
+  },
+  {
     "id": "goojiiraa|2026-12-08T21:57:47Z",
     "type": "pve",
     "character": "Goojiiraa",
@@ -64564,6 +64910,47 @@
     ],
     "reason": "Annihilated at Level 841 by Libraez, Mherlin, Luchador, Fixx Rubinete, Giovannexx Edbomb, Nosferatu Batestun, Yagami Poderoso, Chumaquer, Kronasz, Gbe Essi Klusejro, Ninja Zabach, Guto Verz, Arcanjo Daniel, Le hib, Kiing Andreziinho, Ignobanco, Lycanmare, Lebranco James, Sanasio, Night Defender Edu, Critical Backstab, Xedria, Goa Bebeca, The Major Bomba, Foras Tero, Winter Moon, Hee eellzzzz and Don Buddz. Assisted by Zayrgharz, Hyoriinmaruu and Ciskinhoo.",
     "recordedAt": "2026-12-01T10:16:17.346Z"
+  },
+  {
+    "id": "paulin hashixero vaidoso|2026-12-01T00:24:49Z",
+    "type": "pvp",
+    "character": "Paulin Hashixero Vaidoso",
+    "vocation": "Exalted Monk",
+    "rank": "Member",
+    "level": 841,
+    "time": "2026-12-01T00:24:49Z",
+    "killers": [
+      "Libraez",
+      "Mherlin",
+      "Luchador",
+      "Fixx Rubinete",
+      "Giovannexx Edbomb",
+      "Nosferatu Batestun",
+      "Yagami Poderoso",
+      "Chumaquer",
+      "Kronasz",
+      "Gbe Essi Klusejro",
+      "Ninja Zabach",
+      "Guto Verz",
+      "Arcanjo Daniel",
+      "Le hib",
+      "Kiing Andreziinho",
+      "Ignobanco",
+      "Lycanmare",
+      "Lebranco James",
+      "Sanasio",
+      "Night Defender Edu",
+      "Critical Backstab",
+      "Xedria",
+      "Goa Bebeca",
+      "The Major Bomba",
+      "Foras Tero",
+      "Winter Moon",
+      "Hee eellzzzz",
+      "Don Buddz"
+    ],
+    "reason": "Annihilated at Level 841 by Libraez, Mherlin, Luchador, Fixx Rubinete, Giovannexx Edbomb, Nosferatu Batestun, Yagami Poderoso, Chumaquer, Kronasz, Gbe Essi Klusejro, Ninja Zabach, Guto Verz, Arcanjo Daniel, Le hib, Kiing Andreziinho, Ignobanco, Lycanmare, Lebranco James, Sanasio, Night Defender Edu, Critical Backstab, Xedria, Goa Bebeca, The Major Bomba, Foras Tero, Winter Moon, Hee eellzzzz and Don Buddz. Assisted by Zayrgharz, Hyoriinmaruu and Ciskinhoo.",
+    "recordedAt": "2026-12-26T22:56:32.755Z"
   },
   {
     "id": "fredzoor|2026-12-01T00:17:53Z",
