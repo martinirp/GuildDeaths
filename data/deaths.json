@@ -1,5 +1,75 @@
 [
   {
+    "id": "hanzu zen in|2026-12-27T08:00:52Z",
+    "type": "pve",
+    "character": "Hanzu Zen in",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 949,
+    "time": "2026-12-27T08:00:52Z",
+    "killers": [
+      "orclops bloodbreaker"
+    ],
+    "reason": "Died at Level 949 by orclops bloodbreaker.",
+    "recordedAt": "2026-12-27T08:59:09.864Z"
+  },
+  {
+    "id": "taoki|2026-12-27T05:14:58Z",
+    "type": "pve",
+    "character": "Taoki",
+    "vocation": "Royal Paladin",
+    "rank": "Member",
+    "level": 199,
+    "time": "2026-12-27T05:14:58Z",
+    "killers": [
+      "arachnophobica"
+    ],
+    "reason": "Died at Level 199 by arachnophobica.",
+    "recordedAt": "2026-12-27T09:05:40.996Z"
+  },
+  {
+    "id": "bja|2026-12-27T05:08:51Z",
+    "type": "pve",
+    "character": "Bja",
+    "vocation": "Royal Paladin",
+    "rank": "Member",
+    "level": 664,
+    "time": "2026-12-27T05:08:51Z",
+    "killers": [
+      "dworc shadowstalker"
+    ],
+    "reason": "Died at Level 664 by dworc shadowstalker.",
+    "recordedAt": "2026-12-27T08:57:12.270Z"
+  },
+  {
+    "id": "arth hear|2026-12-27T04:59:32Z",
+    "type": "pve",
+    "character": "Arth Hear",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 429,
+    "time": "2026-12-27T04:59:32Z",
+    "killers": [
+      "flimsy lost soul"
+    ],
+    "reason": "Died at Level 429 by flimsy lost soul.",
+    "recordedAt": "2026-12-27T08:56:59.035Z"
+  },
+  {
+    "id": "etinhozerah|2026-12-27T03:56:55Z",
+    "type": "pve",
+    "character": "Etinhozerah",
+    "vocation": "Elite Knight",
+    "rank": "Member",
+    "level": 816,
+    "time": "2026-12-27T03:56:55Z",
+    "killers": [
+      "burning book"
+    ],
+    "reason": "Died at Level 816 by burning book.",
+    "recordedAt": "2026-12-27T08:58:30.575Z"
+  },
+  {
     "id": "kefgar second|2026-12-27T01:34:05Z",
     "type": "pve",
     "character": "Kefgar Second",
@@ -1220,6 +1290,20 @@
     "recordedAt": "2026-12-26T19:17:24.168Z"
   },
   {
+    "id": "bertmarik|2026-12-26T13:26:10Z",
+    "type": "pve",
+    "character": "Bertmarik",
+    "vocation": "Royal Paladin",
+    "rank": "Member",
+    "level": 748,
+    "time": "2026-12-26T13:26:10Z",
+    "killers": [
+      "omega bastion"
+    ],
+    "reason": "Died at Level 748 by omega bastion.",
+    "recordedAt": "2026-12-27T08:57:12.150Z"
+  },
+  {
     "id": "mabzima|2026-12-26T13:22:30Z",
     "type": "pvp",
     "character": "Mabzima",
@@ -1416,6 +1500,26 @@
     ],
     "reason": "Crushed at Level 513 by Primo Rodzin, Tayzin Loveks Libertabrapune, Cotonas, Oblivionh, Luizeras Gyn, Lycanmare, Ferobra Bombasso, Bubu Ue, Hyoriinmaruu, We ro, Gordoo Patrao and Don Buddz.",
     "recordedAt": "2026-12-26T14:46:48.423Z"
+  },
+  {
+    "id": "finest gerio|2026-12-26T13:15:57Z",
+    "type": "pvp",
+    "character": "Finest Gerio",
+    "vocation": "Master Sorcerer",
+    "rank": "Member",
+    "level": 198,
+    "time": "2026-12-26T13:15:57Z",
+    "killers": [
+      "Primo Rodzin",
+      "Tayzin Loveks Libertabrapune",
+      "Cotonas",
+      "Oblivionh",
+      "Lycanmare",
+      "Hyoriinmaruu",
+      "Claudineeeeeei"
+    ],
+    "reason": "Slain at Level 198 by Primo Rodzin, Tayzin Loveks Libertabrapune, Cotonas, Oblivionh, Lycanmare, Hyoriinmaruu and Claudineeeeeei.",
+    "recordedAt": "2026-12-27T08:58:31.894Z"
   },
   {
     "id": "raulzikat cuei sete|2026-12-26T13:15:35Z",
@@ -2141,6 +2245,38 @@
     ],
     "reason": "Slain at Level 1103 by Magnifik Masvis, Magnifik Curanderodany, Magnifik Danyveiosair, Praguinha Darkness, Bosspoints Gems Cores, Separatyste and sopping corpus. Assisted by Chapoca Bahea, Ferganixd and Ozecuei Bombaoo.",
     "recordedAt": "2026-12-26T01:39:32.325Z"
+  },
+  {
+    "id": "ozecuei bombao|2026-12-24T18:17:02Z",
+    "type": "pvp",
+    "character": "Ozecuei Bombao",
+    "vocation": "Elder Druid",
+    "rank": "Leader",
+    "level": 1720,
+    "time": "2026-12-24T18:17:02Z",
+    "killers": [
+      "Dany Ellmagnifico",
+      "Magnifik Masvis",
+      "Magnifik Curanderodany",
+      "Fantasma Donamaria",
+      "Dejairzin",
+      "Soiji",
+      "Fabin Poderoso",
+      "Phcek",
+      "Magnifik Ekdany",
+      "Pune Errepebombinha",
+      "Magnifik Danyveiosair",
+      "Felix Hastalo Infierno",
+      "Retro Foso",
+      "Jeeh Darkness",
+      "Pune Bombaed",
+      "Magnifik Masflam",
+      "Geramoo",
+      "Bosspoints Gems Cores",
+      "Ozecuei Bombao"
+    ],
+    "reason": "Eliminated at Level 1720 by Dany Ellmagnifico, Magnifik Masvis, Magnifik Curanderodany, Fantasma Donamaria, Dejairzin, Soiji, Fabin Poderoso, Phcek, Magnifik Ekdany, Pune Errepebombinha, Magnifik Danyveiosair, Felix Hastalo Infierno, Retro Foso, Jeeh Darkness, Pune Bombaed, Magnifik Masflam, Geramoo, Bosspoints Gems Cores and Ozecuei Bombao. Assisted by Lii ne, Chapoca Bahea, Mathewziin and Ozecuei Bombaoo.",
+    "recordedAt": "2026-12-27T08:56:09.526Z"
   },
   {
     "id": "oquelibraland bomba|2026-12-24T18:07:31Z",
