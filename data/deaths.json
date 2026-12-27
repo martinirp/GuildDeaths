@@ -1,5 +1,75 @@
 [
   {
+    "id": "kefgar second|2026-12-27T01:34:05Z",
+    "type": "pve",
+    "character": "Kefgar Second",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 544,
+    "time": "2026-12-27T01:34:05Z",
+    "killers": [
+      "mean lost soul"
+    ],
+    "reason": "Died at Level 544 by mean lost soul.",
+    "recordedAt": "2026-12-27T02:18:53.609Z"
+  },
+  {
+    "id": "club'loka|2026-12-27T01:04:31Z",
+    "type": "pve",
+    "character": "Club'Loka",
+    "vocation": "Elite Knight",
+    "rank": "Member",
+    "level": 241,
+    "time": "2026-12-27T01:04:31Z",
+    "killers": [
+      "werehyaena"
+    ],
+    "reason": "Died at Level 241 by werehyaena.",
+    "recordedAt": "2026-12-27T02:16:20.029Z"
+  },
+  {
+    "id": "monza grind|2026-12-27T00:51:46Z",
+    "type": "pve",
+    "character": "Monza Grind",
+    "vocation": "Master Sorcerer",
+    "rank": "Member",
+    "level": 798,
+    "time": "2026-12-27T00:51:46Z",
+    "killers": [
+      "mega dragon"
+    ],
+    "reason": "Died at Level 798 by mega dragon.",
+    "recordedAt": "2026-12-27T02:20:48.543Z"
+  },
+  {
+    "id": "lukstark|2026-12-27T00:10:14Z",
+    "type": "pve",
+    "character": "Lukstark",
+    "vocation": "Elite Knight",
+    "rank": "Member",
+    "level": 1026,
+    "time": "2026-12-27T00:10:14Z",
+    "killers": [
+      "night harpy"
+    ],
+    "reason": "Died at Level 1026 by night harpy.",
+    "recordedAt": "2026-12-27T02:19:57.032Z"
+  },
+  {
+    "id": "frozono|2026-12-26T20:44:59Z",
+    "type": "pve",
+    "character": "Frozono",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 1042,
+    "time": "2026-12-26T20:44:59Z",
+    "killers": [
+      "oozing carcass"
+    ],
+    "reason": "Died at Level 1042 by oozing carcass.",
+    "recordedAt": "2026-12-27T02:17:49.521Z"
+  },
+  {
     "id": "club'loka|2026-12-26T20:23:13Z",
     "type": "pve",
     "character": "Club'Loka",
@@ -29,6 +99,28 @@
     "recordedAt": "2026-12-26T22:52:57.896Z"
   },
   {
+    "id": "paramaxxx fred|2026-12-26T18:22:57Z",
+    "type": "pvp",
+    "character": "Paramaxxx Fred",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 850,
+    "time": "2026-12-26T18:22:57Z",
+    "killers": [
+      "Dany Ellmagnifico",
+      "Dejairzin",
+      "Soiji",
+      "Fabin Poderoso",
+      "Phcek",
+      "Magnifik Ekdany",
+      "Pune Errepebombinha",
+      "Felix Hastalo Infierno",
+      "Jeeh Darkness"
+    ],
+    "reason": "Slain at Level 850 by Dany Ellmagnifico, Dejairzin, Soiji, Fabin Poderoso, Phcek, Magnifik Ekdany, Pune Errepebombinha, Felix Hastalo Infierno and Jeeh Darkness.",
+    "recordedAt": "2026-12-27T02:21:25.424Z"
+  },
+  {
     "id": "digo bombinha dominado|2026-12-26T18:22:30Z",
     "type": "pvp",
     "character": "Digo Bombinha Dominado",
@@ -49,6 +141,34 @@
     ],
     "reason": "Slain at Level 1188 by Dany Ellmagnifico, Dejairzin, Soiji, Fabin Poderoso, Phcek, Magnifik Ekdany, Pune Errepebombinha, Felix Hastalo Infierno and Jeeh Darkness.",
     "recordedAt": "2026-12-26T22:49:11.558Z"
+  },
+  {
+    "id": "guerrero sio|2026-12-26T16:41:52Z",
+    "type": "pve",
+    "character": "Guerrero Sio",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 819,
+    "time": "2026-12-26T16:41:52Z",
+    "killers": [
+      "squid warden"
+    ],
+    "reason": "Died at Level 819 by squid warden.",
+    "recordedAt": "2026-12-27T02:18:02.794Z"
+  },
+  {
+    "id": "ryokim voices|2026-12-26T16:26:02Z",
+    "type": "pve",
+    "character": "Ryokim Voices",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 324,
+    "time": "2026-12-26T16:26:02Z",
+    "killers": [
+      "gazer spectre"
+    ],
+    "reason": "Died at Level 324 by gazer spectre.",
+    "recordedAt": "2026-12-27T02:22:43.009Z"
   },
   {
     "id": "shev'sorcerer|2026-12-26T14:13:54Z",
@@ -1120,6 +1240,44 @@
     "recordedAt": "2026-12-26T14:46:48.159Z"
   },
   {
+    "id": "ozecuei bombinha|2026-12-26T13:19:39Z",
+    "type": "pvp",
+    "character": "Ozecuei Bombinha",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 1103,
+    "time": "2026-12-26T13:19:39Z",
+    "killers": [
+      "Mgnfiksupremo Liderdany",
+      "Fabin Poderoso",
+      "Magnifik Ekdany",
+      "Primo Rodzin",
+      "Tayzin Loveks Libertabrapune",
+      "Pulga Bombinha",
+      "Cotonas",
+      "Oblivionh",
+      "Boombeck",
+      "Tobinha aka Themonster",
+      "Mandatory vaccine mccreadyxx",
+      "Ivezz",
+      "Ozecuei Bombinha",
+      "Cardinot On",
+      "Jocker Kenovi",
+      "Draynees Millar",
+      "Star Paralyze",
+      "We ro",
+      "Claudineeeeeei",
+      "Gordoo Patrao",
+      "Elder Freyja",
+      "Don Buddz",
+      "Separatyste",
+      "Lemyth Warmachine",
+      "Furysz"
+    ],
+    "reason": "Annihilated at Level 1103 by Mgnfiksupremo Liderdany, Fabin Poderoso, Magnifik Ekdany, Primo Rodzin, Tayzin Loveks Libertabrapune, Pulga Bombinha, Cotonas, Oblivionh, Boombeck, Tobinha aka Themonster, Mandatory vaccine mccreadyxx, Ivezz, Ozecuei Bombinha, Cardinot On, Jocker Kenovi, Draynees Millar, Star Paralyze, We ro, Claudineeeeeei, Gordoo Patrao, Elder Freyja, Don Buddz, Separatyste, Lemyth Warmachine and Furysz.",
+    "recordedAt": "2026-12-27T02:21:03.106Z"
+  },
+  {
     "id": "nyes|2026-12-26T13:18:39Z",
     "type": "pvp",
     "character": "Nyes",
@@ -1820,6 +1978,21 @@
     ],
     "reason": "Died at Level 997 by bashmu.",
     "recordedAt": "2026-12-25T02:14:39.930Z"
+  },
+  {
+    "id": "ferganixd|2026-12-24T22:52:01Z",
+    "type": "pvp",
+    "character": "Ferganixd",
+    "vocation": "Master Sorcerer",
+    "rank": "Leader",
+    "level": 1349,
+    "time": "2026-12-24T22:52:01Z",
+    "killers": [
+      "Ferganixd",
+      "cobra assassin"
+    ],
+    "reason": "Killed at Level 1349 by Ferganixd and cobra assassin.",
+    "recordedAt": "2026-12-27T02:14:14.499Z"
   },
   {
     "id": "saen chai|2026-12-24T22:22:19Z",
@@ -4017,6 +4190,20 @@
     "recordedAt": "2026-12-23T10:59:28.526Z"
   },
   {
+    "id": "clubwinng|2026-12-23T00:46:57Z",
+    "type": "pve",
+    "character": "Clubwinng",
+    "vocation": "Elite Knight",
+    "rank": "Member",
+    "level": 1040,
+    "time": "2026-12-23T00:46:57Z",
+    "killers": [
+      "Gaz'haragoth"
+    ],
+    "reason": "Died at Level 1040 by Gaz'haragoth.",
+    "recordedAt": "2026-12-27T02:16:19.936Z"
+  },
+  {
     "id": "ceech chong arwenn|2026-12-23T00:44:08Z",
     "type": "pve",
     "character": "Ceech Chong Arwenn",
@@ -6057,6 +6244,63 @@
     ],
     "reason": "Annihilated at Level 792 by Low Macabro, Oblivionh, Gbe Essi Klusejro, Habib Tnte, Le hib, Praguinha Lady Mdtank, Lycanmare, Gota Contra Golpistas, Mandatory Namechangeiiee, Mikaaza Warlord Ruzad, Rubini Politico, Terrour Ziggy, Eoutras Parada, Sorc Garrafinha, Dala Iror, Bubu Ue, Shevame Bela, Sargor Arirosh, Sapecasd, Diabel Bez Litosci, Gordoo Patrao, Dizkovery, Don Buddz, Fantasma Bomba Quatro and Lemyth Warmachine. Assisted by Ruthlesspedzel, Rabix Aloni, Loro Kamado and We ro.",
     "recordedAt": "2026-12-22T23:48:28.733Z"
+  },
+  {
+    "id": "clubwinng|2026-12-22T18:10:44Z",
+    "type": "pvp",
+    "character": "Clubwinng",
+    "vocation": "Elite Knight",
+    "rank": "Member",
+    "level": 1040,
+    "time": "2026-12-22T18:10:44Z",
+    "killers": [
+      "Primo Rodzin",
+      "Sassazim",
+      "Escadinha Sobe Ek",
+      "Low Macabro",
+      "Ruthlesspedzel",
+      "Jonakz",
+      "Oblivionh",
+      "Romanks",
+      "Habib Tnte",
+      "Mandatory vaccine mccreadyxx",
+      "Prefeito Billionaire",
+      "Le hib",
+      "Eduarzeraahh Renegado",
+      "Oblivionbo",
+      "Rabix Aloni",
+      "Darconyn",
+      "Lycanmare",
+      "Gota Contra Golpistas",
+      "Mandatory Namechangeiiee",
+      "Mikaaza Warlord Ruzad",
+      "Lebranco James",
+      "Rubini Politico",
+      "Terrour Ziggy",
+      "Eoutras Parada",
+      "Praguinha Jeeh Bombnove",
+      "Sorc Garrafinha",
+      "Ahito Druid",
+      "Dala Iror",
+      "Neo of Hell",
+      "Draynees Millar",
+      "Loro Kamado",
+      "Sargor Arirosh",
+      "Sapecasd",
+      "Diabel Bez Litosci",
+      "Gordoo Patrao",
+      "Dieguin Maroto",
+      "Popin Ed",
+      "Don Buddz",
+      "Liebee",
+      "Kazane Hiyori",
+      "Fantasma Trutado Menozincoe",
+      "Fantasma Bomba Quatro",
+      "Fantasma Bomba cinco",
+      "Lemyth Warmachine"
+    ],
+    "reason": "Annihilated at Level 1040 by Primo Rodzin, Sassazim, Escadinha Sobe Ek, Low Macabro, Ruthlesspedzel, Jonakz, Oblivionh, Romanks, Habib Tnte, Mandatory vaccine mccreadyxx, Prefeito Billionaire, Le hib, Eduarzeraahh Renegado, Oblivionbo, Rabix Aloni, Darconyn, Lycanmare, Gota Contra Golpistas, Mandatory Namechangeiiee, Mikaaza Warlord Ruzad, Lebranco James, Rubini Politico, Terrour Ziggy, Eoutras Parada, Praguinha Jeeh Bombnove, Sorc Garrafinha, Ahito Druid, Dala Iror, Neo of Hell, Draynees Millar, Loro Kamado, Sargor Arirosh, Sapecasd, Diabel Bez Litosci, Gordoo Patrao, Dieguin Maroto, Popin Ed, Don Buddz, Liebee, Kazane Hiyori, Fantasma Trutado Menozincoe, Fantasma Bomba Quatro, Fantasma Bomba cinco and Lemyth Warmachine. Assisted by Leozim Indestrutivel, Gbe Essi Klusejro, Boombeck, Emilio Fullchartlover, Society Man Dustin, Mkee Reddington, Garpin Commander, We ro, Kiyo Galhego kikiki, Carloseduardo, Silantex and Fausto The Monk.",
+    "recordedAt": "2026-12-27T02:16:19.936Z"
   },
   {
     "id": "dwork|2026-12-22T18:10:33Z",
