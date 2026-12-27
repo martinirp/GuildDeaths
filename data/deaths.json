@@ -1,5 +1,33 @@
 [
   {
+    "id": "bysen tretaon|2026-12-27T13:21:41Z",
+    "type": "pve",
+    "character": "Bysen Tretaon",
+    "vocation": "Royal Paladin",
+    "rank": "Member",
+    "level": 1055,
+    "time": "2026-12-27T13:21:41Z",
+    "killers": [
+      "moonsilver custodian"
+    ],
+    "reason": "Died at Level 1055 by moonsilver custodian.",
+    "recordedAt": "2026-12-27T15:54:01.650Z"
+  },
+  {
+    "id": "dyanichi|2026-12-27T12:57:20Z",
+    "type": "pve",
+    "character": "Dyanichi",
+    "vocation": "Elite Knight",
+    "rank": "Member",
+    "level": 1296,
+    "time": "2026-12-27T12:57:20Z",
+    "killers": [
+      "branchy crawler"
+    ],
+    "reason": "Died at Level 1296 by branchy crawler.",
+    "recordedAt": "2026-12-27T15:55:31.329Z"
+  },
+  {
     "id": "hanzu zen in|2026-12-27T08:00:52Z",
     "type": "pve",
     "character": "Hanzu Zen in",
@@ -12,6 +40,20 @@
     ],
     "reason": "Died at Level 949 by orclops bloodbreaker.",
     "recordedAt": "2026-12-27T08:59:09.864Z"
+  },
+  {
+    "id": "manuzerah foradesi|2026-12-27T05:35:06Z",
+    "type": "pve",
+    "character": "Manuzerah Foradesi",
+    "vocation": "Master Sorcerer",
+    "rank": "Member",
+    "level": 444,
+    "time": "2026-12-27T05:35:06Z",
+    "killers": [
+      "sineater inferniarch"
+    ],
+    "reason": "Died at Level 444 by sineater inferniarch.",
+    "recordedAt": "2026-12-27T15:59:31.254Z"
   },
   {
     "id": "taoki|2026-12-27T05:14:58Z",
@@ -54,6 +96,20 @@
     ],
     "reason": "Died at Level 429 by flimsy lost soul.",
     "recordedAt": "2026-12-27T08:56:59.035Z"
+  },
+  {
+    "id": "xandao tank|2026-12-27T04:35:13Z",
+    "type": "pve",
+    "character": "Xandao Tank",
+    "vocation": "Elite Knight",
+    "rank": "Member",
+    "level": 494,
+    "time": "2026-12-27T04:35:13Z",
+    "killers": [
+      "broodrider inferniarch"
+    ],
+    "reason": "Died at Level 494 by broodrider inferniarch.",
+    "recordedAt": "2026-12-27T16:06:34.793Z"
   },
   {
     "id": "etinhozerah|2026-12-27T03:56:55Z",
@@ -169,6 +225,20 @@
     "recordedAt": "2026-12-26T22:52:57.896Z"
   },
   {
+    "id": "manuzerah foradesi|2026-12-26T19:23:44Z",
+    "type": "pve",
+    "character": "Manuzerah Foradesi",
+    "vocation": "Master Sorcerer",
+    "rank": "Member",
+    "level": 439,
+    "time": "2026-12-26T19:23:44Z",
+    "killers": [
+      "young goanna"
+    ],
+    "reason": "Died at Level 439 by young goanna.",
+    "recordedAt": "2026-12-27T15:59:31.254Z"
+  },
+  {
     "id": "paramaxxx fred|2026-12-26T18:22:57Z",
     "type": "pvp",
     "character": "Paramaxxx Fred",
@@ -211,6 +281,21 @@
     ],
     "reason": "Slain at Level 1188 by Dany Ellmagnifico, Dejairzin, Soiji, Fabin Poderoso, Phcek, Magnifik Ekdany, Pune Errepebombinha, Felix Hastalo Infierno and Jeeh Darkness.",
     "recordedAt": "2026-12-26T22:49:11.558Z"
+  },
+  {
+    "id": "maxalgina|2026-12-26T17:21:43Z",
+    "type": "pvp",
+    "character": "Maxalgina",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 210,
+    "time": "2026-12-26T17:21:43Z",
+    "killers": [
+      "Maxalgina",
+      "arachnophobica"
+    ],
+    "reason": "Killed at Level 210 by Maxalgina and arachnophobica. Assisted by Bluubiix.",
+    "recordedAt": "2026-12-27T15:59:32.054Z"
   },
   {
     "id": "guerrero sio|2026-12-26T16:41:52Z",
