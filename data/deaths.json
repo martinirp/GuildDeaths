@@ -1,5 +1,48 @@
 [
   {
+    "id": "juvizer torn|2026-12-29T22:06:10Z",
+    "type": "pve",
+    "character": "Juvizer Torn",
+    "vocation": "Master Sorcerer",
+    "rank": "Member",
+    "level": 299,
+    "time": "2026-12-29T22:06:10Z",
+    "killers": [
+      "crusader"
+    ],
+    "reason": "Died at Level 299 by crusader.",
+    "recordedAt": "2026-12-29T22:32:58.598Z"
+  },
+  {
+    "id": "noxiuz|2026-12-29T20:59:05Z",
+    "type": "pve",
+    "character": "Noxiuz",
+    "vocation": "Royal Paladin",
+    "rank": "Member",
+    "level": 627,
+    "time": "2026-12-29T20:59:05Z",
+    "killers": [
+      "burning book"
+    ],
+    "reason": "Died at Level 627 by burning book.",
+    "recordedAt": "2026-12-29T22:36:08.304Z"
+  },
+  {
+    "id": "herbert implacavel|2026-12-29T18:43:52Z",
+    "type": "pvp",
+    "character": "Herbert Implacavel",
+    "vocation": "Royal Paladin",
+    "rank": "Member",
+    "level": 1375,
+    "time": "2026-12-29T18:43:52Z",
+    "killers": [
+      "Herbert Implacavel",
+      "Bakragore"
+    ],
+    "reason": "Killed at Level 1375 by Herbert Implacavel and Bakragore.",
+    "recordedAt": "2026-12-29T22:32:20.606Z"
+  },
+  {
     "id": "chapoca veiote novo|2026-12-29T15:38:37Z",
     "type": "pvp",
     "character": "Chapoca Veiote Novo",
@@ -37,6 +80,20 @@
     "recordedAt": "2026-12-29T16:44:37.698Z"
   },
   {
+    "id": "dertser|2026-12-29T14:29:18Z",
+    "type": "pve",
+    "character": "Dertser",
+    "vocation": "Elite Knight",
+    "rank": "Member",
+    "level": 630,
+    "time": "2026-12-29T14:29:18Z",
+    "killers": [
+      "fury"
+    ],
+    "reason": "Died at Level 630 by fury.",
+    "recordedAt": "2026-12-29T22:29:38.797Z"
+  },
+  {
     "id": "rotesgamer|2026-12-29T14:14:26Z",
     "type": "pve",
     "character": "Rotesgamer",
@@ -51,6 +108,20 @@
     "recordedAt": "2026-12-29T16:51:41.174Z"
   },
   {
+    "id": "voidlox|2026-12-29T14:09:27Z",
+    "type": "pve",
+    "character": "Voidlox",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 468,
+    "time": "2026-12-29T14:09:27Z",
+    "killers": [
+      "Lord Azaram"
+    ],
+    "reason": "Died at Level 468 by Lord Azaram.",
+    "recordedAt": "2026-12-29T22:41:09.305Z"
+  },
+  {
     "id": "paulo kiloucura|2026-12-29T13:55:48Z",
     "type": "pve",
     "character": "Paulo Kiloucura",
@@ -63,6 +134,34 @@
     ],
     "reason": "Died at Level 1397 by rotten golem.",
     "recordedAt": "2026-12-29T16:50:25.176Z"
+  },
+  {
+    "id": "kovarik|2026-12-29T13:00:24Z",
+    "type": "pve",
+    "character": "Kovarik",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 1072,
+    "time": "2026-12-29T13:00:24Z",
+    "killers": [
+      "Maior Domus"
+    ],
+    "reason": "Died at Level 1072 by Maior Domus.",
+    "recordedAt": "2026-12-29T22:33:36.538Z"
+  },
+  {
+    "id": "yame thorim|2026-12-29T12:50:32Z",
+    "type": "pve",
+    "character": "Yame Thorim",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 373,
+    "time": "2026-12-29T12:50:32Z",
+    "killers": [
+      "girtablilu warrior"
+    ],
+    "reason": "Died at Level 373 by girtablilu warrior.",
+    "recordedAt": "2026-12-29T22:41:22.471Z"
   },
   {
     "id": "mago batedeira|2026-12-29T12:11:40Z",
@@ -366,6 +465,23 @@
     ],
     "reason": "Slain at Level 298 by Gordaozovisk, Matheus Zerogolpe Meta, Chumaquer, Sorry me, What Doing, Shevame Bela and Bidek Phantom.",
     "recordedAt": "2026-12-29T16:47:37.178Z"
+  },
+  {
+    "id": "cositalinda|2026-12-28T21:01:22Z",
+    "type": "pvp",
+    "character": "Cositalinda",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 108,
+    "time": "2026-12-28T21:01:22Z",
+    "killers": [
+      "Gordaozovisk",
+      "Chumaquer",
+      "Sorry me",
+      "Bidek Phantom"
+    ],
+    "reason": "Killed at Level 108 by Gordaozovisk, Chumaquer, Sorry me and Bidek Phantom.",
+    "recordedAt": "2026-12-29T22:29:26.057Z"
   },
   {
     "id": "sangreal cuneo|2026-12-28T21:00:39Z",
@@ -801,6 +917,21 @@
     "recordedAt": "2026-12-29T08:23:27.317Z"
   },
   {
+    "id": "cositalinda|2026-12-28T20:54:52Z",
+    "type": "pvp",
+    "character": "Cositalinda",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 109,
+    "time": "2026-12-28T20:54:52Z",
+    "killers": [
+      "Paulinsz Quelibra",
+      "Kavast"
+    ],
+    "reason": "Killed at Level 109 by Paulinsz Quelibra and Kavast.",
+    "recordedAt": "2026-12-29T22:29:26.057Z"
+  },
+  {
     "id": "tata nightmare|2026-12-28T20:54:39Z",
     "type": "pvp",
     "character": "Tata Nightmare",
@@ -1012,6 +1143,22 @@
     ],
     "reason": "Killed at Level 164 by Kavast. Assisted by Magik Vikernes, Guimba Bombinha and Mad ev.",
     "recordedAt": "2026-12-29T08:24:08.265Z"
+  },
+  {
+    "id": "cositalinda|2026-12-28T20:53:28Z",
+    "type": "pvp",
+    "character": "Cositalinda",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 109,
+    "time": "2026-12-28T20:53:28Z",
+    "killers": [
+      "Duas horas",
+      "Magik Vikernes",
+      "Kavast"
+    ],
+    "reason": "Killed at Level 109 by Duas horas, Magik Vikernes and Kavast.",
+    "recordedAt": "2026-12-29T22:29:26.057Z"
   },
   {
     "id": "ocuei poderosodez|2026-12-28T20:53:01Z",
@@ -1237,6 +1384,31 @@
     "recordedAt": "2026-12-29T08:21:32.016Z"
   },
   {
+    "id": "cositalinda|2026-12-28T20:51:56Z",
+    "type": "pvp",
+    "character": "Cositalinda",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 109,
+    "time": "2026-12-28T20:51:56Z",
+    "killers": [
+      "Duas horas",
+      "Gezafoko Foko",
+      "Czeestochowa Brzeeczeok",
+      "Dudinha Naogostodeopen",
+      "Mucureba",
+      "Magik Vikernes",
+      "Natur Paralyzer",
+      "Mikel Splinter",
+      "Kavast",
+      "Ruuua Seiis",
+      "Pedrox Waltank",
+      "Gary Munkeiko"
+    ],
+    "reason": "Crushed at Level 109 by Duas horas, Gezafoko Foko, Czeestochowa Brzeeczeok, Dudinha Naogostodeopen, Mucureba, Magik Vikernes, Natur Paralyzer, Mikel Splinter, Kavast, Ruuua Seiis, Pedrox Waltank and Gary Munkeiko. Assisted by Mito Mitologico and Guimba Bombinha.",
+    "recordedAt": "2026-12-29T22:29:26.057Z"
+  },
+  {
     "id": "kurttt|2026-12-28T20:51:48Z",
     "type": "pvp",
     "character": "Kurttt",
@@ -1395,6 +1567,30 @@
     ],
     "reason": "Crushed at Level 344 by Duas horas, Gezafoko Foko, Paulinsz Quelibra, Czeestochowa Brzeeczeok, Mucureba, Natur Paralyzer, Kavast, Ruuua Seiis, Pedrox Waltank and Gary Munkeiko. Assisted by Mito Mitologico, Digo Bombinha Dominado and Ocuei Poderosodez.",
     "recordedAt": "2026-12-29T08:19:24.539Z"
+  },
+  {
+    "id": "cositalinda|2026-12-28T20:50:28Z",
+    "type": "pvp",
+    "character": "Cositalinda",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 109,
+    "time": "2026-12-28T20:50:28Z",
+    "killers": [
+      "Duas horas",
+      "Gezafoko Foko",
+      "Paulinsz Quelibra",
+      "Czeestochowa Brzeeczeok",
+      "Mucureba",
+      "Natur Paralyzer",
+      "Mikel Splinter",
+      "Kavast",
+      "Ruuua Seiis",
+      "Pedrox Waltank",
+      "Gary Munkeiko"
+    ],
+    "reason": "Crushed at Level 109 by Duas horas, Gezafoko Foko, Paulinsz Quelibra, Czeestochowa Brzeeczeok, Mucureba, Natur Paralyzer, Mikel Splinter, Kavast, Ruuua Seiis, Pedrox Waltank and Gary Munkeiko. Assisted by Mito Mitologico.",
+    "recordedAt": "2026-12-29T22:29:26.057Z"
   },
   {
     "id": "tortoise zica|2026-12-28T20:50:10Z",
