@@ -1,5 +1,134 @@
 [
   {
+    "id": "galletitas frac|2026-12-29T05:30:58Z",
+    "type": "pve",
+    "character": "Galletitas Frac",
+    "vocation": "Royal Paladin",
+    "rank": "Member",
+    "level": 175,
+    "time": "2026-12-29T05:30:58Z",
+    "killers": [
+      "demon"
+    ],
+    "reason": "Died at Level 175 by demon.",
+    "recordedAt": "2026-12-29T08:22:10.040Z"
+  },
+  {
+    "id": "ocuei poderosodez|2026-12-29T04:46:17Z",
+    "type": "pvp",
+    "character": "Ocuei Poderosodez",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 609,
+    "time": "2026-12-29T04:46:17Z",
+    "killers": [
+      "Roberterah",
+      "choking fear"
+    ],
+    "reason": "Killed at Level 609 by Roberterah and choking fear.",
+    "recordedAt": "2026-12-29T08:24:22.459Z"
+  },
+  {
+    "id": "hintz bombinha|2026-12-29T04:45:38Z",
+    "type": "pvp",
+    "character": "Hintz Bombinha",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 540,
+    "time": "2026-12-29T04:45:38Z",
+    "killers": [
+      "Rektby Emiehssi",
+      "choking fear"
+    ],
+    "reason": "Killed at Level 540 by Rektby Emiehssi and choking fear.",
+    "recordedAt": "2026-12-29T08:22:36.089Z"
+  },
+  {
+    "id": "grita fella|2026-12-29T04:00:58Z",
+    "type": "pvp",
+    "character": "Grita Fella",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 153,
+    "time": "2026-12-29T04:00:58Z",
+    "killers": [
+      "Iwn"
+    ],
+    "reason": "Killed at Level 153 by Iwn. Assisted by Ourobra Bomba Um and Riseek Eternal.",
+    "recordedAt": "2026-12-29T08:22:22.868Z"
+  },
+  {
+    "id": "loja de doces|2026-12-29T03:56:03Z",
+    "type": "pvp",
+    "character": "Loja de Doces",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 85,
+    "time": "2026-12-29T03:56:03Z",
+    "killers": [
+      "Rektby Emiehssi",
+      "Iwn"
+    ],
+    "reason": "Killed at Level 85 by Rektby Emiehssi and Iwn. Assisted by Wallace Nuncalutei, Ourobra Bomba Um, Mortificare, Riseek Eternal, Wars Flamus and Zaniepokojony.",
+    "recordedAt": "2026-12-29T08:23:40.587Z"
+  },
+  {
+    "id": "lubbe tecura|2026-12-29T03:51:32Z",
+    "type": "pvp",
+    "character": "Lubbe Tecura",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 59,
+    "time": "2026-12-29T03:51:32Z",
+    "killers": [
+      "Iwn"
+    ],
+    "reason": "Killed at Level 59 by Iwn.",
+    "recordedAt": "2026-12-29T08:23:40.987Z"
+  },
+  {
+    "id": "attityd|2026-12-29T02:24:56Z",
+    "type": "pve",
+    "character": "Attityd",
+    "vocation": "Elite Knight",
+    "rank": "Member",
+    "level": 420,
+    "time": "2026-12-29T02:24:56Z",
+    "killers": [
+      "skeleton elite warrior"
+    ],
+    "reason": "Died at Level 420 by skeleton elite warrior.",
+    "recordedAt": "2026-12-29T08:19:36.926Z"
+  },
+  {
+    "id": "taoki|2026-12-29T01:18:20Z",
+    "type": "pve",
+    "character": "Taoki",
+    "vocation": "Royal Paladin",
+    "rank": "Member",
+    "level": 220,
+    "time": "2026-12-29T01:18:20Z",
+    "killers": [
+      "trap"
+    ],
+    "reason": "Died at Level 220 by a trap.",
+    "recordedAt": "2026-12-29T08:26:06.754Z"
+  },
+  {
+    "id": "praguinha bysen bombinha|2026-12-29T01:09:18Z",
+    "type": "pve",
+    "character": "Praguinha Bysen Bombinha",
+    "vocation": "Elite Knight",
+    "rank": "Member",
+    "level": 700,
+    "time": "2026-12-29T01:09:18Z",
+    "killers": [
+      "breach brood"
+    ],
+    "reason": "Died at Level 700 by breach brood.",
+    "recordedAt": "2026-12-29T08:24:49.191Z"
+  },
+  {
     "id": "etinhozerah|2026-12-29T00:55:04Z",
     "type": "pve",
     "character": "Etinhozerah",
@@ -42,6 +171,20 @@
     "recordedAt": "2026-12-29T01:07:32.622Z"
   },
   {
+    "id": "praguinha bysen bombinha|2026-12-28T23:40:19Z",
+    "type": "pve",
+    "character": "Praguinha Bysen Bombinha",
+    "vocation": "Elite Knight",
+    "rank": "Member",
+    "level": 701,
+    "time": "2026-12-28T23:40:19Z",
+    "killers": [
+      "silencer"
+    ],
+    "reason": "Died at Level 701 by silencer.",
+    "recordedAt": "2026-12-29T08:24:49.191Z"
+  },
+  {
     "id": "ceech chong arwenn|2026-12-28T23:33:47Z",
     "type": "pvp",
     "character": "Ceech Chong Arwenn",
@@ -54,6 +197,69 @@
     ],
     "reason": "Killed at Level 245 by Boladao spider.",
     "recordedAt": "2026-12-29T01:06:53.428Z"
+  },
+  {
+    "id": "lupin halan|2026-12-28T22:43:32Z",
+    "type": "pve",
+    "character": "Lupin Halan",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 382,
+    "time": "2026-12-28T22:43:32Z",
+    "killers": [
+      "crazed summer rearguard"
+    ],
+    "reason": "Died at Level 382 by crazed summer rearguard.",
+    "recordedAt": "2026-12-29T08:23:41.391Z"
+  },
+  {
+    "id": "valdano fall out|2026-12-28T22:38:43Z",
+    "type": "pve",
+    "character": "Valdano Fall out",
+    "vocation": "Exalted Monk",
+    "rank": "Member",
+    "level": 715,
+    "time": "2026-12-28T22:38:43Z",
+    "killers": [
+      "greed elemental"
+    ],
+    "reason": "Died at Level 715 by greed elemental.",
+    "recordedAt": "2026-12-29T08:26:20.748Z"
+  },
+  {
+    "id": "mullekotty|2026-12-28T21:00:38Z",
+    "type": "pvp",
+    "character": "Mullekotty",
+    "vocation": "Royal Paladin",
+    "rank": "Member",
+    "level": 716,
+    "time": "2026-12-28T21:00:38Z",
+    "killers": [
+      "Phcek",
+      "Cronic Fechadocom Dejair",
+      "Anjozzin Insano",
+      "Gezafoko Geza Gezafoko",
+      "Giovannexx Edbomb",
+      "Bakaj Lando",
+      "Raijin Obscuro",
+      "Sorry me",
+      "Mandatory vaccine mccreadyxx",
+      "Weslotty Kamikaze",
+      "Magnifik Clau Clau",
+      "Eoutras Parada",
+      "Ferobra Bombasso",
+      "The Major Bomba",
+      "Gabs Entediado",
+      "Nodokzao Supreme",
+      "Draynees Millar",
+      "Hyoriinmaruu",
+      "Ciskinhoo",
+      "Star Paralyze",
+      "Gordoo Patrao",
+      "Ardeth Bey"
+    ],
+    "reason": "Annihilated at Level 716 by Phcek, Cronic Fechadocom Dejair, Anjozzin Insano, Gezafoko Geza Gezafoko, Giovannexx Edbomb, Bakaj Lando, Raijin Obscuro, Sorry me, Mandatory vaccine mccreadyxx, Weslotty Kamikaze, Magnifik Clau Clau, Eoutras Parada, Ferobra Bombasso, The Major Bomba, Gabs Entediado, Nodokzao Supreme, Draynees Millar, Hyoriinmaruu, Ciskinhoo, Star Paralyze, Gordoo Patrao and Ardeth Bey. Assisted by Previato Balaboa.",
+    "recordedAt": "2026-12-29T08:24:09.154Z"
   },
   {
     "id": "mad ev|2026-12-28T21:00:35Z",
@@ -161,6 +367,28 @@
     "recordedAt": "2026-12-29T01:09:40.323Z"
   },
   {
+    "id": "errrow|2026-12-28T20:59:51Z",
+    "type": "pvp",
+    "character": "Errrow",
+    "vocation": "Royal Paladin",
+    "rank": "Member",
+    "level": 157,
+    "time": "2026-12-28T20:59:51Z",
+    "killers": [
+      "Cronic Fechadocom Dejair",
+      "Quelivrinho",
+      "Travis Fullfield",
+      "Gezafoko Geza Gezafoko",
+      "Miguel Patrao Ed",
+      "Eoutras Parada",
+      "The Major Bomba",
+      "Gabs Entediado",
+      "Draynees Millar"
+    ],
+    "reason": "Slain at Level 157 by Cronic Fechadocom Dejair, Quelivrinho, Travis Fullfield, Gezafoko Geza Gezafoko, Miguel Patrao Ed, Eoutras Parada, The Major Bomba, Gabs Entediado and Draynees Millar. Assisted by Jeff da Massa.",
+    "recordedAt": "2026-12-29T08:21:32.087Z"
+  },
+  {
     "id": "guimba bombinha|2026-12-28T20:59:45Z",
     "type": "pvp",
     "character": "Guimba Bombinha",
@@ -212,6 +440,21 @@
     ],
     "reason": "Slain at Level 193 by Cronic Fechadocom Dejair, Gezafoko Geza Gezafoko, Eduarzeraahh Renegado, Eoutras Parada, Gabs Entediado, Draynees Millar and Derkmo.",
     "recordedAt": "2026-12-29T01:16:28.853Z"
+  },
+  {
+    "id": "superstar curujaa|2026-12-28T20:59:20Z",
+    "type": "pvp",
+    "character": "Superstar Curujaa",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 261,
+    "time": "2026-12-28T20:59:20Z",
+    "killers": [
+      "Nodokzao Supreme",
+      "Ciskinhoo"
+    ],
+    "reason": "Killed at Level 261 by Nodokzao Supreme and Ciskinhoo. Assisted by Hero Weikath.",
+    "recordedAt": "2026-12-29T08:25:54.050Z"
   },
   {
     "id": "quelibra bombinha|2026-12-28T20:57:41Z",
@@ -267,6 +510,21 @@
     "recordedAt": "2026-12-29T01:13:39.832Z"
   },
   {
+    "id": "mito mitologico|2026-12-28T20:55:27Z",
+    "type": "pvp",
+    "character": "Mito Mitologico",
+    "vocation": "Master Sorcerer",
+    "rank": "Member",
+    "level": 164,
+    "time": "2026-12-28T20:55:27Z",
+    "killers": [
+      "Paulinsz Quelibra",
+      "Kavast"
+    ],
+    "reason": "Killed at Level 164 by Paulinsz Quelibra and Kavast.",
+    "recordedAt": "2026-12-29T08:24:08.265Z"
+  },
+  {
     "id": "tata nightmare|2026-12-28T20:55:21Z",
     "type": "pvp",
     "character": "Tata Nightmare",
@@ -282,6 +540,36 @@
     "recordedAt": "2026-12-29T01:16:28.853Z"
   },
   {
+    "id": "errrow|2026-12-28T20:55:05Z",
+    "type": "pvp",
+    "character": "Errrow",
+    "vocation": "Royal Paladin",
+    "rank": "Member",
+    "level": 158,
+    "time": "2026-12-28T20:55:05Z",
+    "killers": [
+      "Paulinsz Quelibra",
+      "Kavast"
+    ],
+    "reason": "Killed at Level 158 by Paulinsz Quelibra and Kavast. Assisted by Onix Sagna and Lbomb Ocexandebra Two.",
+    "recordedAt": "2026-12-29T08:21:32.087Z"
+  },
+  {
+    "id": "lbomb ocexandebra two|2026-12-28T20:55:05Z",
+    "type": "pvp",
+    "character": "Lbomb Ocexandebra Two",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 561,
+    "time": "2026-12-28T20:55:05Z",
+    "killers": [
+      "Paulinsz Quelibra",
+      "Kavast"
+    ],
+    "reason": "Killed at Level 561 by Paulinsz Quelibra and Kavast. Assisted by Aprendiz de Alquimiista.",
+    "recordedAt": "2026-12-29T08:23:27.844Z"
+  },
+  {
     "id": "shondemu|2026-12-28T20:55:04Z",
     "type": "pvp",
     "character": "Shondemu",
@@ -295,6 +583,37 @@
     ],
     "reason": "Killed at Level 308 by Paulinsz Quelibra and Kavast. Assisted by Errrow, Lbomb Ocexandebra Two and Aprendiz de Alquimiista.",
     "recordedAt": "2026-12-29T01:15:26.801Z"
+  },
+  {
+    "id": "aprendiz de alquimiista|2026-12-28T20:54:58Z",
+    "type": "pvp",
+    "character": "Aprendiz de Alquimiista",
+    "vocation": "Master Sorcerer",
+    "rank": "Member",
+    "level": 344,
+    "time": "2026-12-28T20:54:58Z",
+    "killers": [
+      "Paulinsz Quelibra",
+      "Kavast"
+    ],
+    "reason": "Killed at Level 344 by Paulinsz Quelibra and Kavast. Assisted by Lbomb Ocexandebra Two.",
+    "recordedAt": "2026-12-29T08:19:24.538Z"
+  },
+  {
+    "id": "kurttt|2026-12-28T20:54:54Z",
+    "type": "pvp",
+    "character": "Kurttt",
+    "vocation": "Master Sorcerer",
+    "rank": "Member",
+    "level": 639,
+    "time": "2026-12-28T20:54:54Z",
+    "killers": [
+      "Paulinsz Quelibra",
+      "Czeestochowa Brzeeczeok",
+      "Kavast"
+    ],
+    "reason": "Killed at Level 639 by Paulinsz Quelibra, Czeestochowa Brzeeczeok and Kavast. Assisted by Jeff da Massa, Onix Sagna, Digo Bombinha Dominado, Guimba Bombinha and Mad ev.",
+    "recordedAt": "2026-12-29T08:23:27.317Z"
   },
   {
     "id": "tata nightmare|2026-12-28T20:54:39Z",
@@ -341,6 +660,35 @@
     "recordedAt": "2026-12-29T01:09:40.323Z"
   },
   {
+    "id": "comandante fury|2026-12-28T20:54:32Z",
+    "type": "pvp",
+    "character": "Comandante Fury",
+    "vocation": "Royal Paladin",
+    "rank": "Member",
+    "level": 579,
+    "time": "2026-12-28T20:54:32Z",
+    "killers": [
+      "Czeestochowa Brzeeczeok",
+      "Kavast"
+    ],
+    "reason": "Killed at Level 579 by Czeestochowa Brzeeczeok and Kavast. Assisted by Onix Sagna, Hintz Bombinha, Digo Bombinha Dominado and Tata Nightmare.",
+    "recordedAt": "2026-12-29T08:20:40.693Z"
+  },
+  {
+    "id": "snuffly envy|2026-12-28T20:54:13Z",
+    "type": "pvp",
+    "character": "Snuffly Envy",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 343,
+    "time": "2026-12-28T20:54:13Z",
+    "killers": [
+      "Kavast"
+    ],
+    "reason": "Killed at Level 343 by Kavast. Assisted by Onix Sagna, Hintz Bombinha and Comandante Fury.",
+    "recordedAt": "2026-12-29T08:25:41.038Z"
+  },
+  {
     "id": "tata nightmare|2026-12-28T20:54:01Z",
     "type": "pvp",
     "character": "Tata Nightmare",
@@ -374,6 +722,24 @@
     ],
     "reason": "Slain at Level 308 by Quelibradinho, Dudinha Naogostodeopen, Magik Vikernes, Kavast and Ii vy. Assisted by Digo Bombinha Dominado, Tata Nightmare and Mad ev.",
     "recordedAt": "2026-12-29T01:15:26.801Z"
+  },
+  {
+    "id": "aprendiz de alquimiista|2026-12-28T20:53:50Z",
+    "type": "pvp",
+    "character": "Aprendiz de Alquimiista",
+    "vocation": "Master Sorcerer",
+    "rank": "Member",
+    "level": 344,
+    "time": "2026-12-28T20:53:50Z",
+    "killers": [
+      "Quelibradinho",
+      "Dudinha Naogostodeopen",
+      "Magik Vikernes",
+      "Kavast",
+      "Ii vy"
+    ],
+    "reason": "Slain at Level 344 by Quelibradinho, Dudinha Naogostodeopen, Magik Vikernes, Kavast and Ii vy. Assisted by Kurttt.",
+    "recordedAt": "2026-12-29T08:19:24.539Z"
   },
   {
     "id": "onix sagna|2026-12-28T20:53:39Z",
@@ -417,6 +783,75 @@
     "recordedAt": "2026-12-29T01:09:01.273Z"
   },
   {
+    "id": "lbomb ocexandebra two|2026-12-28T20:53:36Z",
+    "type": "pvp",
+    "character": "Lbomb Ocexandebra Two",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 561,
+    "time": "2026-12-28T20:53:36Z",
+    "killers": [
+      "Duas horas",
+      "Quelibradinho",
+      "Czeestochowa Brzeeczeok",
+      "Dudinha Naogostodeopen",
+      "Magik Vikernes",
+      "Kavast",
+      "Ii vy"
+    ],
+    "reason": "Slain at Level 561 by Duas horas, Quelibradinho, Czeestochowa Brzeeczeok, Dudinha Naogostodeopen, Magik Vikernes, Kavast and Ii vy. Assisted by Mito Mitologico, Digo Bombinha Dominado, Guimba Bombinha and Mad ev.",
+    "recordedAt": "2026-12-29T08:23:27.844Z"
+  },
+  {
+    "id": "errrow|2026-12-28T20:53:35Z",
+    "type": "pvp",
+    "character": "Errrow",
+    "vocation": "Royal Paladin",
+    "rank": "Member",
+    "level": 26,
+    "time": "2026-12-28T20:53:35Z",
+    "killers": [],
+    "reason": "Assisted by Quelibradinho, Dudinha Naogostodeopen, Magik Vikernes, Digo Bombinha Dominado, Guimba Bombinha, Lbomb Ocexandebra Two, Ii vy and Mad ev.",
+    "recordedAt": "2026-12-29T08:21:32.087Z"
+  },
+  {
+    "id": "mito mitologico|2026-12-28T20:53:34Z",
+    "type": "pvp",
+    "character": "Mito Mitologico",
+    "vocation": "Master Sorcerer",
+    "rank": "Member",
+    "level": 164,
+    "time": "2026-12-28T20:53:34Z",
+    "killers": [
+      "Kavast"
+    ],
+    "reason": "Killed at Level 164 by Kavast. Assisted by Magik Vikernes, Guimba Bombinha and Mad ev.",
+    "recordedAt": "2026-12-29T08:24:08.265Z"
+  },
+  {
+    "id": "ocuei poderosodez|2026-12-28T20:53:01Z",
+    "type": "pvp",
+    "character": "Ocuei Poderosodez",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 610,
+    "time": "2026-12-28T20:53:01Z",
+    "killers": [
+      "Duas horas",
+      "Gezafoko Foko",
+      "Quelibradinho",
+      "Czeestochowa Brzeeczeok",
+      "Magik Vikernes",
+      "Natur Paralyzer",
+      "Mikel Splinter",
+      "Kavast",
+      "Ruuua Seiis",
+      "Gary Munkeiko"
+    ],
+    "reason": "Crushed at Level 610 by Duas horas, Gezafoko Foko, Quelibradinho, Czeestochowa Brzeeczeok, Magik Vikernes, Natur Paralyzer, Mikel Splinter, Kavast, Ruuua Seiis and Gary Munkeiko. Assisted by Jeff da Massa, Mito Mitologico, Guimba Bombinha, Lbomb Ocexandebra Two and Mad ev.",
+    "recordedAt": "2026-12-29T08:24:22.459Z"
+  },
+  {
     "id": "hintz bombinha|2026-12-28T20:52:53Z",
     "type": "pvp",
     "character": "Hintz Bombinha",
@@ -453,6 +888,27 @@
     "recordedAt": "2026-12-29T01:16:42.676Z"
   },
   {
+    "id": "aprendiz de alquimiista|2026-12-28T20:52:47Z",
+    "type": "pvp",
+    "character": "Aprendiz de Alquimiista",
+    "vocation": "Master Sorcerer",
+    "rank": "Member",
+    "level": 344,
+    "time": "2026-12-28T20:52:47Z",
+    "killers": [
+      "Duas horas",
+      "Gezafoko Foko",
+      "Magik Vikernes",
+      "Natur Paralyzer",
+      "Mikel Splinter",
+      "Kavast",
+      "Ruuua Seiis",
+      "Gary Munkeiko"
+    ],
+    "reason": "Slain at Level 344 by Duas horas, Gezafoko Foko, Magik Vikernes, Natur Paralyzer, Mikel Splinter, Kavast, Ruuua Seiis and Gary Munkeiko. Assisted by Hintz Bombinha, Guimba Bombinha and Lbomb Ocexandebra Two.",
+    "recordedAt": "2026-12-29T08:19:24.539Z"
+  },
+  {
     "id": "shondemu|2026-12-28T20:52:42Z",
     "type": "pvp",
     "character": "Shondemu",
@@ -477,6 +933,30 @@
     "recordedAt": "2026-12-29T01:15:26.801Z"
   },
   {
+    "id": "lbomb ocexandebra two|2026-12-28T20:52:31Z",
+    "type": "pvp",
+    "character": "Lbomb Ocexandebra Two",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 562,
+    "time": "2026-12-28T20:52:31Z",
+    "killers": [
+      "Duas horas",
+      "Gezafoko Foko",
+      "Paulinsz Quelibra",
+      "Czeestochowa Brzeeczeok",
+      "Mucureba",
+      "Magik Vikernes",
+      "Natur Paralyzer",
+      "Mikel Splinter",
+      "Kavast",
+      "Ruuua Seiis",
+      "Gary Munkeiko"
+    ],
+    "reason": "Crushed at Level 562 by Duas horas, Gezafoko Foko, Paulinsz Quelibra, Czeestochowa Brzeeczeok, Mucureba, Magik Vikernes, Natur Paralyzer, Mikel Splinter, Kavast, Ruuua Seiis and Gary Munkeiko. Assisted by Mito Mitologico, Hintz Bombinha, Guimba Bombinha and Ocuei Poderosodez.",
+    "recordedAt": "2026-12-29T08:23:27.844Z"
+  },
+  {
     "id": "ce cilia|2026-12-28T20:52:00Z",
     "type": "pvp",
     "character": "Ce cilia",
@@ -487,6 +967,30 @@
     "killers": [],
     "reason": "Assisted by Duas horas, Gezafoko Foko, Dudinha Naogostodeopen, Magik Vikernes, Natur Paralyzer, Mikel Splinter, Lbomb Ocexandebra Two, Ocuei Poderosodez, Ruuua Seiis and Pedrox Waltank.",
     "recordedAt": "2026-12-29T01:06:53.191Z"
+  },
+  {
+    "id": "mito mitologico|2026-12-28T20:51:58Z",
+    "type": "pvp",
+    "character": "Mito Mitologico",
+    "vocation": "Master Sorcerer",
+    "rank": "Member",
+    "level": 164,
+    "time": "2026-12-28T20:51:58Z",
+    "killers": [
+      "Duas horas",
+      "Gezafoko Foko",
+      "Czeestochowa Brzeeczeok",
+      "Dudinha Naogostodeopen",
+      "Magik Vikernes",
+      "Natur Paralyzer",
+      "Mikel Splinter",
+      "Kavast",
+      "Ruuua Seiis",
+      "Pedrox Waltank",
+      "Gary Munkeiko"
+    ],
+    "reason": "Crushed at Level 164 by Duas horas, Gezafoko Foko, Czeestochowa Brzeeczeok, Dudinha Naogostodeopen, Magik Vikernes, Natur Paralyzer, Mikel Splinter, Kavast, Ruuua Seiis, Pedrox Waltank and Gary Munkeiko. Assisted by Hintz Bombinha and Guimba Bombinha.",
+    "recordedAt": "2026-12-29T08:24:08.265Z"
   },
   {
     "id": "sakor mire|2026-12-28T20:51:57Z",
@@ -526,6 +1030,99 @@
     "recordedAt": "2026-12-29T01:08:48.015Z"
   },
   {
+    "id": "energy combat|2026-12-28T20:51:56Z",
+    "type": "pvp",
+    "character": "Energy Combat",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 209,
+    "time": "2026-12-28T20:51:56Z",
+    "killers": [
+      "Duas horas",
+      "Gezafoko Foko",
+      "Dudinha Naogostodeopen",
+      "Magik Vikernes",
+      "Natur Paralyzer",
+      "Mikel Splinter",
+      "Kavast",
+      "Ruuua Seiis",
+      "Pedrox Waltank"
+    ],
+    "reason": "Slain at Level 209 by Duas horas, Gezafoko Foko, Dudinha Naogostodeopen, Magik Vikernes, Natur Paralyzer, Mikel Splinter, Kavast, Ruuua Seiis and Pedrox Waltank. Assisted by Mito Mitologico and Guimba Bombinha.",
+    "recordedAt": "2026-12-29T08:21:32.016Z"
+  },
+  {
+    "id": "kurttt|2026-12-28T20:51:48Z",
+    "type": "pvp",
+    "character": "Kurttt",
+    "vocation": "Master Sorcerer",
+    "rank": "Member",
+    "level": 639,
+    "time": "2026-12-28T20:51:48Z",
+    "killers": [
+      "Magnifik Ekdany",
+      "Duas horas",
+      "Gezafoko Foko",
+      "Dudinha Naogostodeopen",
+      "Mucureba",
+      "Magik Vikernes",
+      "Travis Fullfield",
+      "Natur Paralyzer",
+      "Mikel Splinter",
+      "Matheus Zerogolpe Meta",
+      "Ignobanco",
+      "Ruuua Seiis",
+      "Pedrox Waltank",
+      "Gary Munkeiko"
+    ],
+    "reason": "Crushed at Level 639 by Magnifik Ekdany, Duas horas, Gezafoko Foko, Dudinha Naogostodeopen, Mucureba, Magik Vikernes, Travis Fullfield, Natur Paralyzer, Mikel Splinter, Matheus Zerogolpe Meta, Ignobanco, Ruuua Seiis, Pedrox Waltank and Gary Munkeiko. Assisted by Cueistore Bombinha.",
+    "recordedAt": "2026-12-29T08:23:27.317Z"
+  },
+  {
+    "id": "mito mitologico|2026-12-28T20:50:39Z",
+    "type": "pvp",
+    "character": "Mito Mitologico",
+    "vocation": "Master Sorcerer",
+    "rank": "Member",
+    "level": 165,
+    "time": "2026-12-28T20:50:39Z",
+    "killers": [
+      "Duas horas",
+      "Paulinsz Quelibra",
+      "Natur Paralyzer",
+      "Mikel Splinter",
+      "Kavast",
+      "Ruuua Seiis",
+      "Pedrox Waltank",
+      "Gary Munkeiko"
+    ],
+    "reason": "Slain at Level 165 by Duas horas, Paulinsz Quelibra, Natur Paralyzer, Mikel Splinter, Kavast, Ruuua Seiis, Pedrox Waltank and Gary Munkeiko. Assisted by Hintz Bombinha, Digo Bombinha Dominado and Lbomb Ocexandebra Two.",
+    "recordedAt": "2026-12-29T08:24:08.265Z"
+  },
+  {
+    "id": "energy combat|2026-12-28T20:50:36Z",
+    "type": "pvp",
+    "character": "Energy Combat",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 209,
+    "time": "2026-12-28T20:50:36Z",
+    "killers": [
+      "Duas horas",
+      "Gezafoko Foko",
+      "Paulinsz Quelibra",
+      "Czeestochowa Brzeeczeok",
+      "Natur Paralyzer",
+      "Mikel Splinter",
+      "Kavast",
+      "Ruuua Seiis",
+      "Pedrox Waltank",
+      "Gary Munkeiko"
+    ],
+    "reason": "Crushed at Level 209 by Duas horas, Gezafoko Foko, Paulinsz Quelibra, Czeestochowa Brzeeczeok, Natur Paralyzer, Mikel Splinter, Kavast, Ruuua Seiis, Pedrox Waltank and Gary Munkeiko. Assisted by Hintz Bombinha, Digo Bombinha Dominado and Lbomb Ocexandebra Two.",
+    "recordedAt": "2026-12-29T08:21:32.016Z"
+  },
+  {
     "id": "sakor mire|2026-12-28T20:50:34Z",
     "type": "pvp",
     "character": "Sakor Mire",
@@ -548,6 +1145,71 @@
     ],
     "reason": "Crushed at Level 368 by Duas horas, Gezafoko Foko, Paulinsz Quelibra, Czeestochowa Brzeeczeok, Mucureba, Natur Paralyzer, Mikel Splinter, Kavast, Ruuua Seiis, Pedrox Waltank and Gary Munkeiko. Assisted by Mito Mitologico, Digo Bombinha Dominado and Lbomb Ocexandebra Two.",
     "recordedAt": "2026-12-29T01:15:00.149Z"
+  },
+  {
+    "id": "ocuei poderosodez|2026-12-28T20:50:33Z",
+    "type": "pvp",
+    "character": "Ocuei Poderosodez",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 610,
+    "time": "2026-12-28T20:50:33Z",
+    "killers": [
+      "Gezafoko Foko",
+      "Czeestochowa Brzeeczeok",
+      "Mucureba",
+      "Natur Paralyzer",
+      "Mikel Splinter",
+      "Kavast",
+      "Ruuua Seiis",
+      "Pedrox Waltank"
+    ],
+    "reason": "Slain at Level 610 by Gezafoko Foko, Czeestochowa Brzeeczeok, Mucureba, Natur Paralyzer, Mikel Splinter, Kavast, Ruuua Seiis and Pedrox Waltank. Assisted by Mito Mitologico and Digo Bombinha Dominado.",
+    "recordedAt": "2026-12-29T08:24:22.459Z"
+  },
+  {
+    "id": "valdano makkers|2026-12-28T20:50:33Z",
+    "type": "pvp",
+    "character": "Valdano Makkers",
+    "vocation": "Master Sorcerer",
+    "rank": "Member",
+    "level": 217,
+    "time": "2026-12-28T20:50:33Z",
+    "killers": [
+      "Gezafoko Foko",
+      "Czeestochowa Brzeeczeok",
+      "Mucureba",
+      "Natur Paralyzer",
+      "Mikel Splinter",
+      "Kavast",
+      "Ruuua Seiis",
+      "Pedrox Waltank"
+    ],
+    "reason": "Slain at Level 217 by Gezafoko Foko, Czeestochowa Brzeeczeok, Mucureba, Natur Paralyzer, Mikel Splinter, Kavast, Ruuua Seiis and Pedrox Waltank. Assisted by Mito Mitologico and Digo Bombinha Dominado.",
+    "recordedAt": "2026-12-29T08:26:20.753Z"
+  },
+  {
+    "id": "aprendiz de alquimiista|2026-12-28T20:50:31Z",
+    "type": "pvp",
+    "character": "Aprendiz de Alquimiista",
+    "vocation": "Master Sorcerer",
+    "rank": "Member",
+    "level": 344,
+    "time": "2026-12-28T20:50:31Z",
+    "killers": [
+      "Duas horas",
+      "Gezafoko Foko",
+      "Paulinsz Quelibra",
+      "Czeestochowa Brzeeczeok",
+      "Mucureba",
+      "Natur Paralyzer",
+      "Kavast",
+      "Ruuua Seiis",
+      "Pedrox Waltank",
+      "Gary Munkeiko"
+    ],
+    "reason": "Crushed at Level 344 by Duas horas, Gezafoko Foko, Paulinsz Quelibra, Czeestochowa Brzeeczeok, Mucureba, Natur Paralyzer, Kavast, Ruuua Seiis, Pedrox Waltank and Gary Munkeiko. Assisted by Mito Mitologico, Digo Bombinha Dominado and Ocuei Poderosodez.",
+    "recordedAt": "2026-12-29T08:19:24.539Z"
   },
   {
     "id": "tortoise zica|2026-12-28T20:50:10Z",
@@ -592,6 +1254,28 @@
     "recordedAt": "2026-12-29T01:08:48.015Z"
   },
   {
+    "id": "mito mitologico|2026-12-28T20:49:20Z",
+    "type": "pvp",
+    "character": "Mito Mitologico",
+    "vocation": "Master Sorcerer",
+    "rank": "Member",
+    "level": 165,
+    "time": "2026-12-28T20:49:20Z",
+    "killers": [
+      "Natur Paralyzer",
+      "Ignobanco",
+      "Hantarokz",
+      "Goa Bebeca",
+      "Shevame Bela",
+      "The Major Bomba",
+      "Fantasma Bomba Dois",
+      "Lemyth Warmachine",
+      "Bidek Phantom"
+    ],
+    "reason": "Slain at Level 165 by Natur Paralyzer, Ignobanco, Hantarokz, Goa Bebeca, Shevame Bela, The Major Bomba, Fantasma Bomba Dois, Lemyth Warmachine and Bidek Phantom.",
+    "recordedAt": "2026-12-29T08:24:08.265Z"
+  },
+  {
     "id": "leozerah magnata|2026-12-28T20:04:38Z",
     "type": "pve",
     "character": "Leozerah Magnata",
@@ -634,6 +1318,20 @@
     "recordedAt": "2026-12-29T01:11:20.214Z"
   },
   {
+    "id": "manuzerah foradesi|2026-12-28T17:33:39Z",
+    "type": "pve",
+    "character": "Manuzerah Foradesi",
+    "vocation": "Master Sorcerer",
+    "rank": "Member",
+    "level": 452,
+    "time": "2026-12-28T17:33:39Z",
+    "killers": [
+      "mean lost soul"
+    ],
+    "reason": "Died at Level 452 by mean lost soul.",
+    "recordedAt": "2026-12-29T08:23:54.648Z"
+  },
+  {
     "id": "kovarik|2026-12-28T14:44:40Z",
     "type": "pve",
     "character": "Kovarik",
@@ -646,6 +1344,34 @@
     ],
     "reason": "Died at Level 1074 by The Gravedigger.",
     "recordedAt": "2026-12-28T17:16:31.844Z"
+  },
+  {
+    "id": "dieguiin moskitao|2026-12-28T14:03:31Z",
+    "type": "pve",
+    "character": "Dieguiin Moskitao",
+    "vocation": "Master Sorcerer",
+    "rank": "Member",
+    "level": 1108,
+    "time": "2026-12-28T14:03:31Z",
+    "killers": [
+      "flimsy lost soul"
+    ],
+    "reason": "Died at Level 1108 by flimsy lost soul.",
+    "recordedAt": "2026-12-29T08:21:05.926Z"
+  },
+  {
+    "id": "luzao arcobomba um|2026-12-28T10:06:04Z",
+    "type": "pve",
+    "character": "Luzao Arcobomba um",
+    "vocation": "Royal Paladin",
+    "rank": "Member",
+    "level": 557,
+    "time": "2026-12-28T10:06:04Z",
+    "killers": [
+      "fire elemental"
+    ],
+    "reason": "Died at Level 557 by fire elemental.",
+    "recordedAt": "2026-12-29T08:23:41.433Z"
   },
   {
     "id": "radham|2026-12-28T10:04:40Z",
@@ -728,6 +1454,44 @@
     "recordedAt": "2026-12-28T17:22:41.162Z"
   },
   {
+    "id": "brunao warmode roleteiro|2026-12-28T10:04:14Z",
+    "type": "pvp",
+    "character": "Brunao Warmode Roleteiro",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 588,
+    "time": "2026-12-28T10:04:14Z",
+    "killers": [
+      "Phcek",
+      "Felix Hastalo Infierno",
+      "Bagula Doidow",
+      "Pulga Bombinha",
+      "Citrulina Malato",
+      "Chumaquer",
+      "Dala Iror"
+    ],
+    "reason": "Slain at Level 588 by Phcek, Felix Hastalo Infierno, Bagula Doidow, Pulga Bombinha, Citrulina Malato, Chumaquer and Dala Iror.",
+    "recordedAt": "2026-12-29T08:20:02.634Z"
+  },
+  {
+    "id": "drifox megazord|2026-12-28T10:04:13Z",
+    "type": "pvp",
+    "character": "Drifox Megazord",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 565,
+    "time": "2026-12-28T10:04:13Z",
+    "killers": [
+      "Bob junito",
+      "Chumaquer",
+      "Pune Edbombinhatres",
+      "Dala Iror",
+      "demon"
+    ],
+    "reason": "Slain at Level 565 by Bob junito, Chumaquer, Pune Edbombinhatres, Dala Iror and demon. Assisted by Djiku, Rpe Fred and Mad ev.",
+    "recordedAt": "2026-12-29T08:21:18.798Z"
+  },
+  {
     "id": "mad ev|2026-12-28T10:04:11Z",
     "type": "pvp",
     "character": "Mad ev",
@@ -744,6 +1508,23 @@
     ],
     "reason": "Slain at Level 512 by Bob junito, Citrulina Malato, Chumaquer, Pune Edbombinhatres and Dala Iror. Assisted by Suelz, Brunao Warmode Roleteiro, Djiku, Lbomb Ocexandebra Two, Rpe Fred and Superstar Curujaa.",
     "recordedAt": "2026-12-29T01:12:10.664Z"
+  },
+  {
+    "id": "lbomb ocexandebra two|2026-12-28T10:04:10Z",
+    "type": "pvp",
+    "character": "Lbomb Ocexandebra Two",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 562,
+    "time": "2026-12-28T10:04:10Z",
+    "killers": [
+      "Phcek",
+      "Citrulina Malato",
+      "Chumaquer",
+      "Dala Iror"
+    ],
+    "reason": "Killed at Level 562 by Phcek, Citrulina Malato, Chumaquer and Dala Iror. Assisted by Suelz, Brunao Warmode Roleteiro, Djiku, Superstar Curujaa and Mad ev.",
+    "recordedAt": "2026-12-29T08:23:27.844Z"
   },
   {
     "id": "superstar curujaa|2026-12-28T10:03:56Z",
@@ -882,6 +1663,30 @@
     ],
     "reason": "Killed at Level 76 by Aggressive Fabbrih and Daasher Strike.",
     "recordedAt": "2026-12-29T01:09:01.796Z"
+  },
+  {
+    "id": "mandatory namechuayeg|2026-12-28T10:01:31Z",
+    "type": "pvp",
+    "character": "Mandatory Namechuayeg",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 527,
+    "time": "2026-12-28T10:01:31Z",
+    "killers": [
+      "Azarog",
+      "Alukhard",
+      "Lord of Deeps",
+      "Guiza Prime",
+      "Oblivionh",
+      "Sorry me",
+      "Oblivionbo",
+      "Pune Edbombinhatres",
+      "Lycanmare",
+      "Tecno Logic",
+      "Maumau Afronta Os"
+    ],
+    "reason": "Crushed at Level 527 by Azarog, Alukhard, Lord of Deeps, Guiza Prime, Oblivionh, Sorry me, Oblivionbo, Pune Edbombinhatres, Lycanmare, Tecno Logic and Maumau Afronta Os.",
+    "recordedAt": "2026-12-29T08:23:54.507Z"
   },
   {
     "id": "sorcerereiro|2026-12-28T10:01:28Z",
@@ -1131,6 +1936,21 @@
     "recordedAt": "2026-12-29T01:13:55.343Z"
   },
   {
+    "id": "chrisnowzin|2026-12-28T09:54:51Z",
+    "type": "pvp",
+    "character": "Chrisnowzin",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 101,
+    "time": "2026-12-28T09:54:51Z",
+    "killers": [
+      "Ruthlesspedzel",
+      "Oblivionbo"
+    ],
+    "reason": "Killed at Level 101 by Ruthlesspedzel and Oblivionbo.",
+    "recordedAt": "2026-12-29T08:20:40.354Z"
+  },
+  {
     "id": "brunohso|2026-12-28T09:54:49Z",
     "type": "pvp",
     "character": "Brunohso",
@@ -1245,6 +2065,20 @@
     ],
     "reason": "Killed at Level 571 by Don Buddz and girtablilu warrior. Assisted by Mullekotty, Digo Bombinha Dominado and Mad ev.",
     "recordedAt": "2026-12-28T00:19:42.093Z"
+  },
+  {
+    "id": "lupin halan|2026-12-27T22:32:03Z",
+    "type": "pve",
+    "character": "Lupin Halan",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 379,
+    "time": "2026-12-27T22:32:03Z",
+    "killers": [
+      "burster spectre"
+    ],
+    "reason": "Died at Level 379 by burster spectre.",
+    "recordedAt": "2026-12-29T08:23:41.391Z"
   },
   {
     "id": "mulek zica|2026-12-27T21:50:21Z",
@@ -1547,6 +2381,40 @@
     ],
     "reason": "Annihilated at Level 563 by Mgnfiksupremo Liderdany, Fabin Poderoso, Pii erre Warking, Sassazim, Tayzin Loveks Libertabrapune, Anjozzin Insano, Gezafoko Geza Gezafoko, Bagula Doidow, Kajuferent Rilia, Giovannexx Edbomb, Lyukaah, Gbe Essi Klusejro, Sorry me, Tobinha aka Themonster, Og Ivar, Magnifik Masflam, Guto Verz, Danvidel On Assombra, Ignobanco, No Alfiler Pune, Decaying Healer, Ferobra Bombasso, Political Sorcerer, Wiviiziinha, The Major Bomba, Sabugo Bomb Quelibra, Sleeping Paladin, Moon Retrozeroh, Wineberiid, We ro, Claudineeeeeei, Sapecasd, Elder Freyja, Don Buddz, Ardeth Bey, Maumau Afronta Os and Furysz.",
     "recordedAt": "2026-12-28T06:39:44.570Z"
+  },
+  {
+    "id": "seculus the illuminated|2026-12-27T20:52:00Z",
+    "type": "pvp",
+    "character": "Seculus The Illuminated",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 285,
+    "time": "2026-12-27T20:52:00Z",
+    "killers": [
+      "Fabin Poderoso",
+      "Sassazim",
+      "Anjozzin Insano",
+      "Bagula Doidow",
+      "Sorry me",
+      "Tobinha aka Themonster",
+      "Og Ivar",
+      "Magnifik Masflam",
+      "Guto Verz",
+      "Danvidel On Assombra",
+      "No Alfiler Pune",
+      "Decaying Healer",
+      "Ferobra Bombasso",
+      "Political Sorcerer",
+      "Luizz mage",
+      "Moon Retrozeroh",
+      "Wineberiid",
+      "We ro",
+      "Diabel Bez Litosci",
+      "Maumau Afronta Os",
+      "Furysz"
+    ],
+    "reason": "Annihilated at Level 285 by Fabin Poderoso, Sassazim, Anjozzin Insano, Bagula Doidow, Sorry me, Tobinha aka Themonster, Og Ivar, Magnifik Masflam, Guto Verz, Danvidel On Assombra, No Alfiler Pune, Decaying Healer, Ferobra Bombasso, Political Sorcerer, Luizz mage, Moon Retrozeroh, Wineberiid, We ro, Diabel Bez Litosci, Maumau Afronta Os and Furysz.",
+    "recordedAt": "2026-12-29T08:25:27.795Z"
   },
   {
     "id": "maka cheira returned|2026-12-27T20:51:54Z",
@@ -2885,6 +3753,45 @@
     "recordedAt": "2026-12-28T00:22:11.829Z"
   },
   {
+    "id": "king jefinho|2026-12-27T20:47:46Z",
+    "type": "pvp",
+    "character": "King jefinho",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 271,
+    "time": "2026-12-27T20:47:46Z",
+    "killers": [
+      "Fabin Poderoso",
+      "Libraez",
+      "Sassazim",
+      "Hookah King Kill",
+      "Tayzin Loveks Libertabrapune",
+      "Anjozzin Insano",
+      "Bagula Doidow",
+      "Bakaj Lando",
+      "Gbe Essi Klusejro",
+      "Sorry me",
+      "Tobinha aka Themonster",
+      "Danvidel On Assombra",
+      "No Alfiler Pune",
+      "Darconyn",
+      "Society Man Dustin",
+      "Sorc Garrafinha",
+      "Political Sorcerer",
+      "Bubu Ue",
+      "Wiviiziinha",
+      "The Major Bomba",
+      "Moon Retrozeroh",
+      "Claudineeeeeei",
+      "Rhuan Dragon Wielki",
+      "Sapecasd",
+      "Pirica Edbombinha",
+      "Don Buddz"
+    ],
+    "reason": "Annihilated at Level 271 by Fabin Poderoso, Libraez, Sassazim, Hookah King Kill, Tayzin Loveks Libertabrapune, Anjozzin Insano, Bagula Doidow, Bakaj Lando, Gbe Essi Klusejro, Sorry me, Tobinha aka Themonster, Danvidel On Assombra, No Alfiler Pune, Darconyn, Society Man Dustin, Sorc Garrafinha, Political Sorcerer, Bubu Ue, Wiviiziinha, The Major Bomba, Moon Retrozeroh, Claudineeeeeei, Rhuan Dragon Wielki, Sapecasd, Pirica Edbombinha and Don Buddz.",
+    "recordedAt": "2026-12-29T08:23:02.340Z"
+  },
+  {
     "id": "encore mage|2026-12-27T20:47:41Z",
     "type": "pvp",
     "character": "Encore Mage",
@@ -2979,6 +3886,44 @@
     ],
     "reason": "Annihilated at Level 302 by Megume Assombrada, Pii erre Warking, Sassazim, Tayzin Loveks Libertabrapune, Bagula Doidow, Giovannexx Edbomb, Bakaj Lando, Lyukaah, Zayrgharz, Gbe Essi Klusejro, Sorry me, Ninja Zabach, Tobinha aka Themonster, Magnifik Masflam, Guto Verz, Danvidel On Assombra, Ignobanco, Society Man Dustin, Sorc Garrafinha, Political Sorcerer, Bubu Ue, The Major Bomba, Sleeping Paladin, We ro, Claudineeeeeei, Sapecasd, Diabel Bez Litosci, Don Buddz, Fantasma Bomba Quatro, Descending Byname and Furysz. Assisted by Radham.",
     "recordedAt": "2026-12-28T00:12:07.758Z"
+  },
+  {
+    "id": "astuy|2026-12-27T20:47:32Z",
+    "type": "pvp",
+    "character": "Astuy",
+    "vocation": "Royal Paladin",
+    "rank": "Member",
+    "level": 251,
+    "time": "2026-12-27T20:47:32Z",
+    "killers": [
+      "Megume Assombrada",
+      "Pii erre Warking",
+      "Tayzin Loveks Libertabrapune",
+      "Bagula Doidow",
+      "Giovannexx Edbomb",
+      "Bakaj Lando",
+      "Gbe Essi Klusejro",
+      "Sorry me",
+      "Tobinha aka Themonster",
+      "Colim Smith",
+      "Defensor Chato",
+      "Danvidel On Assombra",
+      "Ignobanco",
+      "Sorc Garrafinha",
+      "Political Sorcerer",
+      "Bubu Ue",
+      "The Major Bomba",
+      "Sleeping Paladin",
+      "Wineberiid",
+      "We ro",
+      "Claudineeeeeei",
+      "Sapecasd",
+      "Don Buddz",
+      "Ardeth Bey",
+      "Furysz"
+    ],
+    "reason": "Annihilated at Level 251 by Megume Assombrada, Pii erre Warking, Tayzin Loveks Libertabrapune, Bagula Doidow, Giovannexx Edbomb, Bakaj Lando, Gbe Essi Klusejro, Sorry me, Tobinha aka Themonster, Colim Smith, Defensor Chato, Danvidel On Assombra, Ignobanco, Sorc Garrafinha, Political Sorcerer, Bubu Ue, The Major Bomba, Sleeping Paladin, Wineberiid, We ro, Claudineeeeeei, Sapecasd, Don Buddz, Ardeth Bey and Furysz.",
+    "recordedAt": "2026-12-29T08:19:36.875Z"
   },
   {
     "id": "ambra bomba yellow|2026-12-27T20:47:30Z",
@@ -4300,6 +5245,47 @@
     "recordedAt": "2026-12-28T17:14:52.134Z"
   },
   {
+    "id": "drifox megazord|2026-12-27T20:43:50Z",
+    "type": "pvp",
+    "character": "Drifox Megazord",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 565,
+    "time": "2026-12-27T20:43:50Z",
+    "killers": [
+      "Mgnfiksupremo Liderdany",
+      "Fabin Poderoso",
+      "Phcek",
+      "Libraez",
+      "Megume Assombrada",
+      "Pii erre Warking",
+      "Digonato",
+      "Tayzin Loveks Libertabrapune",
+      "Giovannexx Edbomb",
+      "Bakaj Lando",
+      "Zayrgharz",
+      "Gbe Essi Klusejro",
+      "Colim Smith",
+      "Og Ivar",
+      "Guto Verz",
+      "Danvidel On Assombra",
+      "Decaying Healer",
+      "Ferobra Bombasso",
+      "Society Man Dustin",
+      "Political Sorcerer",
+      "Bubu Ue",
+      "Luizz mage",
+      "Sleeping Paladin",
+      "We ro",
+      "Claudineeeeeei",
+      "Pirica Edbombinha",
+      "Fantasma Bomba Quatro",
+      "Descending Byname"
+    ],
+    "reason": "Annihilated at Level 565 by Mgnfiksupremo Liderdany, Fabin Poderoso, Phcek, Libraez, Megume Assombrada, Pii erre Warking, Digonato, Tayzin Loveks Libertabrapune, Giovannexx Edbomb, Bakaj Lando, Zayrgharz, Gbe Essi Klusejro, Colim Smith, Og Ivar, Guto Verz, Danvidel On Assombra, Decaying Healer, Ferobra Bombasso, Society Man Dustin, Political Sorcerer, Bubu Ue, Luizz mage, Sleeping Paladin, We ro, Claudineeeeeei, Pirica Edbombinha, Fantasma Bomba Quatro and Descending Byname.",
+    "recordedAt": "2026-12-29T08:21:18.798Z"
+  },
+  {
     "id": "comandante fury|2026-12-27T20:43:34Z",
     "type": "pvp",
     "character": "Comandante Fury",
@@ -4700,6 +5686,38 @@
     "recordedAt": "2026-12-29T01:12:11.095Z"
   },
   {
+    "id": "narguiille|2026-12-27T20:43:25Z",
+    "type": "pvp",
+    "character": "Narguiille",
+    "vocation": "Master Sorcerer",
+    "rank": "Member",
+    "level": 303,
+    "time": "2026-12-27T20:43:25Z",
+    "killers": [
+      "Fabin Poderoso",
+      "Phcek",
+      "Pii erre Warking",
+      "Digonato",
+      "Anjozzin Insano",
+      "Giovannexx Edbomb",
+      "Bakaj Lando",
+      "Gbe Essi Klusejro",
+      "Punckerzinho",
+      "Sorry me",
+      "Magnifik Masflam",
+      "Danvidel On Assombra",
+      "Society Man Dustin",
+      "Political Sorcerer",
+      "Bubu Ue",
+      "Luizz mage",
+      "Nodokzao Supreme",
+      "Fantasma Bomba Quatro",
+      "Furysz"
+    ],
+    "reason": "Eliminated at Level 303 by Fabin Poderoso, Phcek, Pii erre Warking, Digonato, Anjozzin Insano, Giovannexx Edbomb, Bakaj Lando, Gbe Essi Klusejro, Punckerzinho, Sorry me, Magnifik Masflam, Danvidel On Assombra, Society Man Dustin, Political Sorcerer, Bubu Ue, Luizz mage, Nodokzao Supreme, Fantasma Bomba Quatro and Furysz.",
+    "recordedAt": "2026-12-29T08:24:09.447Z"
+  },
+  {
     "id": "chief neox|2026-12-27T20:43:18Z",
     "type": "pvp",
     "character": "Chief Neox",
@@ -4810,6 +5828,36 @@
     ],
     "reason": "Annihilated at Level 372 by Fabin Poderoso, Phcek, Libraez, Megume Assombrada, Pii erre Warking, Anjozzin Insano, Bagula Doidow, Kajuferent Rilia, Giovannexx Edbomb, Bakaj Lando, Gbe Essi Klusejro, Punckerzinho, Ninja Zabach, Colim Smith, Og Ivar, Magnifik Masflam, Defensor Chato, Ferobra Bombasso, Society Man Dustin, Sorc Garrafinha, Political Sorcerer, Black Faire, Nodokzao Supreme, Sleeping Paladin, Pirica Edbombinha and Ardeth Bey.",
     "recordedAt": "2026-12-29T01:06:40.925Z"
+  },
+  {
+    "id": "astuy|2026-12-27T20:43:06Z",
+    "type": "pvp",
+    "character": "Astuy",
+    "vocation": "Royal Paladin",
+    "rank": "Member",
+    "level": 251,
+    "time": "2026-12-27T20:43:06Z",
+    "killers": [
+      "Fabin Poderoso",
+      "Libraez",
+      "Megume Assombrada",
+      "Pii erre Warking",
+      "Bagula Doidow",
+      "Kajuferent Rilia",
+      "Gbe Essi Klusejro",
+      "Punckerzinho",
+      "Og Ivar",
+      "Magnifik Masflam",
+      "Defensor Chato",
+      "Sorc Garrafinha",
+      "Political Sorcerer",
+      "Bubu Ue",
+      "Nodokzao Supreme",
+      "Sleeping Paladin",
+      "Ardeth Bey"
+    ],
+    "reason": "Eliminated at Level 251 by Fabin Poderoso, Libraez, Megume Assombrada, Pii erre Warking, Bagula Doidow, Kajuferent Rilia, Gbe Essi Klusejro, Punckerzinho, Og Ivar, Magnifik Masflam, Defensor Chato, Sorc Garrafinha, Political Sorcerer, Bubu Ue, Nodokzao Supreme, Sleeping Paladin and Ardeth Bey.",
+    "recordedAt": "2026-12-29T08:19:36.875Z"
   },
   {
     "id": "ambra bomba yellow|2026-12-27T20:43:04Z",
@@ -5233,6 +6281,39 @@
     ],
     "reason": "Annihilated at Level 316 by Mgnfiksupremo Liderdany, Fabin Poderoso, Phcek, Matao primeiro, Bagula Doidow, Bakaj Lando, Chongas Charlovero, Gbe Essi Klusejro, Ninja Zabach, Colim Smith, Og Ivar, Prefeito Billionaire, Guto Verz, Defensor Chato, Decaying Healer, Ferobra Bombasso, Society Man Dustin, Bubu Ue, Sleeping Paladin, We ro, Claudineeeeeei, Sapecasd, Separatyste, Ardeth Bey and Furysz.",
     "recordedAt": "2026-12-28T00:16:42.656Z"
+  },
+  {
+    "id": "seculus the illuminated|2026-12-27T20:34:46Z",
+    "type": "pvp",
+    "character": "Seculus The Illuminated",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 285,
+    "time": "2026-12-27T20:34:46Z",
+    "killers": [
+      "Mgnfiksupremo Liderdany",
+      "Fabin Poderoso",
+      "Phcek",
+      "Matao primeiro",
+      "Anjozzin Insano",
+      "Bakaj Lando",
+      "Gbe Essi Klusejro",
+      "Ninja Zabach",
+      "Colim Smith",
+      "Defensor Chato",
+      "Darconyn",
+      "Decaying Healer",
+      "Ferobra Bombasso",
+      "Society Man Dustin",
+      "Sorc Garrafinha",
+      "Sleeping Paladin",
+      "Gordoo Patrao",
+      "Elder Freyja",
+      "Separatyste",
+      "Maumau Afronta Os"
+    ],
+    "reason": "Annihilated at Level 285 by Mgnfiksupremo Liderdany, Fabin Poderoso, Phcek, Matao primeiro, Anjozzin Insano, Bakaj Lando, Gbe Essi Klusejro, Ninja Zabach, Colim Smith, Defensor Chato, Darconyn, Decaying Healer, Ferobra Bombasso, Society Man Dustin, Sorc Garrafinha, Sleeping Paladin, Gordoo Patrao, Elder Freyja, Separatyste and Maumau Afronta Os. Assisted by Lord Zyz.",
+    "recordedAt": "2026-12-29T08:25:27.795Z"
   },
   {
     "id": "maitmith ring|2026-12-27T20:34:38Z",
@@ -5895,6 +6976,48 @@
     "recordedAt": "2026-12-28T00:19:29.885Z"
   },
   {
+    "id": "cryndor|2026-12-27T20:33:16Z",
+    "type": "pvp",
+    "character": "Cryndor",
+    "vocation": "Elite Knight",
+    "rank": "Member",
+    "level": 680,
+    "time": "2026-12-27T20:33:16Z",
+    "killers": [
+      "Mgnfiksupremo Liderdany",
+      "Fabin Poderoso",
+      "Phcek",
+      "Libraez",
+      "Megume Assombrada",
+      "Matao primeiro",
+      "Anjozzin Insano",
+      "Bagula Doidow",
+      "Kajuferent Rilia",
+      "Giovannexx Edbomb",
+      "Chongas Charlovero",
+      "Gbe Essi Klusejro",
+      "Ninja Zabach",
+      "Og Ivar",
+      "Guto Verz",
+      "Defensor Chato",
+      "Decaying Healer",
+      "Magnifik Clau Clau",
+      "Ferobra Bombasso",
+      "Society Man Dustin",
+      "Critical Backstab",
+      "Political Sorcerer",
+      "The Major Bomba",
+      "Sleeping Paladin",
+      "Star Paralyze",
+      "We ro",
+      "Claudineeeeeei",
+      "Sapecasd",
+      "Furysz"
+    ],
+    "reason": "Annihilated at Level 680 by Mgnfiksupremo Liderdany, Fabin Poderoso, Phcek, Libraez, Megume Assombrada, Matao primeiro, Anjozzin Insano, Bagula Doidow, Kajuferent Rilia, Giovannexx Edbomb, Chongas Charlovero, Gbe Essi Klusejro, Ninja Zabach, Og Ivar, Guto Verz, Defensor Chato, Decaying Healer, Magnifik Clau Clau, Ferobra Bombasso, Society Man Dustin, Critical Backstab, Political Sorcerer, The Major Bomba, Sleeping Paladin, Star Paralyze, We ro, Claudineeeeeei, Sapecasd and Furysz. Assisted by Ocuei Poderosodez.",
+    "recordedAt": "2026-12-29T08:20:52.153Z"
+  },
+  {
     "id": "comandante fury|2026-12-27T20:33:10Z",
     "type": "pvp",
     "character": "Comandante Fury",
@@ -6134,6 +7257,42 @@
     ],
     "reason": "Annihilated at Level 375 by Mgnfiksupremo Liderdany, Fabin Poderoso, Phcek, Megume Assombrada, Matao primeiro, Pii erre Warking, Anjozzin Insano, Giovannexx Edbomb, Bakaj Lando, Lyukaah, Gbe Essi Klusejro, Ninja Zabach, Og Ivar, Prefeito Billionaire, Decaying Healer, Magnifik Clau Clau, Ferobra Bombasso, Critical Backstab, Sorc Garrafinha, Bubu Ue, Sleeping Paladin, Star Paralyze, We ro, Claudineeeeeei, Diabel Bez Litosci, Gordoo Patrao, Elder Freyja and Furysz.",
     "recordedAt": "2026-12-29T01:13:41.374Z"
+  },
+  {
+    "id": "mortificare|2026-12-27T20:32:00Z",
+    "type": "pvp",
+    "character": "Mortificare",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 551,
+    "time": "2026-12-27T20:32:00Z",
+    "killers": [
+      "Mgnfiksupremo Liderdany",
+      "Fabin Poderoso",
+      "Phcek",
+      "Matao primeiro",
+      "Pii erre Warking",
+      "Anjozzin Insano",
+      "Giovannexx Edbomb",
+      "Bakaj Lando",
+      "Lyukaah",
+      "Gbe Essi Klusejro",
+      "Decaying Healer",
+      "Magnifik Clau Clau",
+      "Ferobra Bombasso",
+      "Sorc Garrafinha",
+      "Sleeping Paladin",
+      "Star Paralyze",
+      "We ro",
+      "Claudineeeeeei",
+      "Gordoo Patrao",
+      "Elder Freyja",
+      "Separatyste",
+      "Ardeth Bey",
+      "Furysz"
+    ],
+    "reason": "Annihilated at Level 551 by Mgnfiksupremo Liderdany, Fabin Poderoso, Phcek, Matao primeiro, Pii erre Warking, Anjozzin Insano, Giovannexx Edbomb, Bakaj Lando, Lyukaah, Gbe Essi Klusejro, Decaying Healer, Magnifik Clau Clau, Ferobra Bombasso, Sorc Garrafinha, Sleeping Paladin, Star Paralyze, We ro, Claudineeeeeei, Gordoo Patrao, Elder Freyja, Separatyste, Ardeth Bey and Furysz. Assisted by Kurttt.",
+    "recordedAt": "2026-12-29T08:24:08.845Z"
   },
   {
     "id": "kurttt|2026-12-27T20:31:57Z",
@@ -6520,6 +7679,42 @@
     "recordedAt": "2026-12-28T17:14:51.562Z"
   },
   {
+    "id": "drifox megazord|2026-12-27T20:31:11Z",
+    "type": "pvp",
+    "character": "Drifox Megazord",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 566,
+    "time": "2026-12-27T20:31:11Z",
+    "killers": [
+      "Mgnfiksupremo Liderdany",
+      "Fabin Poderoso",
+      "Phcek",
+      "Matao primeiro",
+      "Anjozzin Insano",
+      "Bagula Doidow",
+      "Giovannexx Edbomb",
+      "Bakaj Lando",
+      "Lyukaah",
+      "Gbe Essi Klusejro",
+      "Og Ivar",
+      "Defensor Chato",
+      "Decaying Healer",
+      "Magnifik Clau Clau",
+      "Sorc Garrafinha",
+      "Political Sorcerer",
+      "Sleeping Paladin",
+      "Star Paralyze",
+      "Claudineeeeeei",
+      "Buud Green",
+      "Gordoo Patrao",
+      "Separatyste",
+      "Ardeth Bey"
+    ],
+    "reason": "Annihilated at Level 566 by Mgnfiksupremo Liderdany, Fabin Poderoso, Phcek, Matao primeiro, Anjozzin Insano, Bagula Doidow, Giovannexx Edbomb, Bakaj Lando, Lyukaah, Gbe Essi Klusejro, Og Ivar, Defensor Chato, Decaying Healer, Magnifik Clau Clau, Sorc Garrafinha, Political Sorcerer, Sleeping Paladin, Star Paralyze, Claudineeeeeei, Buud Green, Gordoo Patrao, Separatyste and Ardeth Bey. Assisted by Seculus The Illuminated.",
+    "recordedAt": "2026-12-29T08:21:18.798Z"
+  },
+  {
     "id": "valdano pkzin bomb|2026-12-27T20:30:46Z",
     "type": "pvp",
     "character": "Valdano Pkzin Bomb",
@@ -6807,6 +8002,47 @@
     ],
     "reason": "Eliminated at Level 519 by Mgnfiksupremo Liderdany, Fabin Poderoso, Phcek, Hookah King Kill, Anjozzin Insano, Kajuferent Rilia, Bakaj Lando, Og Ivar, Prefeito Billionaire, Defensor Chato, Decaying Healer, Magnifik Clau Clau, Ferobra Bombasso, Sleeping Paladin, Star Paralyze, Claudineeeeeei, Gordoo Patrao, Ardeth Bey and Furysz.",
     "recordedAt": "2026-12-28T06:34:18.174Z"
+  },
+  {
+    "id": "drifox megazord|2026-12-27T20:29:27Z",
+    "type": "pvp",
+    "character": "Drifox Megazord",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 566,
+    "time": "2026-12-27T20:29:27Z",
+    "killers": [
+      "Mgnfiksupremo Liderdany",
+      "Fabin Poderoso",
+      "Phcek",
+      "Matao primeiro",
+      "Hookah King Kill",
+      "Anjozzin Insano",
+      "Kajuferent Rilia",
+      "Giovannexx Edbomb",
+      "Bakaj Lando",
+      "Lyukaah",
+      "Colim Smith",
+      "Og Ivar",
+      "Prefeito Billionaire",
+      "Guto Verz",
+      "Defensor Chato",
+      "Decaying Healer",
+      "Magnifik Clau Clau",
+      "Ferobra Bombasso",
+      "Bubu Ue",
+      "Nodokzao Supreme",
+      "Star Paralyze",
+      "Claudineeeeeei",
+      "Buud Green",
+      "Gordoo Patrao",
+      "Elder Freyja",
+      "Separatyste",
+      "Ardeth Bey",
+      "Furysz"
+    ],
+    "reason": "Annihilated at Level 566 by Mgnfiksupremo Liderdany, Fabin Poderoso, Phcek, Matao primeiro, Hookah King Kill, Anjozzin Insano, Kajuferent Rilia, Giovannexx Edbomb, Bakaj Lando, Lyukaah, Colim Smith, Og Ivar, Prefeito Billionaire, Guto Verz, Defensor Chato, Decaying Healer, Magnifik Clau Clau, Ferobra Bombasso, Bubu Ue, Nodokzao Supreme, Star Paralyze, Claudineeeeeei, Buud Green, Gordoo Patrao, Elder Freyja, Separatyste, Ardeth Bey and Furysz.",
+    "recordedAt": "2026-12-29T08:21:18.798Z"
   },
   {
     "id": "finest gerio|2026-12-27T20:29:24Z",
@@ -7818,6 +9054,28 @@
     "recordedAt": "2026-12-28T06:32:01.787Z"
   },
   {
+    "id": "seculus the illuminated|2026-12-27T20:25:50Z",
+    "type": "pvp",
+    "character": "Seculus The Illuminated",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 285,
+    "time": "2026-12-27T20:25:50Z",
+    "killers": [
+      "Mgnfiksupremo Liderdany",
+      "Fabin Poderoso",
+      "Phcek",
+      "Bakaj Lando",
+      "Decaying Healer",
+      "Magnifik Clau Clau",
+      "Claudineeeeeei",
+      "Elder Freyja",
+      "Separatyste"
+    ],
+    "reason": "Slain at Level 285 by Mgnfiksupremo Liderdany, Fabin Poderoso, Phcek, Bakaj Lando, Decaying Healer, Magnifik Clau Clau, Claudineeeeeei, Elder Freyja and Separatyste.",
+    "recordedAt": "2026-12-29T08:25:27.795Z"
+  },
+  {
     "id": "im not alvariyo|2026-12-27T20:25:21Z",
     "type": "pvp",
     "character": "Im Not Alvariyo",
@@ -7934,6 +9192,28 @@
     "recordedAt": "2026-12-27T20:24:03.625Z"
   },
   {
+    "id": "ozecuei bombao|2026-12-27T20:00:29Z",
+    "type": "pvp",
+    "character": "Ozecuei Bombao",
+    "vocation": "Elder Druid",
+    "rank": "Leader",
+    "level": 1716,
+    "time": "2026-12-27T20:00:29Z",
+    "killers": [
+      "Dany Ellmagnifico",
+      "Dejairzin",
+      "Soiji",
+      "Fabin Poderoso",
+      "Phcek",
+      "Magnifik Ekdany",
+      "Pune Errepebombinha",
+      "Felix Hastalo Infierno",
+      "devoted radiant zealot"
+    ],
+    "reason": "Slain at Level 1716 by Dany Ellmagnifico, Dejairzin, Soiji, Fabin Poderoso, Phcek, Magnifik Ekdany, Pune Errepebombinha, Felix Hastalo Infierno and devoted radiant zealot.",
+    "recordedAt": "2026-12-29T08:19:11.268Z"
+  },
+  {
     "id": "metralha ninja|2026-12-27T19:51:48Z",
     "type": "pve",
     "character": "Metralha Ninja",
@@ -7962,6 +9242,26 @@
     "recordedAt": "2026-12-27T20:27:12.456Z"
   },
   {
+    "id": "ozecuei bombao|2026-12-27T19:29:16Z",
+    "type": "pvp",
+    "character": "Ozecuei Bombao",
+    "vocation": "Elder Druid",
+    "rank": "Leader",
+    "level": 1717,
+    "time": "2026-12-27T19:29:16Z",
+    "killers": [
+      "Dejairzin",
+      "Soiji",
+      "Phcek",
+      "Pune Errepebombinha",
+      "Felix Hastalo Infierno",
+      "Ozecuei Bombao",
+      "devoted radiant zealot"
+    ],
+    "reason": "Slain at Level 1717 by Dejairzin, Soiji, Phcek, Pune Errepebombinha, Felix Hastalo Infierno, Ozecuei Bombao and devoted radiant zealot.",
+    "recordedAt": "2026-12-29T08:19:11.268Z"
+  },
+  {
     "id": "mini morenoseis|2026-12-27T19:13:24Z",
     "type": "pvp",
     "character": "Mini Morenoseis",
@@ -7975,6 +9275,43 @@
     ],
     "reason": "Killed at Level 754 by Jonakz and Mini Morenoseis. Assisted by Geladeira Bjalchemist Bomba.",
     "recordedAt": "2026-12-28T00:17:33.084Z"
+  },
+  {
+    "id": "ozecuei bombao|2026-12-27T19:06:13Z",
+    "type": "pvp",
+    "character": "Ozecuei Bombao",
+    "vocation": "Elder Druid",
+    "rank": "Leader",
+    "level": 1719,
+    "time": "2026-12-27T19:06:13Z",
+    "killers": [
+      "Dejairzin",
+      "Felix Hastalo Infierno",
+      "devoted radiant zealot"
+    ],
+    "reason": "Killed at Level 1719 by Dejairzin, Felix Hastalo Infierno and devoted radiant zealot.",
+    "recordedAt": "2026-12-29T08:19:11.268Z"
+  },
+  {
+    "id": "ozecuei bombao|2026-12-27T19:01:19Z",
+    "type": "pvp",
+    "character": "Ozecuei Bombao",
+    "vocation": "Elder Druid",
+    "rank": "Leader",
+    "level": 1720,
+    "time": "2026-12-27T19:01:19Z",
+    "killers": [
+      "Dany Ellmagnifico",
+      "Dejairzin",
+      "Soiji",
+      "Fabin Poderoso",
+      "Phcek",
+      "Felix Hastalo Infierno",
+      "Ozecuei Bombao",
+      "devoted radiant inquisitor"
+    ],
+    "reason": "Slain at Level 1720 by Dany Ellmagnifico, Dejairzin, Soiji, Fabin Poderoso, Phcek, Felix Hastalo Infierno, Ozecuei Bombao and devoted radiant inquisitor.",
+    "recordedAt": "2026-12-29T08:19:11.268Z"
   },
   {
     "id": "cueistore bombinha|2026-12-27T18:57:13Z",
@@ -7991,6 +9328,26 @@
     ],
     "reason": "Killed at Level 555 by Cueistore Bombinha, Jonakz and spellreaper inferniarch. Assisted by Geladeira Bjalchemist Bomba.",
     "recordedAt": "2026-12-27T20:22:20.254Z"
+  },
+  {
+    "id": "lystolsz malandro|2026-12-27T18:47:17Z",
+    "type": "pvp",
+    "character": "Lystolsz Malandro",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 700,
+    "time": "2026-12-27T18:47:17Z",
+    "killers": [
+      "Jonakz",
+      "Lyukaah",
+      "Ahito Druid",
+      "Phcek Mordomo",
+      "Draynees Millar",
+      "Fantasma Bomba Dois",
+      "broodrider inferniarch"
+    ],
+    "reason": "Slain at Level 700 by Jonakz, Lyukaah, Ahito Druid, Phcek Mordomo, Draynees Millar, Fantasma Bomba Dois and broodrider inferniarch. Assisted by Riseek Eternal and Spuzzum.",
+    "recordedAt": "2026-12-29T08:23:41.605Z"
   },
   {
     "id": "marquis mikolaj|2026-12-27T18:44:00Z",
@@ -8190,6 +9547,22 @@
     "recordedAt": "2026-12-28T00:19:42.121Z"
   },
   {
+    "id": "sir os|2026-12-27T18:38:39Z",
+    "type": "pvp",
+    "character": "Sir Os",
+    "vocation": "Master Sorcerer",
+    "rank": "Member",
+    "level": 150,
+    "time": "2026-12-27T18:38:39Z",
+    "killers": [
+      "Praguinha Jeeh Punevc",
+      "Neo of Hell",
+      "Wos Ed"
+    ],
+    "reason": "Killed at Level 150 by Praguinha Jeeh Punevc, Neo of Hell and druid familiar of Wos Ed.",
+    "recordedAt": "2026-12-29T08:25:40.679Z"
+  },
+  {
     "id": "ryokim voices|2026-12-27T18:38:23Z",
     "type": "pvp",
     "character": "Ryokim Voices",
@@ -8332,6 +9705,25 @@
     ],
     "reason": "Slain at Level 310 by Sassazim, Lyukaah, Eoutras Parada, Praguinha Jeeh Bombnove, Ahito Druid, Draynees Millar, Kaizer Alzado, No Alfiler blanco and Alfredo Boombiinha.",
     "recordedAt": "2026-12-28T17:14:51.837Z"
+  },
+  {
+    "id": "sir os|2026-12-27T18:36:02Z",
+    "type": "pvp",
+    "character": "Sir Os",
+    "vocation": "Master Sorcerer",
+    "rank": "Member",
+    "level": 150,
+    "time": "2026-12-27T18:36:02Z",
+    "killers": [
+      "Viktor The Mage",
+      "Anjozzin Insano",
+      "Galegoh Delicinha",
+      "Beerbatov",
+      "Wos Ed",
+      "Don Buddz"
+    ],
+    "reason": "Slain at Level 150 by Viktor The Mage, Anjozzin Insano, Galegoh Delicinha, Beerbatov, Wos Ed and Don Buddz.",
+    "recordedAt": "2026-12-29T08:25:40.679Z"
   },
   {
     "id": "brunao warmode roleteiro|2026-12-27T18:35:40Z",
@@ -10138,6 +11530,20 @@
     "recordedAt": "2026-12-27T20:23:24.458Z"
   },
   {
+    "id": "sathus gwyn|2026-12-27T17:04:52Z",
+    "type": "pve",
+    "character": "Sathus Gwyn",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 159,
+    "time": "2026-12-27T17:04:52Z",
+    "killers": [
+      "waspoid"
+    ],
+    "reason": "Died at Level 159 by waspoid.",
+    "recordedAt": "2026-12-29T08:25:27.770Z"
+  },
+  {
     "id": "digo bombinha dominado|2026-12-27T17:00:45Z",
     "type": "pvp",
     "character": "Digo Bombinha Dominado",
@@ -11385,6 +12791,48 @@
     ],
     "reason": "Annihilated at Level 421 by Primo Rodzin, Leozerah Diferentao, Anjozzin Insano, Jonakz, Pulga Bombinha, Cotonas, Raijin Obscuro, Gbe Essi Klusejro, Tobinha aka Themonster, Og Ivar, Magnifik Masflam, Rafuskao Bombao, Praguinha Darkness, Luizeras Gyn, Lycanmare, Ivezz, Koondaa Everlast, Magnifik Clau Clau, Society Man Dustin, Xedria, Hyoriinmaruu, Kaizer Alzado, Claudineeeeeei, King Brayan, Gordoo Patrao, Papirito, Masai Enraivado, Kazane Hiyori, Fenixzinks and Bidek Phantom. Assisted by Lannax and Mabzima.",
     "recordedAt": "2026-12-26T14:40:56.843Z"
+  },
+  {
+    "id": "drifox megazord|2026-12-26T13:59:39Z",
+    "type": "pvp",
+    "character": "Drifox Megazord",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 566,
+    "time": "2026-12-26T13:59:39Z",
+    "killers": [
+      "Primo Rodzin",
+      "Leozerah Diferentao",
+      "Anjozzin Insano",
+      "Jonakz",
+      "Pulga Bombinha",
+      "Gbe Essi Klusejro",
+      "Tobinha aka Themonster",
+      "Og Ivar",
+      "Magnifik Masflam",
+      "Rafuskao Bombao",
+      "Praguinha Darkness",
+      "Luizeras Gyn",
+      "Lycanmare",
+      "Ivezz",
+      "Koondaa Everlast",
+      "Magnifik Clau Clau",
+      "Society Man Dustin",
+      "Xedria",
+      "Hyoriinmaruu",
+      "Kaizer Alzado",
+      "Claudineeeeeei",
+      "Sapecasd",
+      "King Brayan",
+      "Gordoo Patrao",
+      "Masai Enraivado",
+      "Kazane Hiyori",
+      "Fantasma Trutado Menozincoe",
+      "Fenixzinks",
+      "Bidek Phantom"
+    ],
+    "reason": "Annihilated at Level 566 by Primo Rodzin, Leozerah Diferentao, Anjozzin Insano, Jonakz, Pulga Bombinha, Gbe Essi Klusejro, Tobinha aka Themonster, Og Ivar, Magnifik Masflam, Rafuskao Bombao, Praguinha Darkness, Luizeras Gyn, Lycanmare, Ivezz, Koondaa Everlast, Magnifik Clau Clau, Society Man Dustin, Xedria, Hyoriinmaruu, Kaizer Alzado, Claudineeeeeei, Sapecasd, King Brayan, Gordoo Patrao, Masai Enraivado, Kazane Hiyori, Fantasma Trutado Menozincoe, Fenixzinks and Bidek Phantom. Assisted by Hintz Bombinha.",
+    "recordedAt": "2026-12-29T08:21:18.798Z"
   },
   {
     "id": "kurttt|2026-12-26T13:59:16Z",
@@ -31105,6 +32553,20 @@
     "recordedAt": "2026-12-18T02:08:30.319Z"
   },
   {
+    "id": "magic kobellia|2026-12-18T00:38:18Z",
+    "type": "pve",
+    "character": "Magic Kobellia",
+    "vocation": "Master Sorcerer",
+    "rank": "Member",
+    "level": 695,
+    "time": "2026-12-18T00:38:18Z",
+    "killers": [
+      "Clavius"
+    ],
+    "reason": "Died at Level 695 by Clavius.",
+    "recordedAt": "2026-12-29T08:23:41.919Z"
+  },
+  {
     "id": "monoxido famosao|2026-12-17T22:56:12Z",
     "type": "pvp",
     "character": "Monoxido Famosao",
@@ -33276,6 +34738,20 @@
     "recordedAt": "2026-12-17T14:36:50.120Z"
   },
   {
+    "id": "the halloween|2026-12-17T11:00:10Z",
+    "type": "pve",
+    "character": "The Halloween",
+    "vocation": "Master Sorcerer",
+    "rank": "Member",
+    "level": 1136,
+    "time": "2026-12-17T11:00:10Z",
+    "killers": [
+      "sulphider"
+    ],
+    "reason": "Died at Level 1136 by sulphider.",
+    "recordedAt": "2026-12-29T08:26:07.150Z"
+  },
+  {
     "id": "cedilha|2026-12-17T10:44:19Z",
     "type": "pve",
     "character": "Cedilha",
@@ -33302,6 +34778,20 @@
     ],
     "reason": "Died at Level 868 by boar man.",
     "recordedAt": "2026-12-17T14:36:12.182Z"
+  },
+  {
+    "id": "the halloween|2026-12-17T08:57:47Z",
+    "type": "pve",
+    "character": "The Halloween",
+    "vocation": "Master Sorcerer",
+    "rank": "Member",
+    "level": 1137,
+    "time": "2026-12-17T08:57:47Z",
+    "killers": [
+      "sulphider"
+    ],
+    "reason": "Died at Level 1137 by sulphider.",
+    "recordedAt": "2026-12-29T08:26:07.150Z"
   },
   {
     "id": "parlita|2026-12-17T03:37:37Z",
@@ -41093,6 +42583,20 @@
     ],
     "reason": "Died at Level 462 by crazed summer vanguard.",
     "recordedAt": "2026-12-16T09:34:39.121Z"
+  },
+  {
+    "id": "magic kobellia|2026-12-12T00:32:46Z",
+    "type": "pve",
+    "character": "Magic Kobellia",
+    "vocation": "Master Sorcerer",
+    "rank": "Member",
+    "level": 691,
+    "time": "2026-12-12T00:32:46Z",
+    "killers": [
+      "hulking prehemoth"
+    ],
+    "reason": "Died at Level 691 by hulking prehemoth.",
+    "recordedAt": "2026-12-29T08:23:41.919Z"
   },
   {
     "id": "maybe burbi|2026-12-11T20:55:23Z",
@@ -52201,6 +53705,34 @@
     "recordedAt": "2026-12-10T09:44:26.104Z"
   },
   {
+    "id": "magic kobellia|2026-12-08T02:52:34Z",
+    "type": "pve",
+    "character": "Magic Kobellia",
+    "vocation": "Master Sorcerer",
+    "rank": "Member",
+    "level": 689,
+    "time": "2026-12-08T02:52:34Z",
+    "killers": [
+      "emerald tortoise"
+    ],
+    "reason": "Died at Level 689 by emerald tortoise.",
+    "recordedAt": "2026-12-29T08:23:41.919Z"
+  },
+  {
+    "id": "magic kobellia|2026-12-08T02:09:25Z",
+    "type": "pve",
+    "character": "Magic Kobellia",
+    "vocation": "Master Sorcerer",
+    "rank": "Member",
+    "level": 689,
+    "time": "2026-12-08T02:09:25Z",
+    "killers": [
+      "emerald tortoise"
+    ],
+    "reason": "Died at Level 689 by emerald tortoise.",
+    "recordedAt": "2026-12-29T08:23:41.919Z"
+  },
+  {
     "id": "ocueistore bombinha|2026-12-08T01:45:57Z",
     "type": "pvp",
     "character": "Ocueistore Bombinha",
@@ -52800,6 +54332,20 @@
     ],
     "reason": "Died at Level 410 by werelioness.",
     "recordedAt": "2026-12-09T06:18:02.028Z"
+  },
+  {
+    "id": "the halloween|2026-12-07T08:10:49Z",
+    "type": "pve",
+    "character": "The Halloween",
+    "vocation": "Master Sorcerer",
+    "rank": "Member",
+    "level": 1119,
+    "time": "2026-12-07T08:10:49Z",
+    "killers": [
+      "sulphur spouter"
+    ],
+    "reason": "Died at Level 1119 by sulphur spouter.",
+    "recordedAt": "2026-12-29T08:26:07.150Z"
   },
   {
     "id": "luan az|2026-12-07T05:56:59Z",
