@@ -1,5 +1,62 @@
 [
   {
+    "id": "kovarik|2026-12-30T14:57:47Z",
+    "type": "pve",
+    "character": "Kovarik",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 1072,
+    "time": "2026-12-30T14:57:47Z",
+    "killers": [
+      "energy"
+    ],
+    "reason": "Died at Level 1072 by energy.",
+    "recordedAt": "2026-12-30T17:58:59.349Z"
+  },
+  {
+    "id": "allanthezig|2026-12-30T14:33:30Z",
+    "type": "pve",
+    "character": "Allanthezig",
+    "vocation": "Master Sorcerer",
+    "rank": "Member",
+    "level": 258,
+    "time": "2026-12-30T14:33:30Z",
+    "killers": [
+      "burster spectre"
+    ],
+    "reason": "Died at Level 258 by burster spectre.",
+    "recordedAt": "2026-12-30T17:53:13.125Z"
+  },
+  {
+    "id": "garrukks|2026-12-30T03:31:25Z",
+    "type": "pvp",
+    "character": "Garrukks",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 150,
+    "time": "2026-12-30T03:31:25Z",
+    "killers": [
+      "Hookah King Kill",
+      "Pulga Bombinha",
+      "Wakaranger El Patron",
+      "Zayrgharz",
+      "Oblivionh",
+      "Colim Smith",
+      "Lebranco James",
+      "Sanasio",
+      "Eoutras Parada",
+      "Daasher Strike",
+      "Nodokzao Supreme",
+      "Loro Kamado",
+      "Sargento Queiroz",
+      "Ricar dio",
+      "Wos Ed",
+      "Elder Freyja"
+    ],
+    "reason": "Eliminated at Level 150 by Hookah King Kill, Pulga Bombinha, Wakaranger El Patron, Zayrgharz, Oblivionh, Colim Smith, Lebranco James, Sanasio, Eoutras Parada, Daasher Strike, Nodokzao Supreme, Loro Kamado, Sargento Queiroz, Ricar dio, Wos Ed and Elder Freyja.",
+    "recordedAt": "2026-12-30T17:57:16.424Z"
+  },
+  {
     "id": "pela kaczaza|2026-12-30T03:31:14Z",
     "type": "pvp",
     "character": "Pela Kaczaza",
@@ -432,6 +489,49 @@
     "recordedAt": "2026-12-30T10:25:50.503Z"
   },
   {
+    "id": "garrukks|2026-12-30T03:26:19Z",
+    "type": "pvp",
+    "character": "Garrukks",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 150,
+    "time": "2026-12-30T03:26:19Z",
+    "killers": [
+      "Maga Agnas",
+      "No Alfiler Pune",
+      "Ivezz",
+      "Draynees Millar",
+      "Loro Kamado"
+    ],
+    "reason": "Slain at Level 150 by Maga Agnas, No Alfiler Pune, Ivezz, Draynees Millar and Loro Kamado. Assisted by Hizurak, Berthuel, Hellbombinha, Sangreal Cuneo, Arth Hear and Mxiiis.",
+    "recordedAt": "2026-12-30T17:57:16.424Z"
+  },
+  {
+    "id": "hellbombinha|2026-12-30T03:26:19Z",
+    "type": "pvp",
+    "character": "Hellbombinha",
+    "vocation": "Master Sorcerer",
+    "rank": "Member",
+    "level": 311,
+    "time": "2026-12-30T03:26:19Z",
+    "killers": [
+      "Maga Agnas",
+      "Hookah King Kill",
+      "Colim Smith",
+      "Og Ivar",
+      "No Alfiler Pune",
+      "Draynees Millar",
+      "Foras Tero",
+      "Buud Green",
+      "Sargento Queiroz",
+      "No Alfiler Invader",
+      "Fantasma Bomba Dois",
+      "Sudden Death Fly"
+    ],
+    "reason": "Crushed at Level 311 by Maga Agnas, Hookah King Kill, Colim Smith, Og Ivar, No Alfiler Pune, Draynees Millar, Foras Tero, Buud Green, Sargento Queiroz, No Alfiler Invader, Fantasma Bomba Dois and Sudden Death Fly. Assisted by Hizurak, Berthuel, Ourobra Bomba Um, Lightrunner, Sangreal Cuneo, Lystolsz Malandro, Lord Zyz, Shondemu and Tejuco.",
+    "recordedAt": "2026-12-30T17:57:42.202Z"
+  },
+  {
     "id": "aprendiz de alquimiista|2026-12-30T03:25:16Z",
     "type": "pvp",
     "character": "Aprendiz de Alquimiista",
@@ -528,6 +628,21 @@
     ],
     "reason": "Eliminated at Level 580 by Talda Thay, Giovannexx Edbomb, Pulga Bombinha, Zayrgharz, Oblivionh, Ninja Zabach, Colim Smith, Ivezz, Lebranco James, Phcek Mordomo, Nodokzao Supreme, Foras Tero, Pjcombat Machine, Elder Freyja, Fantasma Bomba Dois, Ardeth Bey and Derkmo. Assisted by Garrukks, Ourobra Bomba Um and Sudden Death Fly.",
     "recordedAt": "2026-12-30T10:21:30.146Z"
+  },
+  {
+    "id": "garrukks|2026-12-30T03:23:32Z",
+    "type": "pvp",
+    "character": "Garrukks",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 150,
+    "time": "2026-12-30T03:23:32Z",
+    "killers": [
+      "Lebranco James",
+      "Loro Kamado"
+    ],
+    "reason": "Killed at Level 150 by Lebranco James and Loro Kamado. Assisted by Ourobra Bomba Um, Lightrunner and Lystolsz Malandro.",
+    "recordedAt": "2026-12-30T17:57:16.424Z"
   },
   {
     "id": "chapoca veio novinho|2026-12-30T03:22:45Z",
@@ -1091,6 +1206,60 @@
     "recordedAt": "2026-12-30T03:05:37.383Z"
   },
   {
+    "id": "geladeira bjalchemist bomba|2026-12-30T02:40:54Z",
+    "type": "pvp",
+    "character": "Geladeira Bjalchemist Bomba",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 1008,
+    "time": "2026-12-30T02:40:54Z",
+    "killers": [
+      "Pii erre Warking",
+      "Leozerah Diferentao",
+      "Kajuferent Rilia",
+      "Giovannexx Edbomb",
+      "Bakaj Lando",
+      "Jonakz",
+      "Pulga Bombinha",
+      "Pandita Inlove",
+      "Lyukaah",
+      "Oblivionh",
+      "Mchamineh",
+      "Boombeck",
+      "Colim Smith",
+      "Og Ivar",
+      "Lower Netdown",
+      "Arcanjo Daniel",
+      "Ston Zharayost",
+      "Zarashalis Keritrana",
+      "Rabix Aloni",
+      "Decaying Healer",
+      "Zamil Nightshade",
+      "Rubini Politico",
+      "Sanasio",
+      "Sorc Garrafinha",
+      "Phcek Mordomo",
+      "Borbiinha",
+      "Draynees Millar",
+      "Loro Kamado",
+      "Foras Tero",
+      "Geladeira Bjalchemist Bomba",
+      "Fantasma Ed Maisdois",
+      "Sargento Queiroz",
+      "Ricar dio",
+      "Hee eellzzzz",
+      "Elder Freyja",
+      "Speeddaz",
+      "Fantasma Bomba Dois",
+      "Alfredo Boombiinha",
+      "Ardeth Bey",
+      "Serpent Gowar",
+      "Bidek Phantom"
+    ],
+    "reason": "Annihilated at Level 1008 by Pii erre Warking, Leozerah Diferentao, Kajuferent Rilia, Giovannexx Edbomb, Bakaj Lando, Jonakz, Pulga Bombinha, Pandita Inlove, Lyukaah, Oblivionh, Mchamineh, Boombeck, Colim Smith, Og Ivar, Lower Netdown, Arcanjo Daniel, Ston Zharayost, Zarashalis Keritrana, Rabix Aloni, Decaying Healer, Zamil Nightshade, Rubini Politico, Sanasio, Sorc Garrafinha, Phcek Mordomo, Borbiinha, Draynees Millar, Loro Kamado, Foras Tero, Geladeira Bjalchemist Bomba, Fantasma Ed Maisdois, Sargento Queiroz, Ricar dio, Hee eellzzzz, Elder Freyja, Speeddaz, Fantasma Bomba Dois, Alfredo Boombiinha, Ardeth Bey, Serpent Gowar and Bidek Phantom. Assisted by Dunno Charforsale Godlike, Mullekotty, Neri Isback and Voidlox.",
+    "recordedAt": "2026-12-30T17:57:16.654Z"
+  },
+  {
     "id": "ocuei poderosodez|2026-12-30T02:40:28Z",
     "type": "pvp",
     "character": "Ocuei Poderosodez",
@@ -1542,6 +1711,23 @@
     "recordedAt": "2026-12-30T10:25:51.467Z"
   },
   {
+    "id": "mad yotto|2026-12-30T01:17:38Z",
+    "type": "pvp",
+    "character": "Mad Yotto",
+    "vocation": "Elite Knight",
+    "rank": "Member",
+    "level": 875,
+    "time": "2026-12-30T01:17:38Z",
+    "killers": [
+      "Oblivionbo",
+      "Pune Edbombinhatres",
+      "Mad Yotto",
+      "Fantasma Trutado Menozincoe"
+    ],
+    "reason": "Killed at Level 875 by Oblivionbo, Pune Edbombinhatres, Mad Yotto and Fantasma Trutado Menozincoe.",
+    "recordedAt": "2026-12-30T18:00:02.958Z"
+  },
+  {
     "id": "danone volpe|2026-12-30T01:15:55Z",
     "type": "pvp",
     "character": "Danone Volpe",
@@ -1700,6 +1886,20 @@
     "recordedAt": "2026-12-29T22:36:08.304Z"
   },
   {
+    "id": "balthor corrompido|2026-12-29T19:13:26Z",
+    "type": "pve",
+    "character": "Balthor Corrompido",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 437,
+    "time": "2026-12-29T19:13:26Z",
+    "killers": [
+      "true midnight asura"
+    ],
+    "reason": "Died at Level 437 by true midnight asura.",
+    "recordedAt": "2026-12-30T17:53:51.131Z"
+  },
+  {
     "id": "fausto the monk|2026-12-29T18:51:35Z",
     "type": "pvp",
     "character": "Fausto The Monk",
@@ -1713,6 +1913,20 @@
     ],
     "reason": "Killed at Level 1044 by Fausto The Monk and Bakragore.",
     "recordedAt": "2026-12-30T02:56:45.424Z"
+  },
+  {
+    "id": "balthor corrompido|2026-12-29T18:47:12Z",
+    "type": "pve",
+    "character": "Balthor Corrompido",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 437,
+    "time": "2026-12-29T18:47:12Z",
+    "killers": [
+      "hellhound"
+    ],
+    "reason": "Died at Level 437 by hellhound.",
+    "recordedAt": "2026-12-30T17:53:51.131Z"
   },
   {
     "id": "herbert implacavel|2026-12-29T18:43:52Z",
