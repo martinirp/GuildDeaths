@@ -1,5 +1,63 @@
 [
   {
+    "id": "club'loka|2026-12-31T10:33:12Z",
+    "type": "pve",
+    "character": "Club'Loka",
+    "vocation": "Elite Knight",
+    "rank": "Member",
+    "level": 244,
+    "time": "2026-12-31T10:33:12Z",
+    "killers": [
+      "werehyaena"
+    ],
+    "reason": "Died at Level 244 by werehyaena.",
+    "recordedAt": "2026-12-31T11:57:18.474Z"
+  },
+  {
+    "id": "bolandersz bomba|2026-12-31T07:14:26Z",
+    "type": "pvp",
+    "character": "Bolandersz Bomba",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 189,
+    "time": "2026-12-31T07:14:26Z",
+    "killers": [
+      "Bolandersz Bomba",
+      "Doze Molas",
+      "lamassu"
+    ],
+    "reason": "Killed at Level 189 by Bolandersz Bomba, Doze Molas and lamassu.",
+    "recordedAt": "2026-12-31T11:56:40.924Z"
+  },
+  {
+    "id": "reinaldulingo|2026-12-31T06:16:27Z",
+    "type": "pve",
+    "character": "Reinaldulingo",
+    "vocation": "Exalted Monk",
+    "rank": "Member",
+    "level": 362,
+    "time": "2026-12-31T06:16:27Z",
+    "killers": [
+      "true midnight asura"
+    ],
+    "reason": "Died at Level 362 by true midnight asura.",
+    "recordedAt": "2026-12-31T12:03:52.372Z"
+  },
+  {
+    "id": "reinaldulingo|2026-12-31T05:58:48Z",
+    "type": "pve",
+    "character": "Reinaldulingo",
+    "vocation": "Exalted Monk",
+    "rank": "Member",
+    "level": 363,
+    "time": "2026-12-31T05:58:48Z",
+    "killers": [
+      "true midnight asura"
+    ],
+    "reason": "Died at Level 363 by true midnight asura.",
+    "recordedAt": "2026-12-31T12:03:52.372Z"
+  },
+  {
     "id": "magic kobellia|2026-12-31T02:29:11Z",
     "type": "pve",
     "character": "Magic Kobellia",
@@ -416,6 +474,20 @@
     ],
     "reason": "Slain at Level 648 by Magnifik Masvis, Mgnfiksupremo Liderdany, Pune Errepebombinha, Alfreds Love and walking dread.",
     "recordedAt": "2026-12-30T23:24:29.956Z"
+  },
+  {
+    "id": "bromi|2026-12-30T19:22:03Z",
+    "type": "pve",
+    "character": "Bromi",
+    "vocation": "Master Sorcerer",
+    "rank": "Member",
+    "level": 546,
+    "time": "2026-12-30T19:22:03Z",
+    "killers": [
+      "werelion"
+    ],
+    "reason": "Died at Level 546 by werelion.",
+    "recordedAt": "2026-12-31T11:56:41.520Z"
   },
   {
     "id": "ozecuei bombao|2026-12-30T15:58:03Z",
@@ -1122,6 +1194,49 @@
     "recordedAt": "2026-12-31T03:56:00.978Z"
   },
   {
+    "id": "brunao warmode roleteiro|2026-12-30T03:27:47Z",
+    "type": "pvp",
+    "character": "Brunao Warmode Roleteiro",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 588,
+    "time": "2026-12-30T03:27:47Z",
+    "killers": [
+      "Maga Agnas",
+      "Motumbo the king",
+      "Mediiciinyy",
+      "Giovannexx Edbomb",
+      "Zayrgharz",
+      "Oblivionh",
+      "Mezenguinha Slayer",
+      "Ninja Zabach",
+      "Boombeck",
+      "Colim Smith",
+      "Og Ivar",
+      "No Alfiler Pune",
+      "Zamil Nightshade",
+      "Ivezz",
+      "Lebranco James",
+      "Sanasio",
+      "Daasher Strike",
+      "Phcek Mordomo",
+      "Cardinot On",
+      "Nodokzao Supreme",
+      "Draynees Millar",
+      "Loro Kamado",
+      "Diabel Bez Litosci",
+      "Sargento Queiroz",
+      "Escangalhado",
+      "No Alfiler Invader",
+      "Fantasma Bomba Dois",
+      "No Alfiler blanco",
+      "Derkmo",
+      "Sudden Death Fly"
+    ],
+    "reason": "Annihilated at Level 588 by Maga Agnas, Motumbo the king, Mediiciinyy, Giovannexx Edbomb, Zayrgharz, Oblivionh, Mezenguinha Slayer, Ninja Zabach, Boombeck, Colim Smith, Og Ivar, No Alfiler Pune, Zamil Nightshade, Ivezz, Lebranco James, Sanasio, Daasher Strike, Phcek Mordomo, Cardinot On, Nodokzao Supreme, Draynees Millar, Loro Kamado, Diabel Bez Litosci, Sargento Queiroz, Escangalhado, No Alfiler Invader, Fantasma Bomba Dois, No Alfiler blanco, Derkmo and sorcerer familiar of Sudden Death Fly. Assisted by Berthuel, Ourobra Bomba Um, Lightrunner, Mxiiis, Edu Tipster and Lord Zyz.",
+    "recordedAt": "2026-12-31T11:56:41.597Z"
+  },
+  {
     "id": "comandante fury|2026-12-30T03:27:19Z",
     "type": "pvp",
     "character": "Comandante Fury",
@@ -1397,6 +1512,39 @@
     ],
     "reason": "Annihilated at Level 451 by Maga Agnas, Hookah King Kill, Pulga Bombinha, Wakaranger El Patron, Oblivionh, Colim Smith, Og Ivar, Zamil Nightshade, Sanasio, Phcek Mordomo, Nodokzao Supreme, Draynees Millar, Loro Kamado, Buud Green, Sargento Queiroz, Ricar dio, No Alfiler Invader, Fantasma Bomba Dois, No Alfiler blanco, Ardeth Bey, Sudden Death Fly and Derkmo. Assisted by Garrukks, Ourobra Bomba Um, Lightrunner, Hellbombinha, Mof Dragn, Sangreal Cuneo, Chapoca Veio Novinho, Arth Hear, Mxiiis, Attityd, Lord Zyz and Pela Kaczaza.",
     "recordedAt": "2026-12-30T23:24:30.730Z"
+  },
+  {
+    "id": "brunao warmode roleteiro|2026-12-30T03:25:26Z",
+    "type": "pvp",
+    "character": "Brunao Warmode Roleteiro",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 588,
+    "time": "2026-12-30T03:25:26Z",
+    "killers": [
+      "Maga Agnas",
+      "Hookah King Kill",
+      "Motumbo the king",
+      "Pulga Bombinha",
+      "Wakaranger El Patron",
+      "Oblivionh",
+      "Colim Smith",
+      "No Alfiler Pune",
+      "Sanasio",
+      "Phcek Mordomo",
+      "Loro Kamado",
+      "Foras Tero",
+      "Buud Green",
+      "Ricar dio",
+      "Elder Freyja",
+      "No Alfiler Invader",
+      "Fantasma Bomba Dois",
+      "No Alfiler blanco",
+      "Ardeth Bey",
+      "Sudden Death Fly"
+    ],
+    "reason": "Annihilated at Level 588 by Maga Agnas, Hookah King Kill, Motumbo the king, Pulga Bombinha, Wakaranger El Patron, Oblivionh, Colim Smith, No Alfiler Pune, Sanasio, Phcek Mordomo, Loro Kamado, Foras Tero, Buud Green, Ricar dio, Elder Freyja, No Alfiler Invader, Fantasma Bomba Dois, No Alfiler blanco, Ardeth Bey and Sudden Death Fly. Assisted by Hizurak, Lightrunner and Mof Dragn.",
+    "recordedAt": "2026-12-31T11:56:41.597Z"
   },
   {
     "id": "aprendiz de alquimiista|2026-12-30T03:25:16Z",
