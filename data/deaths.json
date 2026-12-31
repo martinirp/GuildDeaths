@@ -1,5 +1,75 @@
 [
   {
+    "id": "lysa lys|2026-12-31T19:09:13Z",
+    "type": "pve",
+    "character": "Lysa Lys",
+    "vocation": "Master Sorcerer",
+    "rank": "Member",
+    "level": 621,
+    "time": "2026-12-31T19:09:13Z",
+    "killers": [
+      "carnivostrich"
+    ],
+    "reason": "Died at Level 621 by carnivostrich.",
+    "recordedAt": "2026-12-31T19:36:51.996Z"
+  },
+  {
+    "id": "jotao bombinha|2026-12-31T17:11:45Z",
+    "type": "pve",
+    "character": "Jotao Bombinha",
+    "vocation": "Royal Paladin",
+    "rank": "Member",
+    "level": 1008,
+    "time": "2026-12-31T17:11:45Z",
+    "killers": [
+      "moonsilver custodian"
+    ],
+    "reason": "Died at Level 1008 by moonsilver custodian.",
+    "recordedAt": "2026-12-31T19:35:34.700Z"
+  },
+  {
+    "id": "predactor loles|2026-12-31T15:20:01Z",
+    "type": "pve",
+    "character": "Predactor Loles",
+    "vocation": "Master Sorcerer",
+    "rank": "Member",
+    "level": 816,
+    "time": "2026-12-31T15:20:01Z",
+    "killers": [
+      "raubritter skirmisher"
+    ],
+    "reason": "Died at Level 816 by raubritter skirmisher.",
+    "recordedAt": "2026-12-31T19:40:48.615Z"
+  },
+  {
+    "id": "konnan of life|2026-12-31T14:11:40Z",
+    "type": "pve",
+    "character": "Konnan Of Life",
+    "vocation": "Exalted Monk",
+    "rank": "Member",
+    "level": 530,
+    "time": "2026-12-31T14:11:40Z",
+    "killers": [
+      "gorger inferniarch"
+    ],
+    "reason": "Died at Level 530 by gorger inferniarch.",
+    "recordedAt": "2026-12-31T19:36:01.011Z"
+  },
+  {
+    "id": "up|2026-12-31T12:44:01Z",
+    "type": "pve",
+    "character": "Up",
+    "vocation": "Royal Paladin",
+    "rank": "Member",
+    "level": 654,
+    "time": "2026-12-31T12:44:01Z",
+    "killers": [
+      "frazzlemaw"
+    ],
+    "reason": "Died at Level 654 by frazzlemaw.",
+    "recordedAt": "2026-12-31T19:43:20.876Z"
+  },
+  {
     "id": "club'loka|2026-12-31T10:33:12Z",
     "type": "pve",
     "character": "Club'Loka",
@@ -3061,6 +3131,20 @@
     "recordedAt": "2026-12-30T10:25:10.938Z"
   },
   {
+    "id": "lourival parabelum|2026-12-29T16:21:38Z",
+    "type": "pve",
+    "character": "Lourival Parabelum",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 334,
+    "time": "2026-12-29T16:21:38Z",
+    "killers": [
+      "insane siren"
+    ],
+    "reason": "Died at Level 334 by insane siren.",
+    "recordedAt": "2026-12-31T19:36:51.231Z"
+  },
+  {
     "id": "chapoca veiote novo|2026-12-29T15:38:37Z",
     "type": "pvp",
     "character": "Chapoca Veiote Novo",
@@ -5660,6 +5744,21 @@
     ],
     "reason": "Eliminated at Level 915 by Cronic Fechadocom Dejair, Lord seotapia, Travis Fullfield, Giovannexx Edbomb, Bakaj Lando, Oblivionbo, Ivezz, Phcek Mordomo, Wiviiziinha, Sleeping Paladin, Foras Tero, Doobie Sorc, Hee eellzzzz, Don Buddz and Serpent Gowar.",
     "recordedAt": "2026-12-30T02:57:15.399Z"
+  },
+  {
+    "id": "lourival parabelum|2026-12-27T22:34:18Z",
+    "type": "pvp",
+    "character": "Lourival Parabelum",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 329,
+    "time": "2026-12-27T22:34:18Z",
+    "killers": [
+      "Lourival Parabelum",
+      "burster spectre"
+    ],
+    "reason": "Killed at Level 329 by Lourival Parabelum and burster spectre.",
+    "recordedAt": "2026-12-31T19:36:51.231Z"
   },
   {
     "id": "lupin halan|2026-12-27T22:32:03Z",
@@ -15614,6 +15713,20 @@
     "recordedAt": "2026-12-28T17:11:18.606Z"
   },
   {
+    "id": "lourival parabelum|2026-12-27T17:43:20Z",
+    "type": "pve",
+    "character": "Lourival Parabelum",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 328,
+    "time": "2026-12-27T17:43:20Z",
+    "killers": [
+      "burster spectre"
+    ],
+    "reason": "Died at Level 328 by burster spectre.",
+    "recordedAt": "2026-12-31T19:36:51.231Z"
+  },
+  {
     "id": "ozecuei bombinha|2026-12-27T17:35:25Z",
     "type": "pvp",
     "character": "Ozecuei Bombinha",
@@ -17879,6 +17992,20 @@
     "recordedAt": "2026-12-25T21:32:57.639Z"
   },
   {
+    "id": "lourival parabelum|2026-12-25T17:32:51Z",
+    "type": "pve",
+    "character": "Lourival Parabelum",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 308,
+    "time": "2026-12-25T17:32:51Z",
+    "killers": [
+      "gazer spectre"
+    ],
+    "reason": "Died at Level 308 by gazer spectre.",
+    "recordedAt": "2026-12-31T19:36:51.231Z"
+  },
+  {
     "id": "kinghk|2026-12-25T16:58:35Z",
     "type": "pve",
     "character": "Kinghk",
@@ -18863,6 +18990,20 @@
     "recordedAt": "2026-12-24T21:56:49.152Z"
   },
   {
+    "id": "lourival parabelum|2026-12-24T15:21:02Z",
+    "type": "pve",
+    "character": "Lourival Parabelum",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 303,
+    "time": "2026-12-24T15:21:02Z",
+    "killers": [
+      "gazer spectre"
+    ],
+    "reason": "Died at Level 303 by gazer spectre.",
+    "recordedAt": "2026-12-31T19:36:51.231Z"
+  },
+  {
     "id": "maxalgina|2026-12-24T14:05:58Z",
     "type": "pvp",
     "character": "Maxalgina",
@@ -18961,6 +19102,20 @@
     ],
     "reason": "Died at Level 236 by burster spectre.",
     "recordedAt": "2026-12-30T10:21:31.350Z"
+  },
+  {
+    "id": "lourival parabelum|2026-12-24T03:47:02Z",
+    "type": "pve",
+    "character": "Lourival Parabelum",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 298,
+    "time": "2026-12-24T03:47:02Z",
+    "killers": [
+      "gazer spectre"
+    ],
+    "reason": "Died at Level 298 by gazer spectre.",
+    "recordedAt": "2026-12-31T19:36:51.231Z"
   },
   {
     "id": "kuikaz gyn|2026-12-24T03:32:12Z",
@@ -39985,6 +40140,20 @@
     "recordedAt": "2026-12-17T01:08:16.804Z"
   },
   {
+    "id": "lourival parabelum|2026-12-16T21:46:30Z",
+    "type": "pve",
+    "character": "Lourival Parabelum",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 291,
+    "time": "2026-12-16T21:46:30Z",
+    "killers": [
+      "gazer spectre"
+    ],
+    "reason": "Died at Level 291 by gazer spectre.",
+    "recordedAt": "2026-12-31T19:36:51.231Z"
+  },
+  {
     "id": "twilight melancholy|2026-12-16T21:41:27Z",
     "type": "pve",
     "character": "Twilight Melancholy",
@@ -40486,6 +40655,20 @@
     ],
     "reason": "Killed at Level 1778 by Dunno Charforsale Godlike and Chagorz.",
     "recordedAt": "2026-12-16T19:43:09.694Z"
+  },
+  {
+    "id": "lourival parabelum|2026-12-16T14:30:41Z",
+    "type": "pve",
+    "character": "Lourival Parabelum",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 290,
+    "time": "2026-12-16T14:30:41Z",
+    "killers": [
+      "gazer spectre"
+    ],
+    "reason": "Died at Level 290 by gazer spectre.",
+    "recordedAt": "2026-12-31T19:36:51.231Z"
   },
   {
     "id": "vollcom kawano|2026-12-16T13:17:53Z",
@@ -50030,6 +50213,20 @@
     "recordedAt": "2026-12-13T02:17:38.601Z"
   },
   {
+    "id": "lourival parabelum|2026-12-11T00:24:35Z",
+    "type": "pve",
+    "character": "Lourival Parabelum",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 275,
+    "time": "2026-12-11T00:24:35Z",
+    "killers": [
+      "gazer spectre"
+    ],
+    "reason": "Died at Level 275 by gazer spectre.",
+    "recordedAt": "2026-12-31T19:36:51.231Z"
+  },
+  {
     "id": "romopollis respblock|2026-12-11T00:01:33Z",
     "type": "pvp",
     "character": "Romopollis Respblock",
@@ -57666,6 +57863,20 @@
     ],
     "reason": "Died at Level 403 by burster spectre.",
     "recordedAt": "2026-12-15T21:25:26.274Z"
+  },
+  {
+    "id": "lourival parabelum|2026-12-08T11:05:53Z",
+    "type": "pve",
+    "character": "Lourival Parabelum",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 274,
+    "time": "2026-12-08T11:05:53Z",
+    "killers": [
+      "gazer spectre"
+    ],
+    "reason": "Died at Level 274 by gazer spectre.",
+    "recordedAt": "2026-12-31T19:36:51.231Z"
   },
   {
     "id": "quelibra bombinha|2026-12-08T05:35:36Z",
