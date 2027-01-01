@@ -1,5 +1,19 @@
 [
   {
+    "id": "danone volpe|2027-01-01T12:10:11Z",
+    "type": "pve",
+    "character": "Danone Volpe",
+    "vocation": "Exalted Monk",
+    "rank": "Member",
+    "level": 755,
+    "time": "2027-01-01T12:10:11Z",
+    "killers": [
+      "hideous fungus"
+    ],
+    "reason": "Died at Level 755 by hideous fungus.",
+    "recordedAt": "2027-01-01T16:23:03.427Z"
+  },
+  {
     "id": "wayersz|2027-01-01T07:05:30Z",
     "type": "pve",
     "character": "Wayersz",
@@ -12,5 +26,19 @@
     ],
     "reason": "Died at Level 1379 by roaming dread.",
     "recordedAt": "2027-01-01T08:03:49.241Z"
+  },
+  {
+    "id": "diciplina faccionado|2027-01-01T01:28:58Z",
+    "type": "pvp",
+    "character": "Diciplina Faccionado",
+    "vocation": "Royal Paladin",
+    "rank": "Member",
+    "level": 655,
+    "time": "2027-01-01T01:28:58Z",
+    "killers": [
+      "Japah Arrows Venenosa"
+    ],
+    "reason": "Killed at Level 655 by Japah Arrows Venenosa.",
+    "recordedAt": "2027-01-01T16:23:11.822Z"
   }
 ]
