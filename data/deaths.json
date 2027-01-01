@@ -1,5 +1,47 @@
 [
   {
+    "id": "tamon dalan|2027-01-01T20:47:56Z",
+    "type": "pve",
+    "character": "Tamon Dalan",
+    "vocation": "Royal Paladin",
+    "rank": "Member",
+    "level": 726,
+    "time": "2027-01-01T20:47:56Z",
+    "killers": [
+      "Ice Horror"
+    ],
+    "reason": "Died at Level 726 by Ice Horror.",
+    "recordedAt": "2027-01-01T22:37:20.080Z"
+  },
+  {
+    "id": "queen lela|2027-01-01T18:59:26Z",
+    "type": "pve",
+    "character": "Queen Lela",
+    "vocation": "Royal Paladin",
+    "rank": "Member",
+    "level": 228,
+    "time": "2027-01-01T18:59:26Z",
+    "killers": [
+      "werehyaena"
+    ],
+    "reason": "Died at Level 228 by werehyaena.",
+    "recordedAt": "2027-01-01T22:35:50.636Z"
+  },
+  {
+    "id": "carcarion|2027-01-01T16:37:02Z",
+    "type": "pve",
+    "character": "Carcarion",
+    "vocation": "Royal Paladin",
+    "rank": "Member",
+    "level": 893,
+    "time": "2027-01-01T16:37:02Z",
+    "killers": [
+      "rootthing nutshell"
+    ],
+    "reason": "Died at Level 893 by rootthing nutshell.",
+    "recordedAt": "2027-01-01T22:26:37.787Z"
+  },
+  {
     "id": "danone volpe|2027-01-01T12:10:11Z",
     "type": "pve",
     "character": "Danone Volpe",
@@ -12,6 +54,20 @@
     ],
     "reason": "Died at Level 755 by hideous fungus.",
     "recordedAt": "2027-01-01T16:23:03.427Z"
+  },
+  {
+    "id": "praguinha bysen bombinha|2027-01-01T12:00:07Z",
+    "type": "pve",
+    "character": "Praguinha Bysen Bombinha",
+    "vocation": "Elite Knight",
+    "rank": "Member",
+    "level": 699,
+    "time": "2027-01-01T12:00:07Z",
+    "killers": [
+      "gazer spectre"
+    ],
+    "reason": "Died at Level 699 by gazer spectre.",
+    "recordedAt": "2027-01-01T22:35:38.001Z"
   },
   {
     "id": "wayersz|2027-01-01T07:05:30Z",
