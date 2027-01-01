@@ -1,5 +1,69 @@
 [
   {
+    "month": "2026-12",
+    "totalDeaths": 3393,
+    "total": [
+      {
+        "name": "Digo Bombinha Dominado",
+        "vocation": "Elder Druid",
+        "count": 68,
+        "lastLevel": 1185
+      },
+      {
+        "name": "Ozecuei Bombinha",
+        "vocation": "Elder Druid",
+        "count": 62,
+        "lastLevel": 1100
+      },
+      {
+        "name": "Oquelibraland Bomba",
+        "vocation": "Elder Druid",
+        "count": 40,
+        "lastLevel": 589
+      }
+    ],
+    "pvp": [
+      {
+        "name": "Digo Bombinha Dominado",
+        "vocation": "Elder Druid",
+        "count": 68,
+        "lastLevel": 1185
+      },
+      {
+        "name": "Ozecuei Bombinha",
+        "vocation": "Elder Druid",
+        "count": 60,
+        "lastLevel": 1100
+      },
+      {
+        "name": "Oquelibraland Bomba",
+        "vocation": "Elder Druid",
+        "count": 39,
+        "lastLevel": 589
+      }
+    ],
+    "pve": [
+      {
+        "name": "Saintzs Mag",
+        "vocation": "Master Sorcerer",
+        "count": 12,
+        "lastLevel": 304
+      },
+      {
+        "name": "Metralha Ninja",
+        "vocation": "Elder Druid",
+        "count": 12,
+        "lastLevel": 431
+      },
+      {
+        "name": "Juvizer Torn",
+        "vocation": "Master Sorcerer",
+        "count": 12,
+        "lastLevel": 299
+      }
+    ]
+  },
+  {
     "month": "2026-11",
     "totalDeaths": 1523,
     "total": [
