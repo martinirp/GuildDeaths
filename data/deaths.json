@@ -1,1 +1,16 @@
-[]
+[
+  {
+    "id": "wayersz|2027-01-01T07:05:30Z",
+    "type": "pve",
+    "character": "Wayersz",
+    "vocation": "Master Sorcerer",
+    "rank": "Member",
+    "level": 1379,
+    "time": "2027-01-01T07:05:30Z",
+    "killers": [
+      "roaming dread"
+    ],
+    "reason": "Died at Level 1379 by roaming dread.",
+    "recordedAt": "2027-01-01T08:03:49.241Z"
+  }
+]
