@@ -1,5 +1,114 @@
 [
   {
+    "id": "dieguiin moskitao|2027-01-02T06:03:37Z",
+    "type": "pve",
+    "character": "Dieguiin Moskitao",
+    "vocation": "Master Sorcerer",
+    "rank": "Member",
+    "level": 1108,
+    "time": "2027-01-02T06:03:37Z",
+    "killers": [
+      "undertaker"
+    ],
+    "reason": "Died at Level 1108 by undertaker.",
+    "recordedAt": "2027-01-02T09:55:21.897Z"
+  },
+  {
+    "id": "attityd|2027-01-02T03:26:12Z",
+    "type": "pve",
+    "character": "Attityd",
+    "vocation": "Elite Knight",
+    "rank": "Member",
+    "level": 427,
+    "time": "2027-01-02T03:26:12Z",
+    "killers": [
+      "falcon knight"
+    ],
+    "reason": "Died at Level 427 by falcon knight.",
+    "recordedAt": "2027-01-02T09:53:40.372Z"
+  },
+  {
+    "id": "guarelin|2027-01-02T03:15:50Z",
+    "type": "pvp",
+    "character": "Guarelin",
+    "vocation": "Master Sorcerer",
+    "rank": "Member",
+    "level": 420,
+    "time": "2027-01-02T03:15:50Z",
+    "killers": [
+      "Hurleyzim",
+      "Damian Wizard",
+      "Wakaranger El Patron",
+      "Borelzika"
+    ],
+    "reason": "Killed at Level 420 by Hurleyzim, Damian Wizard, Wakaranger El Patron and Borelzika.",
+    "recordedAt": "2027-01-02T09:56:51.055Z"
+  },
+  {
+    "id": "king jefinho|2027-01-02T03:10:14Z",
+    "type": "pvp",
+    "character": "King jefinho",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 271,
+    "time": "2027-01-02T03:10:14Z",
+    "killers": [
+      "Hurleyzim",
+      "Damian Wizard",
+      "Wakaranger El Patron",
+      "Borelzika"
+    ],
+    "reason": "Killed at Level 271 by Hurleyzim, Damian Wizard, Wakaranger El Patron and Borelzika.",
+    "recordedAt": "2027-01-02T09:57:30.400Z"
+  },
+  {
+    "id": "garrukks|2027-01-02T02:59:33Z",
+    "type": "pvp",
+    "character": "Garrukks",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 150,
+    "time": "2027-01-02T02:59:33Z",
+    "killers": [
+      "Hurleyzim",
+      "Damian Wizard",
+      "Wakaranger El Patron",
+      "Borelzika"
+    ],
+    "reason": "Killed at Level 150 by Hurleyzim, Damian Wizard, Wakaranger El Patron and Borelzika.",
+    "recordedAt": "2027-01-02T09:56:38.533Z"
+  },
+  {
+    "id": "garrukks|2027-01-02T02:58:10Z",
+    "type": "pvp",
+    "character": "Garrukks",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 150,
+    "time": "2027-01-02T02:58:10Z",
+    "killers": [
+      "Damian Wizard",
+      "Wakaranger El Patron",
+      "Borelzika"
+    ],
+    "reason": "Killed at Level 150 by Damian Wizard, Wakaranger El Patron and Borelzika. Assisted by Flautista da Pexxte, Berthuel, Pastel De Atum and Alefxd.",
+    "recordedAt": "2027-01-02T09:56:38.533Z"
+  },
+  {
+    "id": "superstar curujaa|2027-01-02T02:55:22Z",
+    "type": "pvp",
+    "character": "Superstar Curujaa",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 261,
+    "time": "2027-01-02T02:55:22Z",
+    "killers": [
+      "Borelzika"
+    ],
+    "reason": "Killed at Level 261 by Borelzika. Assisted by Pastel De Atum and Patry ckziin.",
+    "recordedAt": "2027-01-02T10:03:10.035Z"
+  },
+  {
     "id": "monza box|2027-01-02T02:54:02Z",
     "type": "pvp",
     "character": "Monza Box",
@@ -13,6 +122,36 @@
     ],
     "reason": "Killed at Level 157 by Damian Wizard and Borelzika.",
     "recordedAt": "2027-01-02T02:55:57.339Z"
+  },
+  {
+    "id": "garrukks|2027-01-02T02:50:36Z",
+    "type": "pvp",
+    "character": "Garrukks",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 150,
+    "time": "2027-01-02T02:50:36Z",
+    "killers": [
+      "Skyaxy"
+    ],
+    "reason": "Killed at Level 150 by Skyaxy. Assisted by Pally Moraes.",
+    "recordedAt": "2027-01-02T09:56:38.533Z"
+  },
+  {
+    "id": "king jefinho|2027-01-02T02:47:33Z",
+    "type": "pvp",
+    "character": "King jefinho",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 271,
+    "time": "2027-01-02T02:47:33Z",
+    "killers": [
+      "Hurleyzim",
+      "Damian Wizard",
+      "Skyaxy"
+    ],
+    "reason": "Killed at Level 271 by Hurleyzim, Damian Wizard and Skyaxy. Assisted by Pally Moraes.",
+    "recordedAt": "2027-01-02T09:57:30.400Z"
   },
   {
     "id": "cositalinda|2027-01-02T02:47:04Z",
@@ -42,6 +181,21 @@
     ],
     "reason": "Killed at Level 111 by Skyaxy. Assisted by Pally Moraes.",
     "recordedAt": "2027-01-02T02:53:11.174Z"
+  },
+  {
+    "id": "king jefinho|2027-01-02T02:45:58Z",
+    "type": "pvp",
+    "character": "King jefinho",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 271,
+    "time": "2027-01-02T02:45:58Z",
+    "killers": [
+      "Borelzika",
+      "Skyaxy"
+    ],
+    "reason": "Killed at Level 271 by Borelzika and Skyaxy. Assisted by Pally Moraes.",
+    "recordedAt": "2027-01-02T09:57:30.400Z"
   },
   {
     "id": "vinix malandro|2027-01-01T23:31:17Z",
@@ -128,6 +282,20 @@
     "recordedAt": "2027-01-02T02:59:22.574Z"
   },
   {
+    "id": "chapelino|2027-01-01T20:47:04Z",
+    "type": "pve",
+    "character": "Chapelino",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 806,
+    "time": "2027-01-01T20:47:04Z",
+    "killers": [
+      "ice crawler"
+    ],
+    "reason": "Died at Level 806 by ice crawler.",
+    "recordedAt": "2027-01-02T09:54:31.690Z"
+  },
+  {
     "id": "vinix malandro|2027-01-01T19:57:38Z",
     "type": "pve",
     "character": "Vinix Malandro",
@@ -168,6 +336,20 @@
     ],
     "reason": "Died at Level 228 by werehyaena.",
     "recordedAt": "2027-01-01T22:35:50.636Z"
+  },
+  {
+    "id": "eddy terrivell|2027-01-01T18:52:34Z",
+    "type": "pve",
+    "character": "Eddy terrivell",
+    "vocation": "Master Sorcerer",
+    "rank": "Member",
+    "level": 57,
+    "time": "2027-01-01T18:52:34Z",
+    "killers": [
+      "pirate marauder"
+    ],
+    "reason": "Died at Level 57 by pirate marauder.",
+    "recordedAt": "2027-01-02T09:55:47.231Z"
   },
   {
     "id": "carcarion|2027-01-01T16:37:02Z",
@@ -252,6 +434,20 @@
     ],
     "reason": "Died at Level 916 by poisoned raubritter.",
     "recordedAt": "2027-01-02T02:52:59.085Z"
+  },
+  {
+    "id": "chapelino|2027-01-01T05:43:17Z",
+    "type": "pve",
+    "character": "Chapelino",
+    "vocation": "Elder Druid",
+    "rank": "Member",
+    "level": 806,
+    "time": "2027-01-01T05:43:17Z",
+    "killers": [
+      "poisoned raubritter"
+    ],
+    "reason": "Died at Level 806 by poisoned raubritter.",
+    "recordedAt": "2027-01-02T09:54:31.690Z"
   },
   {
     "id": "diciplina faccionado|2027-01-01T01:28:58Z",
